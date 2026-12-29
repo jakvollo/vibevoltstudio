@@ -143,7 +143,7 @@ Use **`MIXER → ALL / 1–9 / 10–17`** to widen strips without renumbering ou
 
 ## Technical blabber
 
-None of this is needed to make noise. If you read it anyway, you are among friends: I understand part of it, and luckily the rest understands me.
+None of this is needed to make noise. The author himself understands only part of it, and it works anyway.
 
 ### 1. What it is made of
 - **100% Native C++20 + Blend2D** — single ~13 MB `VibeVolt.vst3` binary plus lightweight headless `VibeVoltBridge.vst3` companion plugin (no Blend2D, no WebView2, no JS runtime, zero external runtime dependencies).
