@@ -1,0 +1,86 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "mvs20",
+  "name": "Gritty Fourth Hit",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "mvs20_36_gritty_fourth_hit.vgpreset",
+  "params": {
+    "revision": "rev1_v35",
+    "vco1Wave": 2,
+    "vco1Scale": "16",
+    "vco2Wave": 1,
+    "vco2Scale": "16",
+    "vco2Pitch": 5,
+    "vco1Level": 0.82,
+    "vco2Level": 0.74,
+    "hpfCutoff": 0.12,
+    "hpfPeak": 0.3,
+    "hpfMgAmt": 0,
+    "hpfEg2Amt": 0,
+    "lpfCutoff": 0.26,
+    "lpfPeak": 0.42,
+    "mgRate": 0.35,
+    "mgPitchAmt": 0,
+    "mgFilterAmt": 0,
+    "eg1PitchAmt": 0,
+    "eg2FilterAmt": 0.66,
+    "modAmt": 1,
+    "eg2Attack": 0,
+    "eg2Decay": 0.32,
+    "eg2Sustain": 0,
+    "eg2Release": 0.16,
+    "portamento": 0,
+    "masterVol": 0.635
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "GRIT",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "mvs20.lpfPeak",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.12,
+      "max": 0.72
+    },
+    {
+      "source": "macro1",
+      "target": "mvs20.eg2FilterAmt",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.41,
+      "max": 0.91
+    },
+    {
+      "source": "macro2",
+      "target": "mvs20.eg2Decay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.14,
+      "max": 0.5
+    },
+    {
+      "source": "modWheel",
+      "target": "mvs20.lpfCutoff",
+      "depth": 1,
+      "min": 0.26,
+      "max": 0.71
+    }
+  ]
+}

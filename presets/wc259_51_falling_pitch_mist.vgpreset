@@ -1,0 +1,107 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Falling Pitch Mist",
+  "category": "Pad",
+  "author": "Factory",
+  "filename": "wc259_51_falling_pitch_mist.vgpreset",
+  "params": {
+    "revision": "wc259_1975",
+    "polyMode": "poly",
+    "waveMorph": 0.2,
+    "foldTimbre": 0.35,
+    "foldSymmetry": 0.2,
+    "subLevel": 0.3,
+    "modMode": "track",
+    "modWave": "sine",
+    "modCoarse": 12,
+    "modFine": 0.02,
+    "fmIndex": 0.1,
+    "amAmt": 0,
+    "modToFold": 0,
+    "lpgMode": "both",
+    "lpgSpeed": "slow",
+    "lpgOffset": 0.2,
+    "lpgRes": 0.2,
+    "lpgDecay": 0.76,
+    "strikeAmt": 0.5,
+    "f1Attack": 0.58,
+    "f1Decay": 0.82,
+    "f1Curve": 0.55,
+    "f1Loop": false,
+    "f1Sync": false,
+    "f2Attack": 0,
+    "f2Decay": 0.55,
+    "f2Loop": false,
+    "f2Sync": false,
+    "f2ToFold": 0.3,
+    "f2ToFm": 0.1,
+    "f2ToPitch": -0.02,
+    "rndRate": 0.12,
+    "rndSmooth": 0.5,
+    "rndToFold": 0,
+    "rndToPitch": 0.015,
+    "glide": 0,
+    "masterVol": 0.71
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "FALL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "MIST",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayMix": 0.24,
+    "delayFeedback": 0.5,
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbMix": 0.4,
+    "reverbDecay": 0.85
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "wc259.f2ToPitch",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.48,
+      "max": 0.5
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.lpgOffset",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.06,
+      "max": 0.34
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.foldTimbre",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.15,
+      "max": 0.55
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.fmIndex",
+      "depth": 1,
+      "min": 0.1,
+      "max": 0.5
+    }
+  ]
+}

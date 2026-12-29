@@ -1,0 +1,181 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "leandrum",
+  "name": "Punchy 100 BPM Pop Groove",
+  "category": "Drum Kits",
+  "author": "Factory",
+  "filename": "leandrum_13_punchy_100_bpm_pop_groove.vgpreset",
+  "params": {
+    "revision": "lmv_matched",
+    "bpm": 100,
+    "shuffle": 0.08,
+    "tuneBass": -0.06,
+    "tuneSnare": -0.14,
+    "hiHatDecay": 0.52
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TUNE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "HATS",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "drumPattern": {
+    "bd": [
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "sd": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "ch": [
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false
+    ],
+    "oh": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "tam": [
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false
+    ]
+  },
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "leandrum.hiHatDecay",
+      "min": 0.52,
+      "max": 0.9,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "leandrum.tuneSnare",
+      "min": 0.43,
+      "max": 0.67,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "leandrum.tuneBass",
+      "min": 0.188,
+      "max": 0.752,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "leandrum.tuneSnare",
+      "min": 0.172,
+      "max": 0.688,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "leandrum.tuneTom",
+      "min": 0.2,
+      "max": 0.8,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "leandrum.tuneConga",
+      "min": 0.2,
+      "max": 0.8,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "leandrum.hiHatDecay",
+      "min": 0.208,
+      "max": 0.832,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "profit5",
+  "name": "80s Cinema Noir Arpeggio",
+  "category": "Arp & Seq",
+  "description": "Dark plucked sequence. Run eighth notes up and down a major seventh chord.",
+  "descriptionPl": "Ciemna, szarpana sekwencja. Graj ósemki w górę i w dół akordu z wielką septymą.",
+  "author": "Factory",
+  "filename": "profit5_17_80s_cinema_noir_arpeggio.vgpreset",
+  "params": {
+    "revision": "rev2_ssm2040",
+    "oscAFreq": 0,
+    "oscASaw": true,
+    "oscAPulse": false,
+    "oscBFreq": 12,
+    "oscBFine": 0.035,
+    "oscBSaw": true,
+    "cutoff": 0.3,
+    "resonance": 0.4,
+    "fltEnvAmt": 0.72,
+    "kbdTrack": true,
+    "fltAttack": 0,
+    "fltDecay": 0.22,
+    "fltSustain": 0.08,
+    "fltRelease": 0.18,
+    "ampAttack": 0,
+    "ampDecay": 0.26,
+    "ampSustain": 0.14,
+    "ampRelease": 0.26,
+    "masterVol": 1
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "modEnabled": true,
+    "modMode": "chorus",
+    "modMix": 0.3,
+    "modDepth": 0.4,
+    "modRate": 0.2,
+    "delayEnabled": true,
+    "delayModel": "space_vibe_201",
+    "delayLink": true,
+    "delayTimeLSync": true,
+    "delayTimeRSync": true,
+    "delayTimeL": 0.8082,
+    "delayTimeR": 0.8082,
+    "delayMix": 0.2,
+    "delayFeedback": 0.34
+  },
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "profit5.voiceAmp",
+      "min": 0.16,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "velocity",
+      "target": "profit5.cutoff",
+      "min": 0.12,
+      "max": 0.88,
+      "depth": 0.38
+    },
+    {
+      "source": "modWheel",
+      "target": "profit5.cutoff",
+      "min": 0.3,
+      "max": 0.66,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "profit5.resonance",
+      "min": 0.4,
+      "max": 0.62,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "profit5.cutoff",
+      "min": 0.12,
+      "max": 0.48,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "profit5.fltDecay",
+      "min": 0.088,
+      "max": 0.352,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "profit5.ampDecay",
+      "min": 0.104,
+      "max": 0.416,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "profit5.ampRelease",
+      "min": 0.104,
+      "max": 0.416,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

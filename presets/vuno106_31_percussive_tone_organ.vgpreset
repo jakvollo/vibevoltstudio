@@ -1,0 +1,83 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "Percussive Tone Organ",
+  "category": "Keys & Bells",
+  "author": "Factory",
+  "filename": "vuno106_31_percussive_tone_organ.vgpreset",
+  "params": {
+    "revision": "vuno106",
+    "range": "4",
+    "sawOn": false,
+    "pulseOn": true,
+    "subLevel": 0.8,
+    "noiseLevel": 0,
+    "pwmMode": "man",
+    "pwmAmt": 0,
+    "lfoRate": 0.3,
+    "lfoDelay": 0.1,
+    "lfoFilterAmt": 0,
+    "hpfMode": 1,
+    "cutoff": 0.62,
+    "resonance": 0.2,
+    "envAmt": 0,
+    "kbdTrack": 0.6,
+    "attack": 0,
+    "decay": 0.1,
+    "sustain": 1,
+    "release": 0.02,
+    "chorusMode": 2,
+    "masterVol": 0.667,
+    "vcaLevel": 0.6
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "vuno106.lfoRate",
+      "min": 0.3,
+      "max": 0.7,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "min": 0.4,
+      "max": 0.84,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.decay",
+      "min": 0.04,
+      "max": 0.16,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.release",
+      "min": 0,
+      "max": 0.12,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

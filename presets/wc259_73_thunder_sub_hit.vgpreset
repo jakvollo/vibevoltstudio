@@ -1,0 +1,105 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Thunder Sub Hit",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "wc259_73_thunder_sub_hit.vgpreset",
+  "params": {
+    "revision": "wc259_1975",
+    "polyMode": "poly",
+    "waveMorph": 0.2,
+    "foldTimbre": 0.45,
+    "foldSymmetry": 0.2,
+    "subLevel": 0.82,
+    "modMode": "track",
+    "modWave": "sine",
+    "modCoarse": -12,
+    "modFine": 0.02,
+    "fmIndex": 0.26,
+    "amAmt": 0,
+    "modToFold": 0,
+    "lpgMode": "both",
+    "lpgSpeed": "fast",
+    "lpgOffset": 0,
+    "lpgRes": 0.2,
+    "lpgDecay": 0.42,
+    "strikeAmt": 0.85,
+    "f1Attack": 0,
+    "f1Decay": 0.4,
+    "f1Curve": 0.6,
+    "f1Loop": false,
+    "f1Sync": false,
+    "f2Attack": 0,
+    "f2Decay": 0.2,
+    "f2Loop": false,
+    "f2Sync": false,
+    "f2ToFold": 0.3,
+    "f2ToFm": 0.4,
+    "f2ToPitch": 0.06,
+    "rndRate": 0.2,
+    "rndSmooth": 0.5,
+    "rndToFold": 0,
+    "rndToPitch": 0,
+    "glide": 0,
+    "masterVol": 0.675
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "THUNDER",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "wc259.fmIndex",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.52
+    },
+    {
+      "source": "macro1",
+      "target": "wc259.foldTimbre",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.15,
+      "max": 0.75
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.lpgDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.2,
+      "max": 0.64
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.f1Decay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.18,
+      "max": 0.62
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.amAmt",
+      "depth": 1,
+      "min": 0,
+      "max": 0.45
+    }
+  ]
+}

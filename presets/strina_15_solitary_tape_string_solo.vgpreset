@@ -1,0 +1,91 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "strina",
+  "name": "Solitary Tape String Solo",
+  "category": "Lead",
+  "author": "Factory",
+  "filename": "strina_15_solitary_tape_string_solo.vgpreset",
+  "params": {
+    "contraLevel": 0,
+    "celloLevel": 0.28,
+    "violaLevel": 0.66,
+    "violinLevel": 0.88,
+    "trumpetLevel": 0,
+    "hornLevel": 0.18,
+    "choirLevel": 0.26,
+    "choirVowel": 0.42,
+    "bassLevel": 0.28,
+    "paraphonic": false,
+    "crescendo": 0.14,
+    "sustain": 0.38,
+    "brilliance": 0.48,
+    "vibRate": 0.42,
+    "vibDepth": 0.32,
+    "vibDelay": 0.24,
+    "ensembleMode": "off",
+    "ensDepth": 0,
+    "ensRate": 0.5,
+    "stereoWidth": 0.5,
+    "phaserOn": true,
+    "phaserRate": 0.32,
+    "phaserDepth": 0.46,
+    "masterVol": 0.649
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "ENSEMBLE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "strina.brilliance",
+      "min": 0.48,
+      "max": 0.82,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "strina.phaserDepth",
+      "min": 0.46,
+      "max": 0.76,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "strina.brilliance",
+      "min": 0.192,
+      "max": 0.768,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "strina.ensDepth",
+      "min": 0,
+      "max": 0.12,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "strina.vibDepth",
+      "min": 0.128,
+      "max": 0.512,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

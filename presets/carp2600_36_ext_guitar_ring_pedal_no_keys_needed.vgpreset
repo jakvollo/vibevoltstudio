@@ -1,0 +1,103 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "carp2600",
+  "name": "EXT Guitar Ring Pedal (no keys needed)",
+  "category": "SFX & Perc",
+  "description": "Ring modulator pedal for guitar. Silent until the strings sound.",
+  "descriptionPl": "Kostka z modulacją pierścieniową do gitary. Milczy, dopóki struny nie zagrają.",
+  "author": "Factory",
+  "filename": "carp2600_36_ext_guitar_ring_pedal_no_keys_needed.vgpreset",
+  "params": {
+    "extTone": 1,
+    "extToneNote": 43,
+    "vco1Level": 0.7,
+    "vco2Level": 0.55,
+    "vco2Wave": 3,
+    "vco2Coarse": 0,
+    "vco2Fine": 0.08,
+    "vco3Level": 0.5,
+    "vco3Wave": 2,
+    "vco3Coarse": -12,
+    "vco3Fine": 0,
+    "vco3LfMode": false,
+    "cutoff": 0.64,
+    "resonance": 0.25,
+    "vcfAdsrAmt": 0.15,
+    "adsrAttack": 0.02,
+    "adsrDecay": 0.3,
+    "adsrSustain": 1,
+    "adsrRelease": 0.2,
+    "vcaSource": "adsr",
+    "springMix": 0.12,
+    "masterVol": 0.747,
+    "extRm": 1,
+    "extRmOsc": 7,
+    "extModGain": 1.3,
+    "extModKeep": true
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "carp2600.cutoff",
+      "min": 0.64,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "carp2600.shFilterMod",
+      "min": 0,
+      "max": 0.24,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "carp2600.cutoff",
+      "min": 0.4,
+      "max": 0.88,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "carp2600.adsrDecay",
+      "min": 0.12,
+      "max": 0.48,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "carp2600.adsrRelease",
+      "min": 0.08,
+      "max": 0.32,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "carp2600.arRelease",
+      "min": 0.128,
+      "max": 0.512,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

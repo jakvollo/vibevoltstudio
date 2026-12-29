@@ -1,0 +1,85 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "EXT Guitar Triggered Fifths (pick the strings)",
+  "category": "Pluck & Arp",
+  "description": "Each pluck starts a fifth on C3 by itself. Set the pitch in EXT MOD, NOTE.",
+  "descriptionPl": "Każde szarpnięcie struny samo odpala kwintę od C3. Wysokość ustawisz w EXT MOD, NOTE.",
+  "author": "Factory",
+  "filename": "vuno106_45_ext_guitar_triggered_fifths_pick_the_strings.vgpreset",
+  "params": {
+    "extTone": 2,
+    "extToneNote": 48,
+    "extToneChord": 2,
+    "sawOn": true,
+    "pulseOn": true,
+    "subLevel": 0.3,
+    "cutoff": 0.3,
+    "resonance": 0.35,
+    "envAmt": 0.6,
+    "attack": 0,
+    "decay": 0.4,
+    "sustain": 0,
+    "release": 0.3,
+    "chorusMode": 1,
+    "extRm": 0.3,
+    "extModGain": 1
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "vuno106.cutoff",
+      "min": 0.3,
+      "max": 0.66,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.pwmAmt",
+      "min": 0.45,
+      "max": 0.73,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "min": 0.12,
+      "max": 0.48,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.decay",
+      "min": 0.16,
+      "max": 0.64,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.release",
+      "min": 0.12,
+      "max": 0.48,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

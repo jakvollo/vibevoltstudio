@@ -1,0 +1,103 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "ovxa",
+  "name": "Hollow Fifth Organ",
+  "category": "Keys & Bells",
+  "author": "Factory",
+  "filename": "ovxa_32_hollow_fifth_organ.vgpreset",
+  "params": {
+    "revision": "ovxa_12",
+    "panSpread": 0.6,
+    "unison": false,
+    "lfoRate": 0.3,
+    "lfoShape": "sine",
+    "lfoOscAmt": 0,
+    "lfoFltAmt": 0,
+    "lfoPwmAmt": 0,
+    "osc1Pitch": 0,
+    "osc1Saw": false,
+    "osc1Pulse": true,
+    "osc2Pitch": 7,
+    "osc2Detune": 0.01,
+    "osc2Saw": false,
+    "osc2Pulse": true,
+    "pw": 0.5,
+    "osc2Sync": false,
+    "xmod": 0,
+    "noiseLevel": 0,
+    "cutoff": 0.6,
+    "resonance": 0.08,
+    "fltEnvAmt": 0,
+    "svfMorph": 0,
+    "svfBandpass": false,
+    "kbdTrack": true,
+    "fltAttack": 0.02,
+    "fltDecay": 0.42,
+    "fltSustain": 0.4,
+    "fltRelease": 0.35,
+    "ampAttack": 0.004,
+    "ampDecay": 0.45,
+    "ampSustain": 1,
+    "ampRelease": 0.08,
+    "fEnvOsc2": 0,
+    "masterVol": 0.598
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "ovxa.lfoOscAmt",
+      "min": 0,
+      "max": 0.12,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "ovxa.cutoff",
+      "min": 0.36,
+      "max": 0.84,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.fltDecay",
+      "min": 0.2,
+      "max": 0.64,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.ampDecay",
+      "min": 0.2,
+      "max": 0.7,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.ampRelease",
+      "min": 0.02,
+      "max": 0.14,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

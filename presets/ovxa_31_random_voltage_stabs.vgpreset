@@ -1,0 +1,103 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "ovxa",
+  "name": "Random Voltage Stabs",
+  "category": "Arp & Seq",
+  "author": "Factory",
+  "filename": "ovxa_31_random_voltage_stabs.vgpreset",
+  "params": {
+    "revision": "ovxa_12",
+    "panSpread": 0.6,
+    "unison": false,
+    "lfoRate": 0.66,
+    "lfoShape": "sh",
+    "lfoOscAmt": 0,
+    "lfoFltAmt": 0.62,
+    "lfoPwmAmt": 0,
+    "osc1Pitch": 0,
+    "osc1Saw": true,
+    "osc1Pulse": false,
+    "osc2Pitch": 0,
+    "osc2Detune": 0.08,
+    "osc2Saw": true,
+    "osc2Pulse": false,
+    "pw": 0.5,
+    "osc2Sync": false,
+    "xmod": 0,
+    "noiseLevel": 0,
+    "cutoff": 0.4,
+    "resonance": 0.52,
+    "fltEnvAmt": 0.2,
+    "svfMorph": 0,
+    "svfBandpass": false,
+    "kbdTrack": true,
+    "fltAttack": 0.02,
+    "fltDecay": 0.42,
+    "fltSustain": 0.4,
+    "fltRelease": 0.35,
+    "ampAttack": 0.01,
+    "ampDecay": 0.3,
+    "ampSustain": 0.5,
+    "ampRelease": 0.18,
+    "fEnvOsc2": 0,
+    "masterVol": 0.636
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "ovxa.lfoFltAmt",
+      "min": 0.62,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "ovxa.cutoff",
+      "min": 0.16,
+      "max": 0.64,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.fltDecay",
+      "min": 0.2,
+      "max": 0.64,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.ampDecay",
+      "min": 0.12,
+      "max": 0.48,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.ampRelease",
+      "min": 0.072,
+      "max": 0.288,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

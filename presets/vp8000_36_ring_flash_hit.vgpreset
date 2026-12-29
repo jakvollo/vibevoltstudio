@@ -1,0 +1,101 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vp8000",
+  "name": "Ring Flash Hit",
+  "category": "SFX & Perc",
+  "author": "Factory",
+  "filename": "vp8000_36_ring_flash_hit.vgpreset",
+  "params": {
+    "revision": "vp8000_1997",
+    "osc1Wave": "saw",
+    "osc1Ctrl1": 0.5,
+    "osc1Ctrl2": 0.66,
+    "osc2Wave": "saw",
+    "osc2Range": 17,
+    "osc2Fine": 0.05,
+    "osc2Pw": 0.4,
+    "oscBalance": 0.6,
+    "xmod": 0,
+    "ringMod": true,
+    "pitchEnvDepth": 0.4,
+    "pitchEnvDecay": 0.3,
+    "filterType": "lpf",
+    "slope24": true,
+    "cutoff": 0.55,
+    "resonance": 0.34,
+    "keyFollow": 0.6,
+    "fltEnvAmt": 0.66,
+    "fltAttack": 0,
+    "fltDecay": 0.2,
+    "fltSustain": 0,
+    "fltRelease": 0.14,
+    "ampAttack": 0,
+    "ampDecay": 0.24,
+    "ampSustain": 0,
+    "ampRelease": 0.16,
+    "unison": false,
+    "unisonMode": "mono",
+    "unisonDetune": 0.25,
+    "toneBass": 0.55,
+    "toneTreble": 0.6,
+    "chorusMix": 0.2,
+    "delayMix": 0,
+    "masterVol": 0.972
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "FLASH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "plate_140",
+    "reverbMix": 0.14,
+    "reverbDecay": 0.35
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "vp8000.pitchEnvDepth",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.5,
+      "max": 0.9
+    },
+    {
+      "source": "macro2",
+      "target": "vp8000.ampDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.08,
+      "max": 0.4
+    },
+    {
+      "source": "macro2",
+      "target": "vp8000.fltDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.06,
+      "max": 0.34
+    },
+    {
+      "source": "modWheel",
+      "target": "vp8000.resonance",
+      "depth": 1,
+      "min": 0.34,
+      "max": 0.89
+    }
+  ]
+}

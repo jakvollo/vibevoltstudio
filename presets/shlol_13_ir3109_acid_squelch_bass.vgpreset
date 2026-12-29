@@ -1,0 +1,82 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "shlol",
+  "name": "IR3109 Acid Squelch Bass",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "shlol_13_ir3109_acid_squelch_bass.vgpreset",
+  "params": {
+    "revision": "nova_mod",
+    "range": "16",
+    "sawLevel": 0.85,
+    "pulseLevel": 0.85,
+    "subLevel": 0.75,
+    "subMode": "2oct_pulse",
+    "cutoff": 0.24,
+    "resonance": 0.84,
+    "envAmt": 0.92,
+    "attack": 0,
+    "decay": 0.28,
+    "sustain": 0.12,
+    "release": 0.16,
+    "portamento": 0.08,
+    "masterVol": 0.843
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "shlol.cutoff",
+      "min": 0.24,
+      "max": 0.62,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.resonance",
+      "min": 0.62,
+      "max": 0.84,
+      "depth": -1
+    },
+    {
+      "source": "macro1",
+      "target": "shlol.cutoff",
+      "min": 0.096,
+      "max": 0.384,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.decay",
+      "min": 0.112,
+      "max": 0.448,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.release",
+      "min": 0.064,
+      "max": 0.256,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

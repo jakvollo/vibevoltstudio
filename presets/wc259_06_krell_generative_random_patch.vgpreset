@@ -1,0 +1,101 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Krell Generative Random Patch",
+  "category": "Arp & Seq",
+  "author": "Factory",
+  "filename": "wc259_06_krell_generative_random_patch.vgpreset",
+  "params": {
+    "waveMorph": 0.28,
+    "foldTimbre": 0.58,
+    "foldSymmetry": 0.62,
+    "subLevel": 0.18,
+    "modMode": "track",
+    "modWave": "sine",
+    "modCoarse": 12,
+    "modFine": 0.02,
+    "fmIndex": 0.38,
+    "amAmt": 0.16,
+    "modToFold": 0.32,
+    "lpgMode": "both",
+    "lpgSpeed": "med",
+    "lpgOffset": 0,
+    "lpgRes": 0.42,
+    "lpgDecay": 0.46,
+    "strikeAmt": 0.78,
+    "f1Attack": 0.008,
+    "f1Decay": 0.36,
+    "f1Curve": 0.7,
+    "f1Loop": true,
+    "f2Attack": 0.015,
+    "f2Decay": 0.28,
+    "f2Loop": true,
+    "f2ToFold": 0.58,
+    "f2ToFm": 0.34,
+    "f2ToPitch": 0,
+    "rndRate": 0.54,
+    "rndSmooth": 0.12,
+    "rndToFold": 0.68,
+    "rndToPitch": 0,
+    "polyMode": "mono",
+    "glide": 0,
+    "masterVol": 0.591
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TIMBRE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "wc259.foldTimbre",
+      "min": 0.58,
+      "max": 0.94,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.fmIndex",
+      "min": 0.38,
+      "max": 0.62,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "wc259.foldTimbre",
+      "min": 0.33,
+      "max": 0.83,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.lpgDecay",
+      "min": 0.184,
+      "max": 0.736,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.f1Decay",
+      "min": 0.16,
+      "max": 0.56,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

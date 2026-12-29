@@ -1,0 +1,95 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "ovxa",
+  "name": "Torn Sync Lead",
+  "category": "Lead",
+  "author": "Factory",
+  "filename": "ovxa_28_torn_sync_lead.vgpreset",
+  "params": {
+    "revision": "ovxa_12",
+    "panSpread": 0.6,
+    "unison": false,
+    "lfoRate": 0.3,
+    "lfoShape": "sine",
+    "lfoOscAmt": 0,
+    "lfoFltAmt": 0,
+    "lfoPwmAmt": 0,
+    "osc1Pitch": 0,
+    "osc1Saw": false,
+    "osc1Pulse": false,
+    "osc2Pitch": 7,
+    "osc2Detune": 0.08,
+    "osc2Saw": true,
+    "osc2Pulse": false,
+    "pw": 0.5,
+    "osc2Sync": true,
+    "xmod": 0,
+    "noiseLevel": 0,
+    "cutoff": 0.7,
+    "resonance": 0.18,
+    "fltEnvAmt": 0.4,
+    "svfMorph": 0,
+    "svfBandpass": false,
+    "kbdTrack": true,
+    "fltAttack": 0.02,
+    "fltDecay": 0.6,
+    "fltSustain": 0.25,
+    "fltRelease": 0.35,
+    "ampAttack": 0.01,
+    "ampDecay": 0.45,
+    "ampSustain": 0.9,
+    "ampRelease": 0.2,
+    "fEnvOsc2": 0.62,
+    "masterVol": 0.667
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "BITE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "ovxa.fEnvOsc2",
+      "min": 0.62,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "ovxa.cutoff",
+      "min": 0.46,
+      "max": 0.94,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.resonance",
+      "min": 0.072,
+      "max": 0.288,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.fltEnvAmt",
+      "min": 0.18,
+      "max": 0.62,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

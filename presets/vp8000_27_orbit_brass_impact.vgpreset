@@ -1,0 +1,98 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vp8000",
+  "name": "Orbit Brass Impact",
+  "category": "SFX & Perc",
+  "author": "Factory",
+  "filename": "vp8000_27_orbit_brass_impact.vgpreset",
+  "params": {
+    "osc1Wave": "saw",
+    "osc1Ctrl1": 0.72,
+    "osc1Ctrl2": 0.58,
+    "osc2Wave": "square",
+    "osc2Range": 7,
+    "osc2Fine": 0.08,
+    "osc2Pw": 0.38,
+    "osc2Sync": true,
+    "ringMod": true,
+    "cutoff": 0.68,
+    "resonance": 0.18,
+    "fltEnvAmt": 0.72,
+    "keyFollow": 0.48,
+    "fltAttack": 0.001,
+    "fltDecay": 0.24,
+    "fltSustain": 0.08,
+    "fltRelease": 0.16,
+    "ampAttack": 0.001,
+    "ampDecay": 0.3,
+    "ampSustain": 0.16,
+    "ampRelease": 0.18,
+    "chorusMix": 0.12,
+    "masterVol": 0.659
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "vp8000.cutoff",
+      "min": 0.68,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vp8000.resonance",
+      "min": 0.18,
+      "max": 0.4,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vp8000.cutoff",
+      "min": 0.44,
+      "max": 0.92,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vp8000.fltDecay",
+      "min": 0.096,
+      "max": 0.384,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vp8000.ampDecay",
+      "min": 0.12,
+      "max": 0.48,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vp8000.ampRelease",
+      "min": 0.072,
+      "max": 0.288,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

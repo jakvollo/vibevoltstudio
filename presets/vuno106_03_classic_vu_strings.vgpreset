@@ -1,0 +1,85 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "Classic VU Strings",
+  "category": "Strings & Choir",
+  "author": "Factory",
+  "filename": "vuno106_03_classic_vu_strings.vgpreset",
+  "params": {
+    "revision": "vuno106",
+    "range": "8",
+    "sawOn": true,
+    "pulseOn": true,
+    "subLevel": 0.2,
+    "pwmMode": "lfo",
+    "pwmAmt": 0.55,
+    "lfoRate": 0.38,
+    "hpfMode": 2,
+    "cutoff": 0.58,
+    "resonance": 0.15,
+    "envAmt": 0.3,
+    "attack": 0.45,
+    "decay": 0.5,
+    "sustain": 0.85,
+    "release": 0.6,
+    "chorusMode": 2,
+    "vcaLevel": 0.627
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SWELL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "vuno106.cutoff",
+      "min": 0.58,
+      "max": 0.92,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.lfoFilterAmt",
+      "min": 0,
+      "max": 0.28,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "min": 0.36,
+      "max": 0.8,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.attack",
+      "min": 0.15,
+      "max": 0.75,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.release",
+      "min": 0.4,
+      "max": 0.8,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Triplet Glass Rain",
+  "category": "Arp & Seq",
+  "author": "Factory",
+  "filename": "wc259_34_triplet_glass_rain.vgpreset",
+  "params": {
+    "revision": "wc259_1975",
+    "polyMode": "poly",
+    "waveMorph": 0.05,
+    "foldTimbre": 0.35,
+    "foldSymmetry": 0.2,
+    "subLevel": 0.1,
+    "modMode": "track",
+    "modWave": "sine",
+    "modCoarse": 19,
+    "modFine": 0.02,
+    "fmIndex": 0.26,
+    "amAmt": 0,
+    "modToFold": 0,
+    "lpgMode": "both",
+    "lpgSpeed": "med",
+    "lpgOffset": 0.05,
+    "lpgRes": 0.2,
+    "lpgDecay": 0.2,
+    "strikeAmt": 0.5,
+    "f1Attack": 0,
+    "f1Decay": 0.25,
+    "f1Curve": 0.55,
+    "f1Loop": true,
+    "f1Sync": true,
+    "f2Attack": 0.02,
+    "f2Decay": 0.4,
+    "f2Loop": false,
+    "f2Sync": false,
+    "f2ToFold": 0.3,
+    "f2ToFm": 0.2,
+    "f2ToPitch": 0,
+    "rndRate": 0.2,
+    "rndSmooth": 0.5,
+    "rndToFold": 0,
+    "rndToPitch": 0,
+    "glide": 0,
+    "masterVol": 0.71
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "GLASS",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "DROPS",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbMix": 0.26,
+    "reverbDecay": 0.7
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "wc259.fmIndex",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.52
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.lpgDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.02,
+      "max": 0.38
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.foldTimbre",
+      "depth": 1,
+      "min": 0.35,
+      "max": 0.8
+    }
+  ]
+}

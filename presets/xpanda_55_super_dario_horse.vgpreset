@@ -1,0 +1,112 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "xpanda",
+  "name": "Super Dario Horse",
+  "category": "Lead",
+  "author": "Factory",
+  "filename": "xpanda_55_super_dario_horse.vgpreset",
+  "params": {
+    "revision": "xpanda_1984",
+    "polyMode": "poly",
+    "panSpread": 0.1,
+    "vco1Pitch": 0,
+    "vco1Tri": false,
+    "vco1Saw": false,
+    "vco1Pulse": true,
+    "vco1Pw": 0.5,
+    "vco1Level": 0.9,
+    "vco2Pitch": -8,
+    "vco2Fine": 0,
+    "vco2Tri": false,
+    "vco2Saw": false,
+    "vco2Pulse": true,
+    "vco2Pw": 0.5,
+    "vco2Sync": false,
+    "vco2Level": 0.75,
+    "fmAmt": 0,
+    "noiseLevel": 0,
+    "filterMode": "lp4",
+    "cutoff": 1,
+    "resonance": 0,
+    "fltEnvAmt": 0,
+    "kbdTrack": 0.6,
+    "env1Attack": 0,
+    "env1Decay": 0.3,
+    "env1Sustain": 0,
+    "env1Release": 0.2,
+    "env2Attack": 0,
+    "env2Decay": 0.3,
+    "env2Sustain": 0.4,
+    "env2Release": 0.04,
+    "env3Delay": 0,
+    "env3Attack": 0,
+    "env3Decay": 0.5,
+    "env3Sustain": 1,
+    "env3Release": 0.3,
+    "lfo1Rate": 0.6,
+    "lfo1Shape": "square",
+    "lfo2Rate": 0.62,
+    "lfo2Shape": "sine",
+    "rampTime": 0.3,
+    "masterVol": 0.634,
+    "mod3Src": "lfo2",
+    "mod3Dst": "vco12Pitch",
+    "mod3Amt": 0
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "DUO",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SNAP",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "driveEnabled": true,
+    "driveModel": "bitcrusher",
+    "driveAmount": 0.16,
+    "driveMix": 0.25
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "xpanda.vco2Level",
+      "depth": -1,
+      "bipolar": true,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "source": "macro2",
+      "target": "xpanda.env2Decay",
+      "depth": -1,
+      "bipolar": true,
+      "min": 0.16,
+      "max": 0.44
+    },
+    {
+      "source": "macro2",
+      "target": "xpanda.env2Sustain",
+      "depth": -1,
+      "bipolar": true,
+      "min": 0.1,
+      "max": 0.7
+    },
+    {
+      "source": "modWheel",
+      "target": "xpanda.mod3Amt",
+      "depth": 1,
+      "min": 0.5,
+      "max": 0.55
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "modelv",
+  "name": "Baroque Harpsichord",
+  "category": "Keys & Bells",
+  "author": "Factory",
+  "filename": "modelv_10_baroque_harpsichord.vgpreset",
+  "params": {
+    "revision": "rev2_ua726",
+    "osc1Range": "8",
+    "osc1Wave": 5,
+    "osc1On": true,
+    "osc1Vol": 0.85,
+    "osc2Range": "4",
+    "osc2Detune": 0.03,
+    "osc2Wave": 2,
+    "osc2On": true,
+    "osc2Vol": 0.72,
+    "osc3Range": "8",
+    "osc3Detune": -0.03,
+    "osc3Wave": 5,
+    "osc3On": true,
+    "osc3Vol": 0.68,
+    "cutoff": 0.48,
+    "emphasis": 0.25,
+    "contourAmt": 0.62,
+    "fltAttack": 0,
+    "fltDecay": 0.24,
+    "fltSustain": 0.05,
+    "ampAttack": 0,
+    "ampDecay": 0.36,
+    "ampSustain": 0.08,
+    "decaySwitch": true
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "modelv.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "modelv.cutoff",
+      "min": 0.48,
+      "max": 0.84,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "modelv.emphasis",
+      "min": 0.25,
+      "max": 0.47,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "modelv.cutoff",
+      "min": 0.26,
+      "max": 0.7,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "modelv.fltDecay",
+      "min": 0.096,
+      "max": 0.384,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "modelv.ampDecay",
+      "min": 0.144,
+      "max": 0.576,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

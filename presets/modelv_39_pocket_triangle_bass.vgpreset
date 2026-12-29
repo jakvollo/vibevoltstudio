@@ -1,0 +1,86 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "modelv",
+  "name": "Pocket Triangle Bass",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "modelv_39_pocket_triangle_bass.vgpreset",
+  "params": {
+    "revision": "rev1_discrete",
+    "osc1Range": "16",
+    "osc1Wave": 0,
+    "osc1On": true,
+    "osc1Vol": 0.9,
+    "osc2Range": "16",
+    "osc2Detune": 0,
+    "osc2Wave": 3,
+    "osc2On": false,
+    "osc2Vol": 0.6,
+    "osc3Range": "32",
+    "osc3Detune": 0,
+    "osc3Wave": 0,
+    "osc3On": true,
+    "osc3Vol": 0.3,
+    "noiseOn": false,
+    "cutoff": 0.6,
+    "emphasis": 0.12,
+    "contourAmt": 0.1,
+    "glide": 0,
+    "glideOn": false,
+    "fltAttack": 0,
+    "fltDecay": 0.24,
+    "fltSustain": 0.2,
+    "ampAttack": 0,
+    "ampDecay": 0.4,
+    "ampSustain": 0.85,
+    "masterVol": 0.675
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SUB",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "driveEnabled": true,
+    "driveModel": "bitcrusher",
+    "driveAmount": 0.35,
+    "driveMix": 0.3
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "modelv.cutoff",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.3,
+      "max": 0.9
+    },
+    {
+      "source": "macro2",
+      "target": "modelv.osc3Vol",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.6
+    },
+    {
+      "source": "modWheel",
+      "target": "modelv.emphasis",
+      "depth": 1,
+      "min": 0.12,
+      "max": 0.67
+    }
+  ]
+}

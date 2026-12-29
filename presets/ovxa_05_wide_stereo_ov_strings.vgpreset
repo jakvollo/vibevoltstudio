@@ -1,0 +1,87 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "ovxa",
+  "name": "Wide Stereo OV Strings",
+  "category": "Strings & Choir",
+  "author": "Factory",
+  "filename": "ovxa_05_wide_stereo_ov_strings.vgpreset",
+  "params": {
+    "revision": "ovxa_12",
+    "osc1Saw": true,
+    "osc1Pulse": true,
+    "osc2Saw": true,
+    "osc2Detune": 0.2,
+    "pw": 0.4,
+    "lfoPwmAmt": 0.38,
+    "cutoff": 0.58,
+    "resonance": 0.18,
+    "fltEnvAmt": 0.32,
+    "panSpread": 0.95,
+    "fltAttack": 0.36,
+    "fltDecay": 0.65,
+    "fltSustain": 0.72,
+    "fltRelease": 0.62,
+    "ampAttack": 0.3,
+    "ampDecay": 0.5,
+    "ampSustain": 0.88,
+    "ampRelease": 0.62,
+    "masterVol": 0.59
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SWELL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "ovxa.cutoff",
+      "min": 0.58,
+      "max": 0.94,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "ovxa.lfoFltAmt",
+      "min": 0,
+      "max": 0.26,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "ovxa.cutoff",
+      "min": 0.34,
+      "max": 0.82,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.ampAttack",
+      "min": 0,
+      "max": 0.6,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.ampRelease",
+      "min": 0.42,
+      "max": 0.82,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

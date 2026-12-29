@@ -1,0 +1,112 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "ovxa",
+  "name": "Village Pizzicato",
+  "category": "Pluck & Arp",
+  "author": "Factory",
+  "filename": "ovxa_40_village_pizzicato.vgpreset",
+  "params": {
+    "revision": "ovxa_12",
+    "panSpread": 0.4,
+    "unison": false,
+    "osc1Pitch": 0,
+    "osc1Saw": true,
+    "osc1Pulse": false,
+    "osc2Pitch": 0,
+    "osc2Detune": 0.1,
+    "osc2Saw": false,
+    "osc2Pulse": true,
+    "pw": 0.3,
+    "osc2Sync": false,
+    "xmod": 0,
+    "noiseLevel": 0.04,
+    "cutoff": 0.36,
+    "resonance": 0.18,
+    "fltEnvAmt": 0.46,
+    "svfMorph": 0,
+    "svfBandpass": false,
+    "kbdTrack": true,
+    "lfoRate": 0.3,
+    "lfoShape": "sine",
+    "lfoOscAmt": 0,
+    "lfoFltAmt": 0,
+    "lfoPwmAmt": 0,
+    "fltAttack": 0,
+    "fltDecay": 0.2,
+    "fltSustain": 0,
+    "fltRelease": 0.18,
+    "ampAttack": 0,
+    "ampDecay": 0.26,
+    "ampSustain": 0,
+    "ampRelease": 0.2,
+    "fEnvOsc2": 0,
+    "masterVol": 1
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "PLUCK",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "modEnabled": true,
+    "modMode": "chorus",
+    "modMix": 0.18,
+    "reverbEnabled": true,
+    "reverbModel": "plate_140",
+    "reverbMix": 0.22,
+    "reverbDecay": 0.5
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "ovxa.fltEnvAmt",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.21,
+      "max": 0.71
+    },
+    {
+      "source": "macro1",
+      "target": "ovxa.cutoff",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.2,
+      "max": 0.52
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.ampDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.08,
+      "max": 0.44
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.fltDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.06,
+      "max": 0.34
+    },
+    {
+      "source": "modWheel",
+      "target": "ovxa.cutoff",
+      "depth": 1,
+      "min": 0.36,
+      "max": 0.76
+    }
+  ]
+}

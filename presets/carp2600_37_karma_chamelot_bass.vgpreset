@@ -1,0 +1,101 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "carp2600",
+  "name": "Karma Chamelot Bass",
+  "category": "Bass",
+  "description": "Rubbery jazz-funk bass. Leave space between the notes.",
+  "descriptionPl": "Gumowy bas jazz-funkowy. Zostaw miejsce między nutami.",
+  "author": "Factory",
+  "filename": "carp2600_37_karma_chamelot_bass.vgpreset",
+  "params": {
+    "vco1Coarse": -12,
+    "vco1Wave": 0,
+    "vco2Coarse": -12,
+    "vco2Fine": 0.04,
+    "vco2Wave": 2,
+    "vco2Pw": 0.4,
+    "vco3Level": 0,
+    "vco1Level": 0.82,
+    "vco2Level": 0.5,
+    "cutoff": 0.3,
+    "resonance": 0.46,
+    "vcfAdsrAmt": 0.5,
+    "kbdTrack": 0.6,
+    "adsrAttack": 0,
+    "adsrDecay": 0.32,
+    "adsrSustain": 0.16,
+    "adsrRelease": 0.2,
+    "arAttack": 0,
+    "arRelease": 0.18,
+    "vcaSource": "ar",
+    "portamento": 0.03,
+    "springMix": 0,
+    "masterVol": 0.848
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {},
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "carp2600.cutoff",
+      "min": 0.3,
+      "max": 0.68,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "carp2600.shFilterMod",
+      "min": 0,
+      "max": 0.24,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "carp2600.cutoff",
+      "min": 0.12,
+      "max": 0.48,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "carp2600.adsrDecay",
+      "min": 0.128,
+      "max": 0.512,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "carp2600.adsrRelease",
+      "min": 0.08,
+      "max": 0.32,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "carp2600.arRelease",
+      "min": 0.072,
+      "max": 0.288,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

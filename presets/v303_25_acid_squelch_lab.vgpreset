@@ -1,0 +1,110 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "v303",
+  "name": "Acid Squelch Lab",
+  "category": "Workshop",
+  "author": "Factory",
+  "filename": "v303_25_acid_squelch_lab.vgpreset",
+  "params": {
+    "wave": "saw",
+    "bpm": 132,
+    "masterVol": 0.585,
+    "shuffle": 0.08,
+    "cutoff": 0.28,
+    "resonance": 0.76,
+    "envMod": 0.74,
+    "decay": 0.34,
+    "accent": 0.86,
+    "overdrive": 0.26,
+    "glideMs": 52
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "SQUELCH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "GRIT",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "v303Steps": [
+    76,
+    12,
+    143,
+    19,
+    12,
+    268,
+    88,
+    19,
+    12,
+    145,
+    15,
+    12,
+    74,
+    140,
+    24,
+    19
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "space_vibe_201",
+    "delayMix": 0.18,
+    "delayFeedback": 0.34
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "v303.cutoff",
+      "min": 0.12,
+      "max": 0.72,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "v303.resonance",
+      "min": 0.45,
+      "max": 0.94,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.overdrive",
+      "min": 0,
+      "max": 0.68,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.decay",
+      "min": 0.16,
+      "max": 0.74,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "modWheel",
+      "target": "v303.cutoff",
+      "min": 0.28,
+      "max": 0.78,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "v303.envMod",
+      "min": 0.74,
+      "max": 0.98,
+      "depth": 1
+    }
+  ]
+}

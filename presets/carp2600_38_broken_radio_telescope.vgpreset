@@ -1,0 +1,295 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "carp2600",
+  "name": "Broken Radio Telescope",
+  "category": "Arp & Seq",
+  "description": "Glassy pings bounce off a dish somewhere far away, over a soft low hum. The mod wheel sets the rhythm, from single calls to a dense dialogue.",
+  "descriptionPl": "Szklane sygnały odbijają się od czaszy gdzieś daleko, nad miękkim niskim pomrukiem. Mod wheel ustawia rytm: od pojedynczych wezwań do gęstego dialogu.",
+  "author": "Factory",
+  "filename": "carp2600_38_broken_radio_telescope.vgpreset",
+  "params": {
+    "masterVol": 0.85,
+    "revision": "rev2_4072",
+    "vco1Coarse": 0,
+    "vco1Fine": 0,
+    "vco1Wave": 1,
+    "vco1LfMode": false,
+    "vco2Coarse": 12,
+    "vco2Fine": 0.02,
+    "vco2Pw": 0.5,
+    "vco2FmAmt": 0,
+    "vco2Wave": 1,
+    "vco2Sync": false,
+    "vco3Coarse": 0,
+    "vco3Fine": -0.02,
+    "vco3Wave": 2,
+    "vco3LfMode": false,
+    "shRate": 0.4,
+    "shVcoMod": 0,
+    "shFilterMod": 0,
+    "noiseColor": "pink",
+    "vco1Level": 0.06,
+    "vco2Level": 0.75,
+    "vco3Level": 0.5,
+    "ringModLevel": 0.12,
+    "noiseLevel": 0.01,
+    "cutoff": 0.2,
+    "resonance": 0.62,
+    "vcfAdsrAmt": 0,
+    "vcfVco2Fm": 0,
+    "kbdTrack": 0.8,
+    "adsrAttack": 0.02,
+    "adsrDecay": 0.5,
+    "adsrSustain": 1,
+    "adsrRelease": 0.45,
+    "arAttack": 0.05,
+    "arRelease": 0.5,
+    "vcaSource": "adsr",
+    "portamento": 0,
+    "springMix": 0.3
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "SIGNAL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "STATIC",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "space_vibe_201",
+    "delayTimeLSync": true,
+    "delayTimeRSync": true,
+    "delayTimeL": 0.5954,
+    "delayTimeR": 0.5954,
+    "delayMix": 0.3,
+    "delayFeedback": 0.48,
+    "delayFlutter": 0.05,
+    "reverbEnabled": true,
+    "reverbModel": "ambient_space",
+    "reverbMix": 0.3,
+    "reverbDecay": 0.8
+  },
+  "modRoutes": [
+    {
+      "source": "lfo1",
+      "target": "carp2600.cutoff",
+      "min": 0.1,
+      "max": 1,
+      "depth": 0.4667
+    },
+    {
+      "source": "lfo2",
+      "target": "carp2600.cutoff",
+      "min": 0.1,
+      "max": 1,
+      "depth": 0.3333
+    },
+    {
+      "source": "lfo2",
+      "target": "carp2600.ringModLevel",
+      "min": 0,
+      "max": 0.74,
+      "depth": 0.6757
+    },
+    {
+      "source": "lfo5",
+      "target": "carp2600.vco2Coarse",
+      "min": 0.75,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "lfo3",
+      "target": "carp2600.resonance",
+      "min": 0.5,
+      "max": 0.92,
+      "depth": 0.4286
+    },
+    {
+      "source": "lfo3",
+      "target": "carp2600.noiseLevel",
+      "min": 0,
+      "max": 0.08,
+      "depth": 0.75,
+      "curve": "exp"
+    },
+    {
+      "source": "lfo3",
+      "target": "fx.carp2600.delayFlutter",
+      "min": 0.05,
+      "max": 0.3,
+      "depth": 1
+    },
+    {
+      "source": "lfo4",
+      "target": "mod.lfo2.rate",
+      "min": 0.364,
+      "max": 0.909,
+      "depth": 0.3333
+    },
+    {
+      "source": "lfo4",
+      "target": "mod.lfo1.depth",
+      "min": 0.6,
+      "max": 1,
+      "depth": -1
+    },
+    {
+      "source": "lfo4",
+      "target": "mod.lfo5.rate",
+      "min": 0.091,
+      "max": 0.546,
+      "depth": 0.4
+    },
+    {
+      "source": "lfo3",
+      "target": "fx.carp2600.delayFeedback",
+      "min": 0.457,
+      "max": 0.648,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "mod.lfo1.rate",
+      "min": 0.273,
+      "max": 0.728,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "mod.lfo2.rate",
+      "min": 0.364,
+      "max": 0.909,
+      "depth": 0.6667
+    },
+    {
+      "source": "modWheel",
+      "target": "mod.lfo5.rate",
+      "min": 0.091,
+      "max": 0.546,
+      "depth": 0.6
+    },
+    {
+      "source": "modWheel",
+      "target": "mod.lfo2.depth",
+      "min": 0.5,
+      "max": 0.95,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "carp2600.cutoff",
+      "min": 0.1,
+      "max": 1,
+      "depth": 0.2222,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "carp2600.resonance",
+      "min": 0.5,
+      "max": 0.92,
+      "depth": 0.5714,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "carp2600.noiseLevel",
+      "min": 0,
+      "max": 0.08,
+      "depth": 0.25,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "carp2600.ringModLevel",
+      "min": 0,
+      "max": 0.74,
+      "depth": 0.3243,
+      "bipolar": true
+    }
+  ],
+  "modLfos": [
+    {
+      "id": 1,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "CALL",
+      "shape": "expDecay",
+      "rate": 0.273
+    },
+    {
+      "id": 2,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 0.5,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "ANSWER",
+      "shape": "expDecay",
+      "rate": 0.364
+    },
+    {
+      "id": 3,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": false,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "DRIFT",
+      "shape": "smoothRnd",
+      "rate": 0.214
+    },
+    {
+      "id": 4,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "OPERATOR",
+      "shape": "sh",
+      "rate": 0.182
+    },
+    {
+      "id": 5,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "DISH",
+      "shape": "square",
+      "rate": 0.091
+    }
+  ]
+}

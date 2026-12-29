@@ -1,0 +1,76 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "carp2600",
+  "name": "EXT Talking Lead (feed voice)",
+  "category": "Lead",
+  "description": "Voice shapes the loudness and colour of a held lead note.",
+  "descriptionPl": "Głos kształtuje głośność i barwę trzymanego dźwięku.",
+  "author": "Factory",
+  "filename": "carp2600_35_ext_talking_lead_feed_voice.vgpreset",
+  "params": {
+    "extAm": 0.7,
+    "extRm": 0.35,
+    "extFm": 0.12,
+    "extAmOsc": 7,
+    "extRmOsc": 1,
+    "extFmOsc": 2,
+    "extModGain": 1.3
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "BITE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "carp2600.vco2FmAmt",
+      "min": 0,
+      "max": 0.26,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "carp2600.cutoff",
+      "min": 0.54,
+      "max": 0.88,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "carp2600.cutoff",
+      "min": 0.3,
+      "max": 0.78,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "carp2600.resonance",
+      "min": 0.152,
+      "max": 0.608,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "carp2600.vcfAdsrAmt",
+      "min": 0.4,
+      "max": 0.84,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

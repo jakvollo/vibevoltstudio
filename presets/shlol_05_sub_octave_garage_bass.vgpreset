@@ -1,0 +1,81 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "shlol",
+  "name": "Sub-Octave Garage Bass",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "shlol_05_sub_octave_garage_bass.vgpreset",
+  "params": {
+    "revision": "stock_gray",
+    "range": "16",
+    "sawLevel": 0.2,
+    "pulseLevel": 0.7,
+    "subLevel": 0.95,
+    "subMode": "1oct",
+    "cutoff": 0.2,
+    "resonance": 0.28,
+    "envAmt": 0.55,
+    "attack": 0,
+    "decay": 0.26,
+    "sustain": 0.22,
+    "release": 0.16,
+    "masterVol": 0.685
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "shlol.cutoff",
+      "min": 0.2,
+      "max": 0.58,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.resonance",
+      "min": 0.28,
+      "max": 0.5,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "shlol.cutoff",
+      "min": 0.08,
+      "max": 0.32,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.decay",
+      "min": 0.104,
+      "max": 0.416,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.release",
+      "min": 0.064,
+      "max": 0.256,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

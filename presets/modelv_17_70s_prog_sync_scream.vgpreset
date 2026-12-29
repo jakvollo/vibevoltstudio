@@ -1,0 +1,111 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "modelv",
+  "name": "70s Prog Sync Scream",
+  "category": "Lead",
+  "author": "Factory",
+  "filename": "modelv_17_70s_prog_sync_scream.vgpreset",
+  "params": {
+    "revision": "rev2_ua726",
+    "osc1Range": "8",
+    "osc1Wave": 2,
+    "osc1On": true,
+    "osc1Vol": 0.9,
+    "osc2Range": "4",
+    "osc2Detune": 0.16,
+    "osc2Wave": 4,
+    "osc2On": true,
+    "osc2Vol": 0.84,
+    "osc3Range": "LO",
+    "osc3Detune": 0,
+    "osc3Wave": 0,
+    "osc3On": false,
+    "osc3Control": false,
+    "oscModOn": true,
+    "filterModOn": false,
+    "modMix": 0.15,
+    "cutoff": 0.56,
+    "emphasis": 0.52,
+    "contourAmt": 0.54,
+    "glide": 0.16,
+    "glideOn": true,
+    "fltAttack": 0.008,
+    "fltDecay": 0.38,
+    "fltSustain": 0.58,
+    "ampAttack": 0.004,
+    "ampDecay": 0.35,
+    "ampSustain": 0.88,
+    "decaySwitch": true
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "BITE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "modelv.voiceAmp",
+      "min": 0.16,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "velocity",
+      "target": "modelv.cutoff",
+      "min": 0.22,
+      "max": 0.95,
+      "depth": 0.3
+    },
+    {
+      "source": "modWheel",
+      "target": "modelv.modMix",
+      "min": 0.15,
+      "max": 0.49,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "modelv.cutoff",
+      "min": 0.56,
+      "max": 0.86,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "modelv.cutoff",
+      "min": 0.34,
+      "max": 0.78,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "modelv.emphasis",
+      "min": 0.22,
+      "max": 0.82,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "modelv.contourAmt",
+      "min": 0.29,
+      "max": 0.79,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

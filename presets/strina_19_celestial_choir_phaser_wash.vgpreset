@@ -1,0 +1,106 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "strina",
+  "name": "Celestial Choir & Phaser Wash",
+  "category": "Strings & Choir",
+  "author": "Factory",
+  "filename": "strina_19_celestial_choir_phaser_wash.vgpreset",
+  "params": {
+    "revision": "vp33v_1979",
+    "contraLevel": 0.24,
+    "celloLevel": 0.42,
+    "violaLevel": 0.68,
+    "violinLevel": 0.74,
+    "trumpetLevel": 0,
+    "hornLevel": 0.22,
+    "choirLevel": 0.76,
+    "choirVowel": 0.46,
+    "bassLevel": 0.38,
+    "bassSplit": true,
+    "paraphonic": false,
+    "crescendo": 0.56,
+    "sustain": 0.74,
+    "brilliance": 0.72,
+    "vibRate": 0.22,
+    "vibDepth": 0.14,
+    "vibDelay": 0.42,
+    "ensembleMode": "choir",
+    "ensDepth": 0.8,
+    "ensRate": 0.48,
+    "stereoWidth": 0.94,
+    "phaserOn": true,
+    "phaserRate": 0.14,
+    "phaserDepth": 0.68,
+    "masterVol": 0.584
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "VOWEL MORPH",
+      "value": 0.46,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SWELL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbSize": 0.88,
+    "reverbDecay": 0.8,
+    "reverbMix": 0.4
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "strina.choirVowel",
+      "min": 0.05,
+      "max": 0.95,
+      "depth": 0.85
+    },
+    {
+      "source": "macro1",
+      "target": "strina.brilliance",
+      "min": 0.32,
+      "max": 0.92,
+      "depth": 0.4
+    },
+    {
+      "source": "modWheel",
+      "target": "strina.brilliance",
+      "min": 0.72,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "strina.phaserDepth",
+      "min": 0.68,
+      "max": 0.98,
+      "depth": 1
+    },
+    {
+      "source": "macro2",
+      "target": "strina.crescendo",
+      "min": 0.224,
+      "max": 0.896,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "strina.sustain",
+      "min": 0.49,
+      "max": 0.99,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

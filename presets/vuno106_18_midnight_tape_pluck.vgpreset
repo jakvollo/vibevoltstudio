@@ -1,0 +1,104 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "Midnight Tape Pluck",
+  "category": "Pluck & Arp",
+  "author": "Factory",
+  "filename": "vuno106_18_midnight_tape_pluck.vgpreset",
+  "params": {
+    "sawOn": true,
+    "pulseOn": true,
+    "pwmMode": "env",
+    "pwmAmt": 0.38,
+    "subLevel": 0.35,
+    "hpfMode": 1,
+    "cutoff": 0.36,
+    "resonance": 0.32,
+    "envAmt": 0.68,
+    "kbdTrack": 0.62,
+    "attack": 0.004,
+    "decay": 0.32,
+    "sustain": 0.12,
+    "release": 0.28,
+    "chorusMode": 1,
+    "vcaLevel": 0.72
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "chainOrder": "delay,reverb,drive,mod,eq,comp",
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayTimeL": 0.375,
+    "delayTimeR": 0.5,
+    "delayFeedback": 0.46,
+    "delayFlutter": 0.32,
+    "delayMix": 0.34,
+    "reverbEnabled": true,
+    "reverbModel": "vrs_room",
+    "reverbSize": 0.52,
+    "reverbMix": 0.24
+  },
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "vuno106.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.cutoff",
+      "min": 0.36,
+      "max": 0.72,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.pwmAmt",
+      "min": 0.38,
+      "max": 0.66,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "min": 0.144,
+      "max": 0.576,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.decay",
+      "min": 0.128,
+      "max": 0.512,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.release",
+      "min": 0.112,
+      "max": 0.448,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

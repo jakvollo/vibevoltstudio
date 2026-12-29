@@ -1,0 +1,113 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "carp2600",
+  "name": "CARP String Ensemble Warmth",
+  "category": "Strings & Choir",
+  "author": "Factory",
+  "filename": "carp2600_17_carp_string_ensemble_warmth.vgpreset",
+  "params": {
+    "revision": "rev2_4072",
+    "vco1Coarse": 0,
+    "vco1Wave": 0,
+    "vco2Coarse": 0,
+    "vco2Fine": 0.16,
+    "vco2Wave": 0,
+    "vco3Coarse": -12,
+    "vco3Fine": -0.14,
+    "vco3Wave": 0,
+    "vco3LfMode": false,
+    "vco1Level": 0.76,
+    "vco2Level": 0.76,
+    "vco3Level": 0.68,
+    "cutoff": 0.48,
+    "resonance": 0.22,
+    "vcfAdsrAmt": 0.4,
+    "kbdTrack": 0.7,
+    "adsrAttack": 0.36,
+    "adsrDecay": 0.65,
+    "adsrSustain": 0.74,
+    "adsrRelease": 0.58,
+    "vcaSource": "adsr",
+    "springMix": 0.42,
+    "masterVol": 0.626
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SWELL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "carp2600.voiceAmp",
+      "min": 0.16,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "velocity",
+      "target": "carp2600.cutoff",
+      "min": 0.2,
+      "max": 0.85,
+      "depth": 0.24
+    },
+    {
+      "source": "modWheel",
+      "target": "carp2600.cutoff",
+      "min": 0.48,
+      "max": 0.86,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "carp2600.shFilterMod",
+      "min": 0,
+      "max": 0.24,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "carp2600.cutoff",
+      "min": 0.24,
+      "max": 0.72,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "carp2600.adsrAttack",
+      "min": 0.06,
+      "max": 0.66,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "carp2600.arAttack",
+      "min": 0,
+      "max": 0.6,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "carp2600.adsrRelease",
+      "min": 0.38,
+      "max": 0.78,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

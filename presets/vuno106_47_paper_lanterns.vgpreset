@@ -1,0 +1,266 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "Paper Lanterns",
+  "category": "Pad",
+  "description": "A warm chorus pad with small lights inside: the filter picks out overtones of the chord like a hidden arpeggio, in a new rhythm every bar.",
+  "descriptionPl": "Ciepły pad z chorusem i światełkami w środku: filtr wyławia alikwoty akordu jak ukryte arpeggio, co takt w innym rytmie.",
+  "author": "Factory",
+  "filename": "vuno106_47_paper_lanterns.vgpreset",
+  "params": {
+    "revision": "vuno106",
+    "range": "8",
+    "sawOn": true,
+    "pulseOn": true,
+    "subLevel": 0.35,
+    "noiseLevel": 0,
+    "pwmMode": "man",
+    "pwmAmt": 0.2,
+    "lfoRate": 0.3,
+    "lfoDelay": 0,
+    "lfoPitchAmt": 0,
+    "lfoFilterAmt": 0,
+    "hpfMode": 1,
+    "cutoff": 0.3,
+    "resonance": 0.5,
+    "envAmt": 0.08,
+    "kbdTrack": 1,
+    "vcaMode": "env",
+    "vcaLevel": 0.583,
+    "attack": 0.28,
+    "decay": 0.7,
+    "sustain": 0.9,
+    "release": 0.58,
+    "chorusMode": 2
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "LIGHTS",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "RHYTHM",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayTimeLSync": true,
+    "delayTimeRSync": true,
+    "delayTimeL": 0.5954,
+    "delayTimeR": 0.5954,
+    "delayMix": 0.24,
+    "delayFeedback": 0.42,
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbMix": 0.3,
+    "reverbDecay": 0.76
+  },
+  "modRoutes": [
+    {
+      "source": "lfo1",
+      "target": "vuno106.cutoff",
+      "min": 0.3,
+      "max": 1,
+      "depth": 0.4286
+    },
+    {
+      "source": "lfo4",
+      "target": "vuno106.cutoff",
+      "min": 0.3,
+      "max": 1,
+      "depth": 0.3143
+    },
+    {
+      "source": "lfo2",
+      "target": "mod.lfo1.rate",
+      "min": 0.454,
+      "max": 1,
+      "depth": 0.3333
+    },
+    {
+      "source": "lfo2",
+      "target": "mod.lfo4.rate",
+      "min": 0,
+      "max": 0.637,
+      "depth": 0.2856
+    },
+    {
+      "source": "lfo3",
+      "target": "mod.lfo1.depth",
+      "min": 0.05,
+      "max": 1,
+      "depth": 0.4737
+    },
+    {
+      "source": "lfo2",
+      "target": "mod.lfo4.depth",
+      "min": 0.2,
+      "max": 0.8,
+      "depth": 1
+    },
+    {
+      "source": "env1",
+      "target": "vuno106.resonance",
+      "min": 0.38,
+      "max": 0.88,
+      "depth": 0.36
+    },
+    {
+      "source": "lfo3",
+      "target": "vuno106.pwmAmt",
+      "min": 0.2,
+      "max": 0.8,
+      "depth": 1
+    },
+    {
+      "source": "lfo3",
+      "target": "vuno106.subLevel",
+      "min": 0.35,
+      "max": 0.6,
+      "depth": 1
+    },
+    {
+      "source": "lfo3",
+      "target": "fx.vuno106.delayFeedback",
+      "min": 0.4,
+      "max": 0.591,
+      "depth": 1
+    },
+    {
+      "source": "lfo3",
+      "target": "fx.vuno106.reverbMix",
+      "min": 0.3,
+      "max": 0.42,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.resonance",
+      "min": 0.38,
+      "max": 0.88,
+      "depth": 0.48,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "mod.lfo1.depth",
+      "min": 0.05,
+      "max": 1,
+      "depth": 0.6316,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "mod.lfo1.rate",
+      "min": 0.454,
+      "max": 1,
+      "depth": 0.6667,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "mod.lfo4.rate",
+      "min": 0,
+      "max": 0.637,
+      "depth": 0.8569,
+      "bipolar": true
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.cutoff",
+      "min": 0.3,
+      "max": 1,
+      "depth": 0.4286
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.resonance",
+      "min": 0.38,
+      "max": 0.88,
+      "depth": 0.16
+    }
+  ],
+  "modLfos": [
+    {
+      "id": 1,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 0.35,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "LANTERNS",
+      "shape": "sh",
+      "rate": 0.636
+    },
+    {
+      "id": 2,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "BAR",
+      "shape": "sh",
+      "rate": 0.182
+    },
+    {
+      "id": 3,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": false,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "WIND",
+      "shape": "smoothRnd",
+      "rate": 0.299
+    },
+    {
+      "id": 4,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 0.2,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "STEPS",
+      "shape": "step8",
+      "rate": 0.182
+    }
+  ],
+  "modEnvs": [
+    {
+      "id": 1,
+      "visible": true,
+      "enabled": true,
+      "trigger": "midi",
+      "depth": 1,
+      "sensitivity": 0.55,
+      "smoothing": 0,
+      "name": "DUSK",
+      "attack": 0.75,
+      "decay": 0.9,
+      "sustain": 1,
+      "release": 0.6
+    }
+  ]
+}

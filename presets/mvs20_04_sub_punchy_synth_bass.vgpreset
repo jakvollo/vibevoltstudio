@@ -1,0 +1,90 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "mvs20",
+  "name": "Sub Punchy Synth Bass",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "mvs20_04_sub_punchy_synth_bass.vgpreset",
+  "params": {
+    "revision": "rev2_ota",
+    "vco1Wave": 1,
+    "vco1Scale": "16",
+    "vco2Wave": 1,
+    "vco2Scale": "16",
+    "vco2Pitch": -12,
+    "vco1Level": 0.88,
+    "vco2Level": 0.75,
+    "hpfCutoff": 0.1,
+    "hpfPeak": 0.48,
+    "hpfMgAmt": 0,
+    "hpfEg2Amt": 0,
+    "lpfCutoff": 0.24,
+    "lpfPeak": 0.42,
+    "mgFilterAmt": 0,
+    "eg2FilterAmt": 0.68,
+    "modAmt": 1,
+    "eg2Attack": 0,
+    "eg2Decay": 0.24,
+    "eg2Sustain": 0.12,
+    "eg2Release": 0.15,
+    "masterVol": 0.831
+  },
+  "mvs20Cables": [],
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "mvs20.lpfCutoff",
+      "min": 0.24,
+      "max": 0.62,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "mvs20.mgFilterAmt",
+      "min": 0,
+      "max": 0.28,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "mvs20.lpfCutoff",
+      "min": 0.096,
+      "max": 0.384,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "mvs20.eg2Decay",
+      "min": 0.096,
+      "max": 0.384,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "mvs20.eg2Release",
+      "min": 0.06,
+      "max": 0.24,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "mvs20",
+  "name": "OTA Bright Synth Lead",
+  "category": "Lead",
+  "author": "Factory",
+  "filename": "mvs20_06_ota_bright_synth_lead.vgpreset",
+  "params": {
+    "revision": "rev2_ota",
+    "vco1Wave": 1,
+    "vco1Scale": "8",
+    "vco2Wave": 2,
+    "vco2Scale": "4",
+    "vco2Pitch": 0.06,
+    "vco1Level": 0.8,
+    "vco2Level": 0.72,
+    "hpfCutoff": 0.12,
+    "hpfPeak": 0.25,
+    "lpfCutoff": 0.62,
+    "lpfPeak": 0.55,
+    "mgRate": 0.38,
+    "mgPitchAmt": 0.012,
+    "mgFilterAmt": 0.12,
+    "eg2FilterAmt": 0.5,
+    "modAmt": 1,
+    "eg2Attack": 0.01,
+    "eg2Decay": 0.35,
+    "eg2Sustain": 0.65,
+    "eg2Release": 0.3,
+    "portamento": 0.1,
+    "masterVol": 0.615
+  },
+  "mvs20Cables": [
+    {
+      "from": "wheel",
+      "to": "vco_freq"
+    }
+  ],
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "BITE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "mvs20.mgPitchAmt",
+      "min": 0.012,
+      "max": 0.252,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "mvs20.lpfCutoff",
+      "min": 0.62,
+      "max": 0.96,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "mvs20.lpfCutoff",
+      "min": 0.4,
+      "max": 0.84,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "mvs20.lpfPeak",
+      "min": 0.25,
+      "max": 0.85,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "mvs20.eg2FilterAmt",
+      "min": 0.3,
+      "max": 0.7,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

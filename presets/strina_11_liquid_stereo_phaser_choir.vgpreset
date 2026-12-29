@@ -1,0 +1,99 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "strina",
+  "name": "Liquid Stereo Phaser Choir",
+  "category": "Strings & Choir",
+  "author": "Factory",
+  "filename": "strina_11_liquid_stereo_phaser_choir.vgpreset",
+  "params": {
+    "contraLevel": 0.16,
+    "celloLevel": 0.32,
+    "violaLevel": 0.48,
+    "violinLevel": 0.38,
+    "trumpetLevel": 0,
+    "hornLevel": 0,
+    "choirLevel": 0.88,
+    "choirVowel": 0.54,
+    "bassLevel": 0.4,
+    "paraphonic": false,
+    "crescendo": 0.46,
+    "sustain": 0.72,
+    "brilliance": 0.66,
+    "vibRate": 0.2,
+    "vibDepth": 0.12,
+    "vibDelay": 0.5,
+    "ensembleMode": "choir",
+    "ensDepth": 0.8,
+    "ensRate": 0.48,
+    "stereoWidth": 0.96,
+    "phaserOn": true,
+    "phaserRate": 0.26,
+    "phaserDepth": 0.86,
+    "masterVol": 0.576
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "VOWEL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SWELL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "strina.brilliance",
+      "min": 0.66,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "strina.phaserDepth",
+      "min": 0.56,
+      "max": 0.86,
+      "depth": -1
+    },
+    {
+      "source": "macro1",
+      "target": "strina.choirVowel",
+      "min": 0.216,
+      "max": 0.864,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "strina.brilliance",
+      "min": 0.41,
+      "max": 0.91,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "strina.crescendo",
+      "min": 0.184,
+      "max": 0.736,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "strina.sustain",
+      "min": 0.47,
+      "max": 0.97,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

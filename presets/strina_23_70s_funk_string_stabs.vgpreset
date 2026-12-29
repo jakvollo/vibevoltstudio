@@ -1,0 +1,92 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "strina",
+  "name": "70s Funk String Stabs",
+  "category": "Brass & Poly",
+  "author": "Factory",
+  "filename": "strina_23_70s_funk_string_stabs.vgpreset",
+  "params": {
+    "revision": "strina_1974",
+    "contraLevel": 0,
+    "celloLevel": 0.36,
+    "violaLevel": 0.78,
+    "violinLevel": 0.94,
+    "trumpetLevel": 0.34,
+    "hornLevel": 0.18,
+    "choirLevel": 0,
+    "bassLevel": 0,
+    "bassSplit": false,
+    "paraphonic": false,
+    "crescendo": 0.02,
+    "sustain": 0.22,
+    "brilliance": 0.86,
+    "vibRate": 0.34,
+    "vibDepth": 0.08,
+    "vibDelay": 0.2,
+    "ensembleMode": "triple_bbd",
+    "ensDepth": 0.74,
+    "ensRate": 0.54,
+    "stereoWidth": 0.84,
+    "phaserOn": true,
+    "phaserRate": 0.32,
+    "phaserDepth": 0.48,
+    "masterVol": 0.821
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "ENSEMBLE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "strina.brilliance",
+      "min": 0.52,
+      "max": 0.86,
+      "depth": -1
+    },
+    {
+      "source": "modWheel",
+      "target": "strina.phaserDepth",
+      "min": 0.48,
+      "max": 0.78,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "strina.brilliance",
+      "min": 0.4,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "strina.ensDepth",
+      "min": 0.2,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "strina.vibDepth",
+      "min": 0.02,
+      "max": 0.14,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

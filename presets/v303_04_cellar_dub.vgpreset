@@ -1,0 +1,116 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "v303",
+  "name": "Cellar Dub",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "v303_04_cellar_dub.vgpreset",
+  "params": {
+    "wave": "square",
+    "bpm": 96,
+    "masterVol": 0.564,
+    "shuffle": 0.16,
+    "cutoff": 0.19,
+    "resonance": 0.32,
+    "envMod": 0.42,
+    "decay": 0.51,
+    "accent": 0.74,
+    "overdrive": 0.055,
+    "glideMs": 105
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "ACID",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "v303Steps": [
+    69,
+    268,
+    268,
+    12,
+    143,
+    17,
+    268,
+    268,
+    69,
+    268,
+    8,
+    268,
+    76,
+    268,
+    138,
+    136
+  ],
+  "channelFx": {
+    "chainOrder": "drive,eq,mod,delay,reverb,comp",
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayLink": false,
+    "delayTimeLSync": false,
+    "delayTimeRSync": false,
+    "delayTimeL": 0.46875,
+    "delayTimeR": 0.3125,
+    "delayFeedback": 0.42,
+    "delayMix": 0.24
+  },
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "v303.cutoff",
+      "min": 0.19,
+      "max": 0.61,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "v303.resonance",
+      "min": 0.32,
+      "max": 0.56,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "v303.cutoff",
+      "min": 0.076,
+      "max": 0.304,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.resonance",
+      "min": 0.128,
+      "max": 0.512,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.envMod",
+      "min": 0.168,
+      "max": 0.672,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.accent",
+      "min": 0.49,
+      "max": 0.99,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

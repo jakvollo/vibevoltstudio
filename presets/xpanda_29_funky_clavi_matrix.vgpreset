@@ -1,0 +1,116 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "xpanda",
+  "name": "Funky Clavi Matrix",
+  "category": "Keys & Bells",
+  "author": "Factory",
+  "filename": "xpanda_29_funky_clavi_matrix.vgpreset",
+  "params": {
+    "revision": "xpanda_1984",
+    "polyMode": "poly",
+    "panSpread": 0.48,
+    "vco1Pitch": 0,
+    "vco1Pulse": true,
+    "vco1Pw": 0.22,
+    "vco1Saw": false,
+    "vco1Level": 0.86,
+    "vco2Pitch": 12,
+    "vco2Fine": 0.02,
+    "vco2Pulse": true,
+    "vco2Pw": 0.3,
+    "vco2Level": 0.42,
+    "filterMode": "hp1_lp2",
+    "cutoff": 0.4,
+    "resonance": 0.46,
+    "fltEnvAmt": 0.72,
+    "kbdTrack": 0.74,
+    "env1Attack": 0.002,
+    "env1Decay": 0.24,
+    "env1Sustain": 0.08,
+    "env1Release": 0.2,
+    "env2Attack": 0.002,
+    "env2Decay": 0.28,
+    "env2Sustain": 0.06,
+    "env2Release": 0.22,
+    "masterVol": 1
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "spring_tank_3",
+    "reverbSize": 0.5,
+    "reverbDecay": 0.38,
+    "reverbMix": 0.18
+  },
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "xpanda.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "xpanda.cutoff",
+      "min": 0.4,
+      "max": 0.76,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "xpanda.resonance",
+      "min": 0.46,
+      "max": 0.68,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "xpanda.cutoff",
+      "min": 0.16,
+      "max": 0.64,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xpanda.env1Decay",
+      "min": 0.096,
+      "max": 0.384,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xpanda.env2Decay",
+      "min": 0.112,
+      "max": 0.448,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xpanda.env2Release",
+      "min": 0.088,
+      "max": 0.352,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

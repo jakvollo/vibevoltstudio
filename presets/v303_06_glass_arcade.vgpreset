@@ -1,0 +1,126 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "v303",
+  "name": "Glass Arcade",
+  "category": "Lead",
+  "author": "Factory",
+  "filename": "v303_06_glass_arcade.vgpreset",
+  "params": {
+    "wave": "square",
+    "bpm": 120,
+    "masterVol": 0.752,
+    "shuffle": 0,
+    "cutoff": 0.53,
+    "resonance": 0.57,
+    "envMod": 0.36,
+    "decay": 0.66,
+    "accent": 0.52,
+    "overdrive": 0,
+    "glideMs": 78
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "ACID",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "v303Steps": [
+    218,
+    33,
+    268,
+    29,
+    268,
+    24,
+    149,
+    22,
+    90,
+    268,
+    157,
+    33,
+    268,
+    31,
+    24,
+    268
+  ],
+  "channelFx": {
+    "chainOrder": "drive,eq,comp,mod,delay,reverb",
+    "modEnabled": true,
+    "modMode": "chorus",
+    "modRate": 0.23,
+    "modDepth": 0.35,
+    "modMix": 0.23,
+    "delayEnabled": true,
+    "delayModel": "duck_2290",
+    "delayLink": false,
+    "delayTimeLSync": false,
+    "delayTimeRSync": false,
+    "delayTimeL": 0.375,
+    "delayTimeR": 0.5,
+    "delayFeedback": 0.32,
+    "delayMix": 0.22,
+    "reverbEnabled": true,
+    "reverbModel": "plate_140",
+    "reverbSize": 0.5,
+    "reverbDecay": 0.52,
+    "reverbMix": 0.17
+  },
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "v303.cutoff",
+      "min": 0.53,
+      "max": 0.95,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "v303.resonance",
+      "min": 0.57,
+      "max": 0.81,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "v303.cutoff",
+      "min": 0.29,
+      "max": 0.77,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.resonance",
+      "min": 0.32,
+      "max": 0.82,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.envMod",
+      "min": 0.144,
+      "max": 0.576,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.accent",
+      "min": 0.27,
+      "max": 0.77,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

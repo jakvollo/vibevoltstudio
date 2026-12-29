@@ -1,0 +1,89 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "Soft Reed Keys",
+  "category": "Keys & Bells",
+  "author": "Factory",
+  "filename": "vuno106_32_soft_reed_keys.vgpreset",
+  "params": {
+    "revision": "vuno106",
+    "range": "8",
+    "sawOn": false,
+    "pulseOn": true,
+    "subLevel": 0.2,
+    "noiseLevel": 0,
+    "pwmMode": "man",
+    "pwmAmt": 0.6,
+    "lfoRate": 0.3,
+    "lfoDelay": 0.1,
+    "lfoFilterAmt": 0,
+    "hpfMode": 1,
+    "cutoff": 0.34,
+    "resonance": 0.1,
+    "envAmt": 0.4,
+    "kbdTrack": 0.6,
+    "attack": 0.01,
+    "decay": 0.66,
+    "sustain": 0.3,
+    "release": 0.34,
+    "chorusMode": 1,
+    "masterVol": 0.667
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "vuno106.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.cutoff",
+      "min": 0.34,
+      "max": 0.64,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "min": 0.136,
+      "max": 0.544,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.decay",
+      "min": 0.38,
+      "max": 0.94,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.release",
+      "min": 0.14,
+      "max": 0.54,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

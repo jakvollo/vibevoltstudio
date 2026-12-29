@@ -1,0 +1,124 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vp8000",
+  "name": "Digital Crystal Tine Keys",
+  "category": "Keys & Bells",
+  "author": "Factory",
+  "filename": "vp8000_18_digital_crystal_tine_keys.vgpreset",
+  "params": {
+    "revision": "vp8080_1998",
+    "osc1Wave": "tri",
+    "osc1Ctrl1": 0.5,
+    "osc1Ctrl2": 0.5,
+    "osc2Wave": "tri",
+    "osc2Range": 12,
+    "osc2Fine": 0.06,
+    "oscBalance": 0.4,
+    "xmod": 0.42,
+    "filterType": "lpf",
+    "slope24": false,
+    "cutoff": 0.48,
+    "resonance": 0.2,
+    "keyFollow": 0.7,
+    "fltEnvAmt": 0.52,
+    "fltAttack": 0,
+    "fltDecay": 0.44,
+    "fltSustain": 0.14,
+    "fltRelease": 0.42,
+    "ampAttack": 0,
+    "ampDecay": 0.52,
+    "ampSustain": 0.18,
+    "ampRelease": 0.46,
+    "chorusMix": 0.32,
+    "delayTime": 0.36,
+    "delayFeedback": 0.36,
+    "delayMix": 0.22,
+    "masterVol": 0.667
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "vp8000.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "velocity",
+      "target": "vp8000.cutoff",
+      "min": 0.18,
+      "max": 0.92,
+      "depth": 0.34
+    },
+    {
+      "source": "velocity",
+      "target": "vp8000.xmod",
+      "min": 0.15,
+      "max": 0.75,
+      "depth": 0.28
+    },
+    {
+      "source": "modWheel",
+      "target": "vp8000.cutoff",
+      "min": 0.48,
+      "max": 0.84,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vp8000.resonance",
+      "min": 0.2,
+      "max": 0.42,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vp8000.cutoff",
+      "min": 0.24,
+      "max": 0.72,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vp8000.fltDecay",
+      "min": 0.22,
+      "max": 0.66,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vp8000.ampDecay",
+      "min": 0.27,
+      "max": 0.77,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vp8000.ampRelease",
+      "min": 0.26,
+      "max": 0.66,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

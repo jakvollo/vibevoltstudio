@@ -1,0 +1,97 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "ovxa",
+  "name": "Unison Monster Bass",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "ovxa_04_unison_monster_bass.vgpreset",
+  "params": {
+    "revision": "ovxa_24",
+    "osc1Pitch": -12,
+    "osc2Pitch": -12,
+    "osc1Saw": true,
+    "osc2Saw": true,
+    "osc2Detune": 0.25,
+    "cutoff": 0.3,
+    "resonance": 0.42,
+    "fltEnvAmt": 0.65,
+    "panSpread": 0.9,
+    "unison": true,
+    "unisonMode": "mono",
+    "unisonDetune": 0.46,
+    "fltAttack": 0,
+    "fltDecay": 0.32,
+    "fltSustain": 0.22,
+    "fltRelease": 0.22,
+    "ampAttack": 0,
+    "ampDecay": 0.35,
+    "ampSustain": 0.75,
+    "ampRelease": 0.22,
+    "masterVol": 0.585
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "ovxa.cutoff",
+      "min": 0.3,
+      "max": 0.66,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "ovxa.lfoFltAmt",
+      "min": 0,
+      "max": 0.26,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "ovxa.cutoff",
+      "min": 0.12,
+      "max": 0.48,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.fltDecay",
+      "min": 0.128,
+      "max": 0.512,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.ampDecay",
+      "min": 0.14,
+      "max": 0.56,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.ampRelease",
+      "min": 0.088,
+      "max": 0.352,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

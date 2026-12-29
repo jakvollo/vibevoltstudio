@@ -1,0 +1,288 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "xpanda",
+  "name": "Self-Playing Lattice",
+  "category": "Arp & Seq",
+  "description": "Hold one key or a chord. Three square LFOs of different lengths write a melody that takes a long time to repeat.",
+  "descriptionPl": "Przytrzymaj klawisz albo akord. Trzy prostokątne LFO o różnej długości układają melodię, która długo się nie powtarza.",
+  "author": "Factory",
+  "filename": "xpanda_64_self_playing_lattice.vgpreset",
+  "params": {
+    "masterVol": 0.879,
+    "revision": "xpanda_1984",
+    "vco1Pitch": 0,
+    "vco1Saw": true,
+    "vco1Tri": false,
+    "vco1Pulse": false,
+    "vco1Pw": 0.5,
+    "vco1Level": 0.75,
+    "vco2Pitch": 0,
+    "vco2Fine": 0.07,
+    "vco2Saw": false,
+    "vco2Tri": false,
+    "vco2Pulse": true,
+    "vco2Pw": 0.3,
+    "vco2Sync": false,
+    "vco2Level": 0.6,
+    "fmAmt": 0.12,
+    "fmDest": "vco1",
+    "noiseLevel": 0,
+    "filterMode": "lp4",
+    "cutoff": 0.3,
+    "resonance": 0.32,
+    "fltEnvAmt": 0.1,
+    "kbdTrack": 0.5,
+    "env1Attack": 0,
+    "env1Decay": 0.4,
+    "env1Sustain": 0.4,
+    "env1Release": 0.35,
+    "env2Attack": 0.01,
+    "env2Decay": 0.4,
+    "env2Sustain": 0.9,
+    "env2Release": 0.4,
+    "polyMode": "poly",
+    "panSpread": 0.6
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "PLUCK",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "METAL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayTimeLSync": true,
+    "delayTimeRSync": true,
+    "delayTimeL": 0.8082,
+    "delayTimeR": 0.8082,
+    "delayMix": 0.24,
+    "delayFeedback": 0.42,
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbMix": 0.2,
+    "reverbDecay": 0.55
+  },
+  "modRoutes": [
+    {
+      "source": "lfo1",
+      "target": "xpanda.vco1Pitch",
+      "min": 0.396,
+      "max": 0.896,
+      "depth": 0.5
+    },
+    {
+      "source": "lfo1",
+      "target": "xpanda.vco2Pitch",
+      "min": 0.396,
+      "max": 0.896,
+      "depth": 0.5
+    },
+    {
+      "source": "lfo2",
+      "target": "xpanda.vco1Pitch",
+      "min": 0.396,
+      "max": 0.896,
+      "depth": 0.2917
+    },
+    {
+      "source": "lfo2",
+      "target": "xpanda.vco2Pitch",
+      "min": 0.396,
+      "max": 0.896,
+      "depth": 0.2917
+    },
+    {
+      "source": "lfo3",
+      "target": "xpanda.vco1Pitch",
+      "min": 0.396,
+      "max": 0.896,
+      "depth": -0.2083
+    },
+    {
+      "source": "lfo3",
+      "target": "xpanda.vco2Pitch",
+      "min": 0.396,
+      "max": 0.896,
+      "depth": -0.2083
+    },
+    {
+      "source": "lfo4",
+      "target": "xpanda.cutoff",
+      "min": 0.16,
+      "max": 1,
+      "depth": 0.5
+    },
+    {
+      "source": "lfo5",
+      "target": "mod.lfo4.depth",
+      "min": 0.05,
+      "max": 1,
+      "depth": -0.4737
+    },
+    {
+      "source": "lfo5",
+      "target": "xpanda.resonance",
+      "min": 0.17,
+      "max": 0.77,
+      "depth": 0.5
+    },
+    {
+      "source": "lfo6",
+      "target": "xpanda.vco2Pw",
+      "min": 0.278,
+      "max": 0.833,
+      "depth": 1
+    },
+    {
+      "source": "lfo6",
+      "target": "fx.xpanda.delayFeedback",
+      "min": 0.4,
+      "max": 0.638,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "xpanda.cutoff",
+      "min": 0.16,
+      "max": 1,
+      "depth": 0.3333,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "mod.lfo4.depth",
+      "min": 0.05,
+      "max": 1,
+      "depth": 0.5263,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xpanda.fmAmt",
+      "min": 0,
+      "max": 0.74,
+      "depth": 0.3243,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xpanda.resonance",
+      "min": 0.17,
+      "max": 0.77,
+      "depth": 0.5,
+      "bipolar": true
+    },
+    {
+      "source": "modWheel",
+      "target": "xpanda.fmAmt",
+      "min": 0,
+      "max": 0.74,
+      "depth": 0.6757
+    },
+    {
+      "source": "modWheel",
+      "target": "xpanda.cutoff",
+      "min": 0.16,
+      "max": 1,
+      "depth": 0.1786
+    }
+  ],
+  "modLfos": [
+    {
+      "id": 1,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "OCTAVE",
+      "shape": "square",
+      "rate": 0.636
+    },
+    {
+      "id": 2,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "FIFTH",
+      "shape": "square",
+      "rate": 0.364
+    },
+    {
+      "id": 3,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "ROOT",
+      "shape": "square",
+      "rate": 0.091
+    },
+    {
+      "id": 4,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 0.75,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "PLUCK",
+      "shape": "euclid5",
+      "rate": 0.273
+    },
+    {
+      "id": 5,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": false,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "WEATHER",
+      "shape": "smoothRnd",
+      "rate": 0.299
+    },
+    {
+      "id": 6,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": false,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "BREATH",
+      "shape": "sine",
+      "rate": 0.098
+    }
+  ]
+}

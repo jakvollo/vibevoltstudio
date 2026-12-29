@@ -1,0 +1,92 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "Synthwave Pluck Bass",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "vuno106_02_synthwave_pluck_bass.vgpreset",
+  "params": {
+    "revision": "vuno106",
+    "range": "16",
+    "sawOn": true,
+    "pulseOn": true,
+    "subLevel": 0.34,
+    "pwmMode": "man",
+    "pwmAmt": 0.42,
+    "hpfMode": 1,
+    "cutoff": 0.27,
+    "resonance": 0.34,
+    "envAmt": 0.66,
+    "kbdTrack": 0.55,
+    "attack": 0,
+    "decay": 0.4,
+    "sustain": 0.06,
+    "release": 0.34,
+    "chorusMode": 2,
+    "vcaLevel": 0.691
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "vuno106.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "velocity",
+      "target": "vuno106.cutoff",
+      "min": 0.2,
+      "max": 0.6,
+      "depth": 0.3
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.cutoff",
+      "min": 0.27,
+      "max": 0.66,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "min": 0.108,
+      "max": 0.432,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.decay",
+      "min": 0.16,
+      "max": 0.64,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.release",
+      "min": 0.14,
+      "max": 0.54,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

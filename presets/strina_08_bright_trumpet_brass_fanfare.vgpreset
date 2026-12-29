@@ -1,0 +1,91 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "strina",
+  "name": "Bright Trumpet Brass Fanfare",
+  "category": "Brass & Poly",
+  "author": "Factory",
+  "filename": "strina_08_bright_trumpet_brass_fanfare.vgpreset",
+  "params": {
+    "contraLevel": 0.2,
+    "celloLevel": 0.32,
+    "violaLevel": 0.26,
+    "violinLevel": 0.22,
+    "trumpetLevel": 0.96,
+    "hornLevel": 0.78,
+    "choirLevel": 0,
+    "choirVowel": 0.4,
+    "bassLevel": 0.48,
+    "paraphonic": false,
+    "crescendo": 0.08,
+    "sustain": 0.28,
+    "brilliance": 0.82,
+    "vibRate": 0.34,
+    "vibDepth": 0.16,
+    "vibDelay": 0.28,
+    "ensembleMode": "classic",
+    "ensDepth": 0.46,
+    "ensRate": 0.5,
+    "stereoWidth": 0.68,
+    "phaserOn": false,
+    "phaserRate": 0.24,
+    "phaserDepth": 0.5,
+    "masterVol": 0.792
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "ENSEMBLE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "strina.brilliance",
+      "min": 0.48,
+      "max": 0.82,
+      "depth": -1
+    },
+    {
+      "source": "modWheel",
+      "target": "strina.vibDepth",
+      "min": 0.16,
+      "max": 0.44,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "strina.brilliance",
+      "min": 0.4,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "strina.ensDepth",
+      "min": 0.184,
+      "max": 0.736,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "strina.vibDepth",
+      "min": 0.064,
+      "max": 0.256,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "mvs20",
+  "name": "EXT FLW Playing Filter Bass (feed guitar)",
+  "category": "Bass",
+  "description": "The harder the guitar plays, the wider the bass filter opens.",
+  "descriptionPl": "Im mocniej gra gitara, tym szerzej otwiera się filtr basu.",
+  "author": "Factory",
+  "filename": "mvs20_38_ext_flw_playing_filter_bass_feed_guitar.vgpreset",
+  "params": {
+    "lpfCutoff": 0.3
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "env1",
+      "target": "mvs20.lpfCutoff",
+      "min": 0.22,
+      "max": 0.85,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "mvs20.lpfCutoff",
+      "min": 0.3,
+      "max": 0.68,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "mvs20.mgFilterAmt",
+      "min": 0,
+      "max": 0.28,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "mvs20.lpfCutoff",
+      "min": 0.12,
+      "max": 0.48,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "mvs20.eg2Decay",
+      "min": 0.14,
+      "max": 0.56,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "mvs20.eg2Release",
+      "min": 0.112,
+      "max": 0.448,
+      "depth": 1,
+      "bipolar": true
+    }
+  ],
+  "modEnvs": [
+    {
+      "id": 1,
+      "name": "EXT FLW",
+      "trigger": "extFollow",
+      "attack": 0.02,
+      "decay": 0.2,
+      "sustain": 1,
+      "release": 0.25,
+      "depth": 1,
+      "sensitivity": 0.75,
+      "smoothing": 0.2
+    }
+  ]
+}

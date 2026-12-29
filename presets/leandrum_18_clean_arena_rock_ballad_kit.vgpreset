@@ -1,0 +1,219 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "leandrum",
+  "name": "Clean Arena Rock Ballad Kit",
+  "category": "Drum Kits",
+  "author": "Factory",
+  "filename": "leandrum_18_clean_arena_rock_ballad_kit.vgpreset",
+  "params": {
+    "revision": "lmv_matched",
+    "bpm": 94,
+    "shuffle": 0.04,
+    "accent": 0.58,
+    "masterVol": 0.728,
+    "bdLevel": 0.92,
+    "bdTune": 0.42,
+    "sdLevel": 0.9,
+    "sdTune": 0.46,
+    "ltLevel": 0.82,
+    "ltTune": 0.34,
+    "mtLevel": 0.8,
+    "mtTune": 0.42,
+    "htLevel": 0.78,
+    "htTune": 0.5,
+    "chLevel": 0.72,
+    "ohLevel": 0.68,
+    "crLevel": 0.78,
+    "rdLevel": 0.74
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TUNE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "HATS",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "drumPattern": {
+    "bd": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "sd": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "ch": [
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "oh": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "cr": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "drumAccents": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "plate_140",
+    "reverbSize": 0.72,
+    "reverbDecay": 0.54,
+    "reverbMix": 0.24
+  },
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "leandrum.hiHatDecay",
+      "min": 0.45,
+      "max": 0.83,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "leandrum.tuneSnare",
+      "min": 0.5,
+      "max": 0.74,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "leandrum.tuneBass",
+      "min": 0.2,
+      "max": 0.8,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "leandrum.tuneSnare",
+      "min": 0.2,
+      "max": 0.8,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "leandrum.tuneTom",
+      "min": 0.2,
+      "max": 0.8,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "leandrum.tuneConga",
+      "min": 0.2,
+      "max": 0.8,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "leandrum.hiHatDecay",
+      "min": 0.18,
+      "max": 0.72,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "v303",
+  "name": "Laser Accent Hook",
+  "category": "Lead",
+  "author": "Factory",
+  "filename": "v303_21_laser_accent_hook.vgpreset",
+  "params": {
+    "wave": "saw",
+    "bpm": 150,
+    "masterVol": 0.653,
+    "shuffle": 0.04,
+    "cutoff": 0.4,
+    "resonance": 0.9,
+    "envMod": 1,
+    "decay": 0.14,
+    "accent": 1,
+    "overdrive": 0.1,
+    "glideMs": 60
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "ACID",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "v303Steps": [
+    99,
+    268,
+    23,
+    268,
+    94,
+    23,
+    268,
+    99,
+    268,
+    23,
+    92,
+    268,
+    23,
+    97,
+    268,
+    11
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "v303.cutoff",
+      "min": 0.4,
+      "max": 0.8,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "v303.cutoff",
+      "min": 0.16,
+      "max": 0.64,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.resonance",
+      "min": 0.5,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.envMod",
+      "min": 0.4,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.accent",
+      "min": 0.5,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

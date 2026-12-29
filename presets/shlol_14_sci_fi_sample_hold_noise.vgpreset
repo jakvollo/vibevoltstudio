@@ -1,0 +1,83 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "shlol",
+  "name": "Sci-Fi Sample & Hold Noise",
+  "category": "SFX & Perc",
+  "author": "Factory",
+  "filename": "shlol_14_sci_fi_sample_hold_noise.vgpreset",
+  "params": {
+    "revision": "stock_gray",
+    "range": "8",
+    "sawLevel": 0.4,
+    "pulseLevel": 0.2,
+    "noiseLevel": 0.85,
+    "lfoRate": 0.68,
+    "lfoShape": "sh",
+    "modAmt": 0.85,
+    "cutoff": 0.42,
+    "resonance": 0.8,
+    "envAmt": 0.45,
+    "attack": 0.1,
+    "decay": 0.65,
+    "sustain": 0.4,
+    "release": 0.5,
+    "masterVol": 0.572
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "shlol.cutoff",
+      "min": 0.42,
+      "max": 0.78,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.modAmt",
+      "min": 0.85,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "shlol.cutoff",
+      "min": 0.2,
+      "max": 0.64,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.decay",
+      "min": 0.37,
+      "max": 0.93,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.release",
+      "min": 0.3,
+      "max": 0.7,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

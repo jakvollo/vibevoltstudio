@@ -1,0 +1,99 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "strina",
+  "name": "VP-33V Cathedral Choir Aah",
+  "category": "Strings & Choir",
+  "author": "Factory",
+  "filename": "strina_03_vp_33v_cathedral_choir_aah.vgpreset",
+  "params": {
+    "contraLevel": 0.12,
+    "celloLevel": 0.25,
+    "violaLevel": 0.34,
+    "violinLevel": 0.22,
+    "trumpetLevel": 0,
+    "hornLevel": 0,
+    "choirLevel": 0.94,
+    "choirVowel": 0.15,
+    "bassLevel": 0.32,
+    "paraphonic": false,
+    "crescendo": 0.42,
+    "sustain": 0.62,
+    "brilliance": 0.58,
+    "vibRate": 0.28,
+    "vibDepth": 0.18,
+    "vibDelay": 0.48,
+    "ensembleMode": "choir",
+    "ensDepth": 0.74,
+    "ensRate": 0.46,
+    "stereoWidth": 0.9,
+    "phaserOn": false,
+    "phaserRate": 0.2,
+    "phaserDepth": 0.4,
+    "masterVol": 0.546
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "VOWEL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SWELL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "strina.brilliance",
+      "min": 0.58,
+      "max": 0.92,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "strina.vibDepth",
+      "min": 0.18,
+      "max": 0.46,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "strina.choirVowel",
+      "min": 0.06,
+      "max": 0.24,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "strina.brilliance",
+      "min": 0.33,
+      "max": 0.83,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "strina.crescendo",
+      "min": 0.168,
+      "max": 0.672,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "strina.sustain",
+      "min": 0.37,
+      "max": 0.87,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

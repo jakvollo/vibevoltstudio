@@ -1,0 +1,88 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "shlol",
+  "name": "2-Octave Deep Dub Sub",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "shlol_06_2_octave_deep_dub_sub.vgpreset",
+  "params": {
+    "revision": "stock_gray",
+    "range": "8",
+    "sawLevel": 0.3,
+    "pulseLevel": 0.35,
+    "subLevel": 0.95,
+    "subMode": "2oct_sq",
+    "cutoff": 0.22,
+    "resonance": 0.34,
+    "envAmt": 0.58,
+    "attack": 0.005,
+    "decay": 0.34,
+    "sustain": 0.35,
+    "release": 0.24,
+    "masterVol": 0.714
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "shlol.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.cutoff",
+      "min": 0.22,
+      "max": 0.6,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.resonance",
+      "min": 0.34,
+      "max": 0.56,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "shlol.cutoff",
+      "min": 0.088,
+      "max": 0.352,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.decay",
+      "min": 0.136,
+      "max": 0.544,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.release",
+      "min": 0.096,
+      "max": 0.384,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "shlol",
+  "name": "Synth Tom / Percussion",
+  "category": "SFX & Perc",
+  "author": "Factory",
+  "filename": "shlol_12_synth_tom_percussion.vgpreset",
+  "params": {
+    "revision": "stock_gray",
+    "range": "16",
+    "sawLevel": 0.3,
+    "pulseLevel": 0.3,
+    "subLevel": 0.5,
+    "noiseLevel": 0.35,
+    "cutoff": 0.18,
+    "resonance": 0.92,
+    "envAmt": 0.88,
+    "kbdTrack": 0.9,
+    "attack": 0,
+    "decay": 0.16,
+    "sustain": 0,
+    "release": 0.12,
+    "masterVol": 1
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "shlol.cutoff",
+      "min": 0.18,
+      "max": 0.54,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.modAmt",
+      "min": 0,
+      "max": 0.26,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "shlol.cutoff",
+      "min": 0.072,
+      "max": 0.288,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.decay",
+      "min": 0.064,
+      "max": 0.256,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.release",
+      "min": 0.048,
+      "max": 0.192,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

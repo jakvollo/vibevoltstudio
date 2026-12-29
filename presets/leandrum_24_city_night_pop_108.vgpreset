@@ -1,0 +1,180 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "leandrum",
+  "name": "City Night Pop 108",
+  "category": "Drum Kits",
+  "author": "Factory",
+  "filename": "leandrum_24_city_night_pop_108.vgpreset",
+  "params": {
+    "revision": "lmv_matched",
+    "bpm": 108,
+    "shuffle": 0.06,
+    "tuneBass": 0,
+    "tuneSnare": -0.05
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TUNE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "HATS",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "drumPattern": {
+    "bd": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "sd": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "cp": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "ch": [
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false
+    ],
+    "oh": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true
+    ]
+  },
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "leandrum.hiHatDecay",
+      "min": 0.45,
+      "max": 0.83,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "leandrum.tuneSnare",
+      "min": 0.475,
+      "max": 0.715,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "leandrum.tuneBass",
+      "min": 0.2,
+      "max": 0.8,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "leandrum.tuneSnare",
+      "min": 0.19,
+      "max": 0.76,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "leandrum.tuneTom",
+      "min": 0.2,
+      "max": 0.8,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "leandrum.tuneConga",
+      "min": 0.2,
+      "max": 0.8,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "leandrum.hiHatDecay",
+      "min": 0.18,
+      "max": 0.72,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

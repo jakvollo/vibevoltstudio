@@ -1,0 +1,110 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "ovxa",
+  "name": "Midnight Brass Strings",
+  "category": "Strings & Choir",
+  "author": "Factory",
+  "filename": "ovxa_41_midnight_brass_strings.vgpreset",
+  "params": {
+    "revision": "ovxa_12",
+    "osc1Pitch": 0,
+    "osc1Saw": true,
+    "osc1Pulse": false,
+    "osc2Pitch": 0,
+    "osc2Saw": true,
+    "osc2Pulse": true,
+    "osc2Detune": 0.18,
+    "cutoff": 0.44,
+    "resonance": 0.24,
+    "fltEnvAmt": 0.3,
+    "kbdTrack": 0.55,
+    "panSpread": 0.9,
+    "lfoRate": 0.44,
+    "lfoOscAmt": 0.06,
+    "lfoFltAmt": 0.08,
+    "fltAttack": 0.32,
+    "fltDecay": 0.55,
+    "fltSustain": 0.72,
+    "fltRelease": 0.52,
+    "ampAttack": 0.36,
+    "ampDecay": 0.5,
+    "ampSustain": 0.82,
+    "ampRelease": 0.56,
+    "unison": false,
+    "masterVol": 0.675
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "SILK",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "DRIFT",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "modEnabled": true,
+    "modMode": "ensemble",
+    "modMix": 0.26,
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbMix": 0.26,
+    "reverbDecay": 0.66
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "ovxa.cutoff",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.18,
+      "max": 0.7
+    },
+    {
+      "source": "macro1",
+      "target": "ovxa.fltAttack",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.14,
+      "max": 0.5
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.osc2Detune",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.533,
+      "max": 0.767
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.lfoOscAmt",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.18
+    },
+    {
+      "source": "modWheel",
+      "target": "ovxa.cutoff",
+      "depth": 1,
+      "min": 0.44,
+      "max": 0.78
+    },
+    {
+      "source": "modWheel",
+      "target": "ovxa.lfoFltAmt",
+      "depth": 1,
+      "min": 0.08,
+      "max": 0.3
+    }
+  ]
+}

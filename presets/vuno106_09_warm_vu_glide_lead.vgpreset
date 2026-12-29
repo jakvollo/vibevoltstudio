@@ -1,0 +1,85 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "Warm VU Glide Lead",
+  "category": "Lead",
+  "author": "Factory",
+  "filename": "vuno106_09_warm_vu_glide_lead.vgpreset",
+  "params": {
+    "revision": "vuno106",
+    "range": "8",
+    "sawOn": true,
+    "pulseOn": false,
+    "subLevel": 0.6,
+    "lfoRate": 0.48,
+    "lfoDelay": 0.3,
+    "lfoPitchAmt": 0.032,
+    "hpfMode": 1,
+    "cutoff": 0.62,
+    "resonance": 0.28,
+    "envAmt": 0.4,
+    "attack": 0.02,
+    "decay": 0.4,
+    "sustain": 0.78,
+    "release": 0.35,
+    "chorusMode": 1,
+    "vcaLevel": 0.703
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "BITE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "vuno106.lfoPitchAmt",
+      "min": 0.032,
+      "max": 0.252,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.cutoff",
+      "min": 0.62,
+      "max": 0.94,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "min": 0.4,
+      "max": 0.84,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.resonance",
+      "min": 0.112,
+      "max": 0.448,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.envAmt",
+      "min": 0.18,
+      "max": 0.62,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

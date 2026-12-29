@@ -1,0 +1,255 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "d909",
+  "name": "Electro-Industrial 9009 Crunch",
+  "category": "Drum Kits",
+  "author": "Factory",
+  "filename": "d909_20_electro_industrial_9009_crunch.vgpreset",
+  "params": {
+    "revision": "orig_1983",
+    "bpm": 130,
+    "shuffle": 0,
+    "accent": 0.7,
+    "masterVol": 0.699,
+    "bdLevel": 0.96,
+    "bdTune": 0.48,
+    "bdAttack": 0.82,
+    "bdDecay": 0.64,
+    "sdLevel": 0.88,
+    "sdTone": 0.62,
+    "sdSnappy": 0.82,
+    "cpLevel": 0.8,
+    "chLevel": 0.78,
+    "chDecay": 0.3,
+    "ohLevel": 0.74,
+    "ohDecay": 0.52,
+    "crDecay": 0.64
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "SNAP",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "drumPattern": {
+    "bd": [
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "sd": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "cp": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true
+    ],
+    "ch": [
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false
+    ],
+    "oh": [
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "drumAccents": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false
+  ],
+  "channelFx": {
+    "driveEnabled": true,
+    "driveModel": "tube_amp",
+    "driveAmount": 0.34,
+    "driveTone": 0.58,
+    "driveMix": 0.42,
+    "reverbEnabled": true,
+    "reverbModel": "gated_80s",
+    "reverbSize": 0.66,
+    "reverbDecay": 0.4,
+    "reverbMix": 0.24
+  },
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "d909.ohDecay",
+      "min": 0.52,
+      "max": 0.88,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "d909.sdTone",
+      "min": 0.62,
+      "max": 0.94,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "d909.bdAttack",
+      "min": 0.3,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "d909.sdSnappy",
+      "min": 0.3,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "d909.sdTone",
+      "min": 0.32,
+      "max": 0.92,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "d909.bdDecay",
+      "min": 0.34,
+      "max": 0.94,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "d909.chDecay",
+      "min": 0.12,
+      "max": 0.48,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "d909.ohDecay",
+      "min": 0.22,
+      "max": 0.82,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "d909.ltDecay",
+      "min": 0.25,
+      "max": 0.75,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "d909.mtDecay",
+      "min": 0.25,
+      "max": 0.75,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "d909.htDecay",
+      "min": 0.25,
+      "max": 0.75,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

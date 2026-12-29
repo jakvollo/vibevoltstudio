@@ -1,0 +1,97 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "carp2600",
+  "name": "Snappy AR Acid Bass",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "carp2600_06_snappy_ar_acid_bass.vgpreset",
+  "params": {
+    "revision": "rev2_4072",
+    "vco1Coarse": -12,
+    "vco1Wave": 0,
+    "vco2Coarse": -12,
+    "vco2Fine": 0.04,
+    "vco2Wave": 3,
+    "vco1Level": 0.88,
+    "vco2Level": 0.68,
+    "vco3Level": 0,
+    "cutoff": 0.2,
+    "resonance": 0.68,
+    "vcfAdsrAmt": 0.84,
+    "kbdTrack": 0.6,
+    "adsrAttack": 0,
+    "adsrDecay": 0.22,
+    "adsrSustain": 0.08,
+    "adsrRelease": 0.16,
+    "arAttack": 0,
+    "arRelease": 0.24,
+    "vcaSource": "ar",
+    "springMix": 0.05,
+    "masterVol": 0.871
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "carp2600.cutoff",
+      "min": 0.2,
+      "max": 0.58,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "carp2600.shFilterMod",
+      "min": 0,
+      "max": 0.24,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "carp2600.cutoff",
+      "min": 0.08,
+      "max": 0.32,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "carp2600.adsrDecay",
+      "min": 0.088,
+      "max": 0.352,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "carp2600.adsrRelease",
+      "min": 0.064,
+      "max": 0.256,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "carp2600.arRelease",
+      "min": 0.096,
+      "max": 0.384,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

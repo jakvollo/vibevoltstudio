@@ -1,0 +1,102 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Pipe Down",
+  "category": "SFX & Perc",
+  "author": "Factory",
+  "filename": "wc259_79_pipe_down.vgpreset",
+  "params": {
+    "revision": "wc259_1975",
+    "polyMode": "mono",
+    "waveMorph": 1,
+    "foldTimbre": 0,
+    "foldSymmetry": 0,
+    "subLevel": 0,
+    "modMode": "track",
+    "modWave": "sine",
+    "modCoarse": 12,
+    "modFine": 0,
+    "fmIndex": 0,
+    "amAmt": 0,
+    "modToFold": 0,
+    "lpgMode": "both",
+    "lpgSpeed": "fast",
+    "lpgOffset": 0,
+    "lpgRes": 0.24,
+    "lpgDecay": 0.22,
+    "strikeAmt": 0.62,
+    "f1Attack": 0,
+    "f1Decay": 0.18,
+    "f1Curve": 0.55,
+    "f1Loop": true,
+    "f1Sync": true,
+    "f2Attack": 0,
+    "f2Decay": 0.18,
+    "f2Loop": true,
+    "f2Sync": true,
+    "f2ToFold": 0,
+    "f2ToFm": 0,
+    "f2ToPitch": 1,
+    "rndRate": 0.2,
+    "rndSmooth": 0.5,
+    "rndToFold": 0,
+    "rndToPitch": 0,
+    "glide": 0,
+    "masterVol": 0.612
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "WARP",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "BODY",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "driveEnabled": true,
+    "driveModel": "bitcrusher",
+    "driveAmount": 0.3,
+    "driveMix": 0.4
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "wc259.f2ToPitch",
+      "depth": -1,
+      "bipolar": true,
+      "min": 0.75,
+      "max": 1
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.lpgDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.44
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.foldTimbre",
+      "depth": 1,
+      "min": 0,
+      "max": 0.6
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.lpgRes",
+      "depth": 1,
+      "min": 0.253,
+      "max": 0.832
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "profit5",
+  "name": "Prompt Reed Clav",
+  "category": "Keys & Bells",
+  "author": "Factory",
+  "filename": "profit5_11_prompt_reed_clav.vgpreset",
+  "params": {
+    "revision": "rev3_cem3320",
+    "oscAFreq": 0,
+    "oscASaw": true,
+    "oscAPulse": true,
+    "oscAPw": 0.18,
+    "oscBFreq": 12,
+    "oscBFine": 0.04,
+    "oscBSaw": false,
+    "oscBPulse": true,
+    "oscBPw": 0.22,
+    "cutoff": 0.4,
+    "resonance": 0.42,
+    "fltEnvAmt": 0.65,
+    "fltAttack": 0,
+    "fltDecay": 0.22,
+    "fltSustain": 0.06,
+    "fltRelease": 0.15,
+    "ampAttack": 0,
+    "ampDecay": 0.28,
+    "ampSustain": 0.12,
+    "ampRelease": 0.18,
+    "masterVol": 0.901
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "profit5.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "profit5.cutoff",
+      "min": 0.4,
+      "max": 0.76,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "profit5.resonance",
+      "min": 0.42,
+      "max": 0.64,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "profit5.cutoff",
+      "min": 0.16,
+      "max": 0.64,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "profit5.fltDecay",
+      "min": 0.088,
+      "max": 0.352,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "profit5.ampDecay",
+      "min": 0.112,
+      "max": 0.448,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "profit5.ampRelease",
+      "min": 0.072,
+      "max": 0.288,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

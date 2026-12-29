@@ -1,0 +1,105 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "strina",
+  "name": "Obsidian Tape Ensemble",
+  "category": "Strings & Choir",
+  "author": "Factory",
+  "filename": "strina_30_obsidian_tape_ensemble.vgpreset",
+  "params": {
+    "contraLevel": 0.52,
+    "celloLevel": 0.82,
+    "violaLevel": 0.7,
+    "violinLevel": 0.42,
+    "trumpetLevel": 0,
+    "hornLevel": 0,
+    "choirLevel": 0,
+    "choirVowel": 0.42,
+    "bassLevel": 0.25,
+    "paraphonic": false,
+    "crescendo": 0.46,
+    "sustain": 0.62,
+    "brilliance": 0.38,
+    "vibRate": 0.48,
+    "vibDepth": 0.22,
+    "vibDelay": 0.35,
+    "ensembleMode": "stereo",
+    "ensDepth": 0.72,
+    "ensRate": 0.44,
+    "stereoWidth": 0.85,
+    "phaserOn": true,
+    "phaserRate": 0.22,
+    "phaserDepth": 0.44,
+    "masterVol": 0.608
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "SHIMMER",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SWIRL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "ambient_space",
+    "reverbMix": 0.28,
+    "reverbDecay": 0.72
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "strina.brilliance",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.1,
+      "max": 0.66
+    },
+    {
+      "source": "macro1",
+      "target": "strina.violinLevel",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.17,
+      "max": 0.67
+    },
+    {
+      "source": "macro2",
+      "target": "strina.phaserDepth",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.12,
+      "max": 0.76
+    },
+    {
+      "source": "macro2",
+      "target": "strina.ensDepth",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.52,
+      "max": 0.92
+    },
+    {
+      "source": "modWheel",
+      "target": "strina.brilliance",
+      "depth": 1,
+      "min": 0.38,
+      "max": 0.72
+    },
+    {
+      "source": "modWheel",
+      "target": "strina.vibDepth",
+      "depth": 1,
+      "min": 0.22,
+      "max": 0.5
+    }
+  ]
+}

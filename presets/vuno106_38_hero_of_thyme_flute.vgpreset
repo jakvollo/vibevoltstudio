@@ -1,0 +1,95 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "Hero of Thyme Flute",
+  "category": "Lead",
+  "author": "Factory",
+  "filename": "vuno106_38_hero_of_thyme_flute.vgpreset",
+  "params": {
+    "revision": "vuno106",
+    "range": "8",
+    "sawOn": false,
+    "pulseOn": true,
+    "subLevel": 0,
+    "noiseLevel": 0.05,
+    "pwmMode": "lfo",
+    "pwmAmt": 0,
+    "lfoRate": 0.58,
+    "lfoDelay": 0.42,
+    "lfoFilterAmt": 0,
+    "lfoPitchAmt": 0.06,
+    "hpfMode": 0,
+    "cutoff": 0.54,
+    "resonance": 0.12,
+    "envAmt": 0.03,
+    "kbdTrack": 1,
+    "attack": 0.14,
+    "decay": 0.5,
+    "sustain": 0.92,
+    "release": 0.3,
+    "chorusMode": 0,
+    "masterVol": 0.76,
+    "vcaLevel": 0.605
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "BREATH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "VIBRATO",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayMix": 0.16,
+    "delayFeedback": 0.3,
+    "delayPingPong": false,
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbMix": 0.46,
+    "reverbDecay": 0.8
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "vuno106.noiseLevel",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.25
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.44,
+      "max": 0.64
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.lfoPitchAmt",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.14
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.cutoff",
+      "depth": 1,
+      "min": 0.54,
+      "max": 0.74
+    }
+  ]
+}

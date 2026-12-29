@@ -1,0 +1,177 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "shlol",
+  "name": "Cyber Bassline 4-Bar",
+  "category": "Arp & Seq",
+  "author": "Factory",
+  "filename": "shlol_30_cyber_bassline_4_bar.vgpreset",
+  "params": {
+    "revision": "nova_mod",
+    "bpm": 130,
+    "portamento": 0.14,
+    "sawLevel": 0.85,
+    "pulseLevel": 0,
+    "subLevel": 0.52,
+    "cutoff": 0.38,
+    "resonance": 0.62,
+    "envAmt": 0.58,
+    "decay": 0.26,
+    "sustain": 0.08,
+    "release": 0.14,
+    "masterVol": 0.85
+  },
+  "patternSlots": [
+    {
+      "label": "A",
+      "populated": true,
+      "shlolNotes": [
+        36,
+        -1,
+        0,
+        48,
+        0,
+        36,
+        43,
+        0,
+        0,
+        36,
+        0,
+        39,
+        -1,
+        0,
+        43,
+        0
+      ]
+    },
+    {
+      "label": "B",
+      "populated": true,
+      "shlolNotes": [
+        36,
+        -1,
+        0,
+        48,
+        0,
+        36,
+        43,
+        0,
+        0,
+        36,
+        0,
+        39,
+        0,
+        46,
+        43,
+        0
+      ]
+    },
+    {
+      "label": "C",
+      "populated": true,
+      "shlolNotes": [
+        41,
+        -1,
+        0,
+        53,
+        0,
+        41,
+        48,
+        0,
+        0,
+        41,
+        0,
+        44,
+        -1,
+        0,
+        48,
+        0
+      ]
+    },
+    {
+      "label": "D",
+      "populated": true,
+      "shlolNotes": [
+        43,
+        -1,
+        0,
+        55,
+        0,
+        43,
+        50,
+        0,
+        0,
+        43,
+        0,
+        46,
+        -1,
+        0,
+        0,
+        35
+      ]
+    }
+  ],
+  "patternChainEnabled": true,
+  "patternRepeatCounts": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "shlol.cutoff",
+      "min": 0.38,
+      "max": 0.74,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.modAmt",
+      "min": 0,
+      "max": 0.26,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "shlol.cutoff",
+      "min": 0.16,
+      "max": 0.6,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.decay",
+      "min": 0.104,
+      "max": 0.416,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.release",
+      "min": 0.056,
+      "max": 0.224,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

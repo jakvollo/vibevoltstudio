@@ -1,0 +1,111 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Radio Static Garden",
+  "category": "SFX & Perc",
+  "author": "Factory",
+  "filename": "wc259_47_radio_static_garden.vgpreset",
+  "params": {
+    "revision": "wc259_1975",
+    "polyMode": "poly",
+    "waveMorph": 0.2,
+    "foldTimbre": 0.35,
+    "foldSymmetry": 0.2,
+    "subLevel": 0.1,
+    "modMode": "track",
+    "modWave": "sine",
+    "modCoarse": 12,
+    "modFine": 0.02,
+    "fmIndex": 0.1,
+    "amAmt": 0.3,
+    "modToFold": 0,
+    "lpgMode": "both",
+    "lpgSpeed": "med",
+    "lpgOffset": 0.2,
+    "lpgRes": 0.2,
+    "lpgDecay": 0.5,
+    "strikeAmt": 0.5,
+    "f1Attack": 0.2,
+    "f1Decay": 0.7,
+    "f1Curve": 0.55,
+    "f1Loop": true,
+    "f1Sync": false,
+    "f2Attack": 0.02,
+    "f2Decay": 0.4,
+    "f2Loop": false,
+    "f2Sync": false,
+    "f2ToFold": 0.3,
+    "f2ToFm": 0.1,
+    "f2ToPitch": 0,
+    "rndRate": 0.66,
+    "rndSmooth": 0.2,
+    "rndToFold": 0.6,
+    "rndToPitch": 0.12,
+    "glide": 0,
+    "masterVol": 0.675
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "STATIC",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "TUNING",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "ambient_space",
+    "reverbMix": 0.3,
+    "reverbDecay": 0.7
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "wc259.rndToFold",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.25,
+      "max": 0.95
+    },
+    {
+      "source": "macro1",
+      "target": "wc259.amAmt",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.6
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.rndToPitch",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.24
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.rndRate",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.36,
+      "max": 0.96
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.fmIndex",
+      "depth": 1,
+      "min": 0.1,
+      "max": 0.7
+    }
+  ]
+}

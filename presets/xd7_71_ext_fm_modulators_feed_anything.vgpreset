@@ -1,0 +1,152 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "xd7",
+  "name": "EXT FM Modulators (feed anything)",
+  "category": "Keys & Bells",
+  "description": "The input bends the modulating operators, so the keys turn metallic with it.",
+  "descriptionPl": "Wejście wygina operatory modulujące, więc klawisze stają się metaliczne razem z nim.",
+  "author": "Factory",
+  "filename": "xd7_71_ext_fm_modulators_feed_anything.vgpreset",
+  "params": {
+    "extFm": 0.3,
+    "extFmOsc": 42,
+    "extModGain": 1,
+    "extModTone": 0.65
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "xd7.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "xd7.lfoPmd",
+      "min": 0,
+      "max": 0.26,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "xd7.op2.level",
+      "min": 0.78,
+      "max": 1,
+      "depth": -1
+    },
+    {
+      "source": "macro1",
+      "target": "xd7.op2.level",
+      "min": 0.68,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "xd7.op4.level",
+      "min": 0.68,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "xd7.op6.level",
+      "min": 0.68,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xd7.op1.r2",
+      "min": 0.436,
+      "max": 0.676,
+      "depth": -1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xd7.op1.r3",
+      "min": 0.234,
+      "max": 0.474,
+      "depth": -1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xd7.op1.r4",
+      "min": 0.573,
+      "max": 0.741,
+      "depth": -1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xd7.op3.r2",
+      "min": 0.436,
+      "max": 0.676,
+      "depth": -1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xd7.op3.r3",
+      "min": 0.234,
+      "max": 0.474,
+      "depth": -1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xd7.op3.r4",
+      "min": 0.573,
+      "max": 0.741,
+      "depth": -1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xd7.op5.r2",
+      "min": 0.436,
+      "max": 0.676,
+      "depth": -1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xd7.op5.r3",
+      "min": 0.234,
+      "max": 0.474,
+      "depth": -1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xd7.op5.r4",
+      "min": 0.573,
+      "max": 0.741,
+      "depth": -1,
+      "bipolar": true
+    }
+  ]
+}

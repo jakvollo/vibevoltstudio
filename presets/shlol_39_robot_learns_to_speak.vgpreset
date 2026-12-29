@@ -1,0 +1,255 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "shlol",
+  "name": "Robot Learns To Speak",
+  "category": "Lead",
+  "description": "Syllables of random length and vowel, like a machine trying out its first words. Slide between notes.",
+  "descriptionPl": "Sylaby o losowej długości i samogłosce, jakby maszyna próbowała pierwszych słów. Ślizgaj się między nutami.",
+  "author": "Factory",
+  "filename": "shlol_39_robot_learns_to_speak.vgpreset",
+  "params": {
+    "masterVol": 0.675,
+    "revision": "stock_gray",
+    "range": "8",
+    "vcoMod": 0,
+    "pwmSource": "man",
+    "pwmAmt": 0.2,
+    "tune": 0,
+    "portamento": 0.25,
+    "pulseLevel": 0.7,
+    "sawLevel": 0.6,
+    "subLevel": 0.25,
+    "subMode": "1oct",
+    "noiseLevel": 0,
+    "cutoff": 0.28,
+    "resonance": 0.62,
+    "envAmt": 0.12,
+    "modAmt": 0,
+    "kbdTrack": 0.4,
+    "vcaMode": "env",
+    "attack": 0.02,
+    "decay": 0.4,
+    "sustain": 0.9,
+    "release": 0.25
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "ACCENT",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "THROAT",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayTimeLSync": true,
+    "delayTimeRSync": true,
+    "delayTimeL": 0.8082,
+    "delayTimeR": 0.8082,
+    "delayMix": 0.18,
+    "delayFeedback": 0.35,
+    "reverbEnabled": true,
+    "reverbModel": "vrs_room",
+    "reverbMix": 0.16,
+    "reverbDecay": 0.5
+  },
+  "modRoutes": [
+    {
+      "source": "lfo1",
+      "target": "shlol.cutoff",
+      "min": 0.16,
+      "max": 1,
+      "depth": 0.3571
+    },
+    {
+      "source": "lfo2",
+      "target": "shlol.cutoff",
+      "min": 0.16,
+      "max": 1,
+      "depth": 0.2381
+    },
+    {
+      "source": "lfo3",
+      "target": "mod.lfo1.rate",
+      "min": 0.636,
+      "max": 0.818,
+      "depth": 1
+    },
+    {
+      "source": "lfo3",
+      "target": "mod.lfo2.depth",
+      "min": 0.3,
+      "max": 1,
+      "depth": -1
+    },
+    {
+      "source": "lfo4",
+      "target": "shlol.pwmAmt",
+      "min": 0,
+      "max": 1,
+      "depth": 0.6
+    },
+    {
+      "source": "lfo4",
+      "target": "shlol.cutoff",
+      "min": 0.16,
+      "max": 1,
+      "depth": 0.119
+    },
+    {
+      "source": "lfo5",
+      "target": "shlol.resonance",
+      "min": 0.48,
+      "max": 0.96,
+      "depth": 0.4167
+    },
+    {
+      "source": "lfo5",
+      "target": "mod.lfo4.rate",
+      "min": 0.683,
+      "max": 1,
+      "depth": 0.7886
+    },
+    {
+      "source": "lfo3",
+      "target": "shlol.tune",
+      "min": 0.5,
+      "max": 0.56,
+      "depth": 1
+    },
+    {
+      "source": "lfo2",
+      "target": "shlol.noiseLevel",
+      "min": 0,
+      "max": 0.12,
+      "depth": 1
+    },
+    {
+      "source": "lfo1",
+      "target": "shlol.subLevel",
+      "min": 0.25,
+      "max": 0.6,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "shlol.resonance",
+      "min": 0.48,
+      "max": 0.96,
+      "depth": 0.5833,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.cutoff",
+      "min": 0.16,
+      "max": 1,
+      "depth": 0.2857,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.pwmAmt",
+      "min": 0,
+      "max": 1,
+      "depth": 0.4,
+      "bipolar": true
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.cutoff",
+      "min": 0.16,
+      "max": 1,
+      "depth": 0.3571
+    },
+    {
+      "source": "modWheel",
+      "target": "mod.lfo4.rate",
+      "min": 0.683,
+      "max": 1,
+      "depth": 0.6309
+    }
+  ],
+  "modLfos": [
+    {
+      "id": 1,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "VOWEL",
+      "shape": "sh",
+      "rate": 0.636
+    },
+    {
+      "id": 2,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "JAW",
+      "shape": "euclid5",
+      "rate": 0.273
+    },
+    {
+      "id": 3,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "STUTTER",
+      "shape": "sh",
+      "rate": 0.273
+    },
+    {
+      "id": 4,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": false,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "TONGUE",
+      "shape": "smoothRnd",
+      "rate": 0.683
+    },
+    {
+      "id": 5,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": false,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "CONFIDENCE",
+      "shape": "sine",
+      "rate": 0.078
+    }
+  ]
+}

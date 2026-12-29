@@ -1,0 +1,83 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "Hollow PWM Pad",
+  "category": "Pad",
+  "author": "Factory",
+  "filename": "vuno106_28_hollow_pwm_pad.vgpreset",
+  "params": {
+    "revision": "vuno106",
+    "range": "8",
+    "sawOn": false,
+    "pulseOn": true,
+    "subLevel": 0,
+    "noiseLevel": 0,
+    "pwmMode": "lfo",
+    "pwmAmt": 0.85,
+    "lfoRate": 0.34,
+    "lfoDelay": 0.1,
+    "lfoFilterAmt": 0,
+    "hpfMode": 2,
+    "cutoff": 0.58,
+    "resonance": 0.2,
+    "envAmt": 0.35,
+    "kbdTrack": 0.6,
+    "attack": 0.42,
+    "decay": 0.45,
+    "sustain": 0.7,
+    "release": 0.6,
+    "chorusMode": 3,
+    "masterVol": 0.667,
+    "vcaLevel": 0.72
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SWELL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "vuno106.pwmAmt",
+      "min": 0.3,
+      "max": 0.85,
+      "depth": -1
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "min": 0.36,
+      "max": 0.8,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.attack",
+      "min": 0.12,
+      "max": 0.72,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.release",
+      "min": 0.4,
+      "max": 0.8,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

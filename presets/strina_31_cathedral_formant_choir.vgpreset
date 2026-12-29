@@ -1,0 +1,105 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "strina",
+  "name": "Cathedral Formant Choir",
+  "category": "Strings & Choir",
+  "author": "Factory",
+  "filename": "strina_31_cathedral_formant_choir.vgpreset",
+  "params": {
+    "contraLevel": 0.2,
+    "celloLevel": 0.42,
+    "violaLevel": 0.3,
+    "violinLevel": 0.18,
+    "trumpetLevel": 0,
+    "hornLevel": 0,
+    "choirLevel": 0.92,
+    "choirVowel": 0.32,
+    "bassLevel": 0.25,
+    "paraphonic": false,
+    "crescendo": 0.54,
+    "sustain": 0.68,
+    "brilliance": 0.44,
+    "vibRate": 0.48,
+    "vibDepth": 0.22,
+    "vibDelay": 0.35,
+    "ensembleMode": "choir",
+    "ensDepth": 0.72,
+    "ensRate": 0.44,
+    "stereoWidth": 0.85,
+    "phaserOn": false,
+    "phaserRate": 0.28,
+    "phaserDepth": 0.35,
+    "masterVol": 0.6
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "VOWEL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "BLOOM",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbMix": 0.32,
+    "reverbDecay": 0.78
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "strina.choirVowel",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.64
+    },
+    {
+      "source": "macro1",
+      "target": "strina.brilliance",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.22,
+      "max": 0.66
+    },
+    {
+      "source": "macro2",
+      "target": "strina.crescendo",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.29,
+      "max": 0.79
+    },
+    {
+      "source": "macro2",
+      "target": "strina.ensDepth",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.5,
+      "max": 0.94
+    },
+    {
+      "source": "modWheel",
+      "target": "strina.choirVowel",
+      "depth": 1,
+      "min": 0.32,
+      "max": 0.74
+    },
+    {
+      "source": "modWheel",
+      "target": "strina.vibDepth",
+      "depth": 1,
+      "min": 0.22,
+      "max": 0.46
+    }
+  ]
+}

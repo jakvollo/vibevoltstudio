@@ -1,0 +1,90 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "Glacier Sweep Pad",
+  "category": "Pad",
+  "author": "Factory",
+  "filename": "vuno106_27_glacier_sweep_pad.vgpreset",
+  "params": {
+    "revision": "vuno106",
+    "range": "8",
+    "sawOn": true,
+    "pulseOn": true,
+    "subLevel": 0.3,
+    "noiseLevel": 0,
+    "pwmMode": "lfo",
+    "pwmAmt": 0.7,
+    "lfoRate": 0.16,
+    "lfoDelay": 0.1,
+    "lfoFilterAmt": 0,
+    "hpfMode": 1,
+    "cutoff": 0.26,
+    "resonance": 0.5,
+    "envAmt": 0.55,
+    "kbdTrack": 0.6,
+    "attack": 0.7,
+    "decay": 0.85,
+    "sustain": 0.5,
+    "release": 0.75,
+    "chorusMode": 2,
+    "masterVol": 0.667,
+    "vcaLevel": 0.628
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SWELL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "vuno106.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.cutoff",
+      "min": 0.26,
+      "max": 0.7,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "min": 0.104,
+      "max": 0.416,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.attack",
+      "min": 0.4,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.release",
+      "min": 0.55,
+      "max": 0.95,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "modelv",
+  "name": "Noise Wind Riser",
+  "category": "SFX & Perc",
+  "author": "Factory",
+  "filename": "modelv_34_noise_wind_riser.vgpreset",
+  "params": {
+    "revision": "rev1_discrete",
+    "osc1Range": "32",
+    "osc1Wave": 2,
+    "osc1On": true,
+    "osc1Vol": 0.7,
+    "osc2Range": "8",
+    "osc2Detune": 0.08,
+    "osc2Wave": 2,
+    "osc2On": false,
+    "osc2Vol": 0.8,
+    "osc3Range": "8",
+    "osc3Detune": -0.08,
+    "osc3Wave": 2,
+    "osc3On": false,
+    "osc3Vol": 0.7,
+    "noiseOn": true,
+    "cutoff": 0.34,
+    "emphasis": 0.72,
+    "contourAmt": 0.7,
+    "glide": 0.1,
+    "glideOn": false,
+    "fltAttack": 0.7,
+    "fltDecay": 0.7,
+    "fltSustain": 0.45,
+    "ampAttack": 0.36,
+    "ampDecay": 0.8,
+    "ampSustain": 0.8,
+    "masterVol": 1
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "modelv.emphasis",
+      "min": 0.72,
+      "max": 0.9,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "modelv.cutoff",
+      "min": 0.136,
+      "max": 0.544,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "modelv.fltDecay",
+      "min": 0.45,
+      "max": 0.95,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "modelv.ampDecay",
+      "min": 0.44,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

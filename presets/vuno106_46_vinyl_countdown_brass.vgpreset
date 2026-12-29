@@ -1,0 +1,99 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "Vinyl Countdown Brass",
+  "category": "Brass & Poly",
+  "description": "Stadium fanfare brass. Tight chords with short gaps.",
+  "descriptionPl": "Stadionowe fanfary. Zwarte akordy z krótkimi przerwami.",
+  "author": "Factory",
+  "filename": "vuno106_46_vinyl_countdown_brass.vgpreset",
+  "params": {
+    "revision": "vuno106",
+    "range": "8",
+    "sawOn": true,
+    "pulseOn": true,
+    "pwmMode": "man",
+    "pwmAmt": 0.12,
+    "subLevel": 0.22,
+    "noiseLevel": 0,
+    "hpfMode": 1,
+    "cutoff": 0.6,
+    "resonance": 0.12,
+    "envAmt": 0.3,
+    "kbdTrack": 0.6,
+    "attack": 0.06,
+    "decay": 0.42,
+    "sustain": 0.68,
+    "release": 0.26,
+    "chorusMode": 1,
+    "bbdNoise": false,
+    "unison": true,
+    "unisonMode": "poly",
+    "unisonDetune": 0.2,
+    "vcaLevel": 0.524
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "BITE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbMix": 0.24,
+    "reverbDecay": 0.32,
+    "reverbSize": 0.65
+  },
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "vuno106.cutoff",
+      "min": 0.6,
+      "max": 0.96,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.pwmAmt",
+      "min": 0.12,
+      "max": 0.4,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "min": 0.38,
+      "max": 0.82,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.resonance",
+      "min": 0.048,
+      "max": 0.192,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.envAmt",
+      "min": 0.12,
+      "max": 0.48,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

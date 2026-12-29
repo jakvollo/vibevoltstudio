@@ -1,0 +1,101 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "ovxa",
+  "name": "Sync Tear Stab",
+  "category": "Brass & Poly",
+  "author": "Factory",
+  "filename": "ovxa_37_sync_tear_stab.vgpreset",
+  "params": {
+    "revision": "ovxa_12",
+    "panSpread": 0.45,
+    "unison": false,
+    "osc1Pitch": 0,
+    "osc1Saw": true,
+    "osc1Pulse": false,
+    "osc2Pitch": 10,
+    "osc2Detune": 0.12,
+    "osc2Saw": true,
+    "osc2Pulse": false,
+    "pw": 0.5,
+    "osc2Sync": true,
+    "xmod": 0,
+    "noiseLevel": 0,
+    "cutoff": 0.55,
+    "resonance": 0.2,
+    "fltEnvAmt": 0.62,
+    "svfMorph": 0,
+    "svfBandpass": false,
+    "kbdTrack": true,
+    "lfoRate": 0.3,
+    "lfoShape": "sine",
+    "lfoOscAmt": 0,
+    "lfoFltAmt": 0,
+    "lfoPwmAmt": 0,
+    "fltAttack": 0,
+    "fltDecay": 0.22,
+    "fltSustain": 0,
+    "fltRelease": 0.14,
+    "ampAttack": 0,
+    "ampDecay": 0.28,
+    "ampSustain": 0,
+    "ampRelease": 0.16,
+    "fEnvOsc2": 0.55,
+    "masterVol": 0.786
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TEAR",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "plate_140",
+    "reverbMix": 0.14,
+    "reverbDecay": 0.35
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "ovxa.fEnvOsc2",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.15,
+      "max": 0.95
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.ampDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.1,
+      "max": 0.46
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.fltDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.08,
+      "max": 0.36
+    },
+    {
+      "source": "modWheel",
+      "target": "ovxa.cutoff",
+      "depth": 1,
+      "min": 0.55,
+      "max": 0.95
+    }
+  ]
+}

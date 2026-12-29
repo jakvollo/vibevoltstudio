@@ -1,0 +1,110 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "ovxa",
+  "name": "Velvet Expressive Keys",
+  "category": "Keys & Bells",
+  "author": "Factory",
+  "filename": "ovxa_27_velvet_expressive_keys.vgpreset",
+  "params": {
+    "revision": "ovxa_12",
+    "panSpread": 0.4,
+    "unison": false,
+    "lfoRate": 0.3,
+    "lfoShape": "sine",
+    "lfoOscAmt": 0,
+    "lfoFltAmt": 0,
+    "lfoPwmAmt": 0,
+    "osc1Pitch": 0,
+    "osc1Saw": true,
+    "osc1Pulse": false,
+    "osc2Pitch": 0,
+    "osc2Detune": 0.05,
+    "osc2Saw": false,
+    "osc2Pulse": true,
+    "pw": 0.42,
+    "osc2Sync": false,
+    "xmod": 0,
+    "noiseLevel": 0,
+    "cutoff": 0.34,
+    "resonance": 0.1,
+    "fltEnvAmt": 0.34,
+    "svfMorph": 0,
+    "svfBandpass": false,
+    "kbdTrack": true,
+    "fltAttack": 0,
+    "fltDecay": 0.56,
+    "fltSustain": 0.2,
+    "fltRelease": 0.42,
+    "ampAttack": 0.008,
+    "ampDecay": 0.7,
+    "ampSustain": 0.42,
+    "ampRelease": 0.46,
+    "fEnvOsc2": 0,
+    "masterVol": 0.749
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "ovxa.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "ovxa.cutoff",
+      "min": 0.34,
+      "max": 0.66,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "ovxa.cutoff",
+      "min": 0.136,
+      "max": 0.544,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.fltDecay",
+      "min": 0.34,
+      "max": 0.78,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.ampDecay",
+      "min": 0.45,
+      "max": 0.95,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.ampRelease",
+      "min": 0.26,
+      "max": 0.66,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

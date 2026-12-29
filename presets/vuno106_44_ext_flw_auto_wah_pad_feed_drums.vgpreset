@@ -1,0 +1,94 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "EXT FLW Auto Wah Pad (feed drums)",
+  "category": "Pad",
+  "description": "The loudness of the drums opens the filter of a held chord.",
+  "descriptionPl": "Głośność perkusji otwiera filtr trzymanego akordu.",
+  "author": "Factory",
+  "filename": "vuno106_44_ext_flw_auto_wah_pad_feed_drums.vgpreset",
+  "params": {
+    "cutoff": 0.35,
+    "resonance": 0.65,
+    "sustain": 1,
+    "release": 0.5
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SWELL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "env1",
+      "target": "vuno106.cutoff",
+      "min": 0.28,
+      "max": 0.9,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.cutoff",
+      "min": 0.35,
+      "max": 0.69,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.lfoFilterAmt",
+      "min": 0,
+      "max": 0.28,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "min": 0.14,
+      "max": 0.56,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.attack",
+      "min": 0,
+      "max": 0.6,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.release",
+      "min": 0.3,
+      "max": 0.7,
+      "depth": 1,
+      "bipolar": true
+    }
+  ],
+  "modEnvs": [
+    {
+      "id": 1,
+      "name": "EXT FLW",
+      "trigger": "extFollow",
+      "attack": 0.02,
+      "decay": 0.2,
+      "sustain": 1,
+      "release": 0.25,
+      "depth": 1,
+      "sensitivity": 0.75,
+      "smoothing": 0.2
+    }
+  ]
+}

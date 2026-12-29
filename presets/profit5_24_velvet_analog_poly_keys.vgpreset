@@ -1,0 +1,114 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "profit5",
+  "name": "Velvet Analog Poly Keys",
+  "category": "Keys & Bells",
+  "author": "Factory",
+  "filename": "profit5_24_velvet_analog_poly_keys.vgpreset",
+  "params": {
+    "revision": "rev3_cem3320",
+    "oscAFreq": 0,
+    "oscASaw": true,
+    "oscAPulse": true,
+    "oscAPw": 0.32,
+    "oscBFreq": 12,
+    "oscBFine": 0.05,
+    "oscBTri": true,
+    "oscBSaw": false,
+    "oscALevel": 0.7,
+    "oscBLevel": 0.44,
+    "cutoff": 0.44,
+    "resonance": 0.22,
+    "fltEnvAmt": 0.48,
+    "kbdTrack": true,
+    "fltAttack": 0.01,
+    "fltDecay": 0.42,
+    "fltSustain": 0.24,
+    "fltRelease": 0.38,
+    "ampAttack": 0.01,
+    "ampDecay": 0.48,
+    "ampSustain": 0.42,
+    "ampRelease": 0.44,
+    "masterVol": 0.883
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayTimeL": 0.28,
+    "delayTimeR": 0.42,
+    "delayFeedback": 0.34,
+    "delayMix": 0.24
+  },
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "profit5.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "profit5.cutoff",
+      "min": 0.44,
+      "max": 0.8,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "profit5.resonance",
+      "min": 0.22,
+      "max": 0.44,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "profit5.cutoff",
+      "min": 0.2,
+      "max": 0.68,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "profit5.fltDecay",
+      "min": 0.2,
+      "max": 0.64,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "profit5.ampDecay",
+      "min": 0.23,
+      "max": 0.73,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "profit5.ampRelease",
+      "min": 0.24,
+      "max": 0.64,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "ovxa",
+  "name": "Lush 12dB Dream Pad",
+  "category": "Pad",
+  "author": "Factory",
+  "filename": "ovxa_22_lush_12db_dream_pad.vgpreset",
+  "params": {
+    "revision": "ovxa_12db",
+    "osc1Pitch": 0,
+    "osc1Saw": true,
+    "osc1Pulse": true,
+    "pw": 0.38,
+    "osc2Pitch": 0,
+    "osc2Saw": true,
+    "osc2Pulse": false,
+    "osc2Detune": 0.09,
+    "cutoff": 0.48,
+    "resonance": 0.2,
+    "fltEnvAmt": 0.32,
+    "kbdTrack": 0.68,
+    "panSpread": 0.9,
+    "lfoRate": 0.18,
+    "lfoPwmAmt": 0.36,
+    "fltAttack": 0.56,
+    "fltDecay": 0.68,
+    "fltSustain": 0.7,
+    "fltRelease": 0.74,
+    "ampAttack": 0.5,
+    "ampDecay": 0.62,
+    "ampSustain": 0.88,
+    "ampRelease": 0.76,
+    "masterVol": 0.627
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SWELL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "ambient_space",
+    "reverbSize": 0.88,
+    "reverbDecay": 0.8,
+    "reverbMix": 0.4
+  },
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "ovxa.cutoff",
+      "min": 0.48,
+      "max": 0.84,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "ovxa.lfoFltAmt",
+      "min": 0,
+      "max": 0.26,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "ovxa.cutoff",
+      "min": 0.24,
+      "max": 0.72,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.ampAttack",
+      "min": 0.2,
+      "max": 0.8,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.ampRelease",
+      "min": 0.56,
+      "max": 0.96,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

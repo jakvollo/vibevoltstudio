@@ -1,0 +1,99 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "Kart Lead",
+  "category": "Lead",
+  "author": "Factory",
+  "filename": "vuno106_41_kart_lead.vgpreset",
+  "params": {
+    "revision": "vuno106",
+    "range": "8",
+    "sawOn": true,
+    "pulseOn": true,
+    "subLevel": 0.2,
+    "noiseLevel": 0,
+    "pwmMode": "lfo",
+    "pwmAmt": 0.6,
+    "lfoRate": 0.56,
+    "lfoDelay": 0.34,
+    "lfoFilterAmt": 0,
+    "lfoPitchAmt": 0.03,
+    "hpfMode": 1,
+    "cutoff": 0.58,
+    "resonance": 0.26,
+    "envAmt": 0.3,
+    "kbdTrack": 0.6,
+    "attack": 0,
+    "decay": 0.5,
+    "sustain": 0.75,
+    "release": 0.18,
+    "chorusMode": 2,
+    "masterVol": 0.675,
+    "vcaLevel": 0.604
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "BOOST",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "RACE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayMix": 0.2,
+    "delayFeedback": 0.36,
+    "delayPingPong": false
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.32,
+      "max": 0.84
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.envAmt",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.1,
+      "max": 0.5
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.pwmAmt",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.22,
+      "max": 0.98
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.resonance",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.02,
+      "max": 0.5
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.lfoPitchAmt",
+      "depth": 1,
+      "min": 0.03,
+      "max": 0.38
+    }
+  ]
+}

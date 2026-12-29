@@ -1,0 +1,97 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Talking Gate Bass",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "wc259_65_talking_gate_bass.vgpreset",
+  "params": {
+    "revision": "wc259_1975",
+    "polyMode": "mono",
+    "waveMorph": 0.66,
+    "foldTimbre": 0.35,
+    "foldSymmetry": 0.2,
+    "subLevel": 0.6,
+    "modMode": "track",
+    "modWave": "sine",
+    "modCoarse": -12,
+    "modFine": 0.02,
+    "fmIndex": 0.1,
+    "amAmt": 0,
+    "modToFold": 0,
+    "lpgMode": "lpf",
+    "lpgSpeed": "med",
+    "lpgOffset": 0.05,
+    "lpgRes": 0.62,
+    "lpgDecay": 0.44,
+    "strikeAmt": 0.5,
+    "f1Attack": 0.01,
+    "f1Decay": 0.52,
+    "f1Curve": 0.55,
+    "f1Loop": false,
+    "f1Sync": false,
+    "f2Attack": 0.02,
+    "f2Decay": 0.32,
+    "f2Loop": true,
+    "f2Sync": false,
+    "f2ToFold": 0.45,
+    "f2ToFm": 0.1,
+    "f2ToPitch": 0,
+    "rndRate": 0.2,
+    "rndSmooth": 0.5,
+    "rndToFold": 0,
+    "rndToPitch": 0,
+    "glide": 0,
+    "masterVol": 0.643
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "MOUTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "CHATTER",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "wc259.lpgRes",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.337,
+      "max": 0.968
+    },
+    {
+      "source": "macro1",
+      "target": "wc259.f2ToFold",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.55,
+      "max": 0.9
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.f2Decay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.08,
+      "max": 0.56
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.lpgOffset",
+      "depth": 1,
+      "min": 0.05,
+      "max": 0.34
+    }
+  ]
+}

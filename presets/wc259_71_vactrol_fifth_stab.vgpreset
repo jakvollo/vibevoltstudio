@@ -1,0 +1,115 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Vactrol Fifth Stab",
+  "category": "Brass & Poly",
+  "author": "Factory",
+  "filename": "wc259_71_vactrol_fifth_stab.vgpreset",
+  "params": {
+    "revision": "wc259_1975",
+    "polyMode": "poly",
+    "waveMorph": 0.1,
+    "foldTimbre": 0.3,
+    "foldSymmetry": 0.2,
+    "subLevel": 0.3,
+    "modMode": "track",
+    "modWave": "saw",
+    "modCoarse": 7,
+    "modFine": 0,
+    "fmIndex": 0.1,
+    "amAmt": 0.45,
+    "modToFold": 0,
+    "lpgMode": "both",
+    "lpgSpeed": "fast",
+    "lpgOffset": 0,
+    "lpgRes": 0.2,
+    "lpgDecay": 0.34,
+    "strikeAmt": 0.85,
+    "f1Attack": 0,
+    "f1Decay": 0.34,
+    "f1Curve": 0.6,
+    "f1Loop": false,
+    "f1Sync": false,
+    "f2Attack": 0,
+    "f2Decay": 0.2,
+    "f2Loop": false,
+    "f2Sync": false,
+    "f2ToFold": 0.4,
+    "f2ToFm": 0.1,
+    "f2ToPitch": 0,
+    "rndRate": 0.2,
+    "rndSmooth": 0.5,
+    "rndToFold": 0,
+    "rndToPitch": 0,
+    "glide": 0,
+    "masterVol": 0.879
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "BITE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayMix": 0.14,
+    "delayFeedback": 0.3,
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbMix": 0.14,
+    "reverbDecay": 0.4
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "wc259.foldTimbre",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.02,
+      "max": 0.58
+    },
+    {
+      "source": "macro1",
+      "target": "wc259.f2ToFold",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.55,
+      "max": 0.85
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.lpgDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.14,
+      "max": 0.54
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.f1Decay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.14,
+      "max": 0.54
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.fmIndex",
+      "depth": 1,
+      "min": 0.1,
+      "max": 0.45
+    }
+  ]
+}

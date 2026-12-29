@@ -1,0 +1,200 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "d808",
+  "name": "Slow Groove 8008 Soul",
+  "category": "Drum Kits",
+  "author": "Factory",
+  "filename": "d808_06_slow_groove_8008_soul.vgpreset",
+  "params": {
+    "revision": "stock_1980",
+    "bpm": 96,
+    "swing": 0.08,
+    "bdDecay": 0.44,
+    "bdTone": 0.35,
+    "sdSnappy": 0.55,
+    "rsClaves": true
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "SNAP",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "drumPattern": {
+    "bd": [
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "sd": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "rs": [
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "ch": [
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false
+    ],
+    "oh": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "cb": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "d808.sdSnappy",
+      "min": 0.55,
+      "max": 0.91,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "d808.ohDecay",
+      "min": 0.45,
+      "max": 0.79,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "d808.sdSnappy",
+      "min": 0.22,
+      "max": 0.88,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "d808.bdTone",
+      "min": 0.14,
+      "max": 0.56,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "d808.sdTone",
+      "min": 0.25,
+      "max": 0.85,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "d808.bdDecay",
+      "min": 0.176,
+      "max": 0.704,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "d808.ohDecay",
+      "min": 0.18,
+      "max": 0.72,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

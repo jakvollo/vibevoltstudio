@@ -1,0 +1,99 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Dripping Cave Logic",
+  "category": "Arp & Seq",
+  "author": "Factory",
+  "filename": "wc259_46_dripping_cave_logic.vgpreset",
+  "params": {
+    "revision": "wc259_1975",
+    "polyMode": "mono",
+    "waveMorph": 0.2,
+    "foldTimbre": 0.35,
+    "foldSymmetry": 0.2,
+    "subLevel": 0.1,
+    "modMode": "track",
+    "modWave": "sine",
+    "modCoarse": 19,
+    "modFine": 0.02,
+    "fmIndex": 0.2,
+    "amAmt": 0,
+    "modToFold": 0,
+    "lpgMode": "both",
+    "lpgSpeed": "med",
+    "lpgOffset": 0.05,
+    "lpgRes": 0.2,
+    "lpgDecay": 0.34,
+    "strikeAmt": 0.5,
+    "f1Attack": 0,
+    "f1Decay": 0.3,
+    "f1Curve": 0.55,
+    "f1Loop": true,
+    "f1Sync": false,
+    "f2Attack": 0.02,
+    "f2Decay": 0.4,
+    "f2Loop": false,
+    "f2Sync": false,
+    "f2ToFold": 0.3,
+    "f2ToFm": 0.1,
+    "f2ToPitch": 0,
+    "rndRate": 0.34,
+    "rndSmooth": 0.06,
+    "rndToFold": 0.45,
+    "rndToPitch": 0,
+    "glide": 0,
+    "masterVol": 0.608
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "SCATTER",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "CAVE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayMix": 0.3,
+    "delayFeedback": 0.5,
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbMix": 0.36,
+    "reverbDecay": 0.86
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "wc259.rndToFold",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.9
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.lpgDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.09,
+      "max": 0.59
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.fmIndex",
+      "depth": 1,
+      "min": 0.2,
+      "max": 0.6
+    }
+  ]
+}

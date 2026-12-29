@@ -1,0 +1,117 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "shlol",
+  "name": "Analog Rain Pluck",
+  "category": "Pluck & Arp",
+  "author": "Factory",
+  "filename": "shlol_36_analog_rain_pluck.vgpreset",
+  "params": {
+    "revision": "stock_gray",
+    "range": "8",
+    "tune": 0,
+    "portamento": 0,
+    "sawLevel": 0.45,
+    "pulseLevel": 0.85,
+    "subLevel": 0.28,
+    "subMode": "1oct",
+    "noiseLevel": 0,
+    "pwmSource": "man",
+    "pwmAmt": 0.36,
+    "lfoRate": 0.48,
+    "lfoShape": "tri",
+    "vcoMod": 0,
+    "cutoff": 0.28,
+    "resonance": 0.34,
+    "envAmt": 0.68,
+    "modAmt": 0,
+    "kbdTrack": 0.65,
+    "vcaMode": "env",
+    "attack": 0,
+    "decay": 0.22,
+    "sustain": 0,
+    "release": 0.28,
+    "masterVol": 1
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "BRIGHT",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SNAP",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayMix": 0.24,
+    "delayFeedback": 0.42,
+    "reverbEnabled": true,
+    "reverbModel": "plate_140",
+    "reverbMix": 0.16,
+    "reverbDecay": 0.4
+  },
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "shlol.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "shlol.cutoff",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.56
+    },
+    {
+      "source": "macro1",
+      "target": "shlol.envAmt",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.46,
+      "max": 0.9
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.decay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.02,
+      "max": 0.42
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.resonance",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.1,
+      "max": 0.58
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.cutoff",
+      "depth": 1,
+      "min": 0.28,
+      "max": 0.64
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.modAmt",
+      "depth": 1,
+      "min": 0,
+      "max": 0.24
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Soft Flugel Fold",
+  "category": "Brass & Poly",
+  "author": "Factory",
+  "filename": "wc259_58_soft_flugel_fold.vgpreset",
+  "params": {
+    "revision": "wc259_1975",
+    "polyMode": "poly",
+    "waveMorph": 0.18,
+    "foldTimbre": 0.22,
+    "foldSymmetry": 0.2,
+    "subLevel": 0.2,
+    "modMode": "track",
+    "modWave": "sine",
+    "modCoarse": 12,
+    "modFine": 0.02,
+    "fmIndex": 0.1,
+    "amAmt": 0,
+    "modToFold": 0,
+    "lpgMode": "both",
+    "lpgSpeed": "slow",
+    "lpgOffset": 0.22,
+    "lpgRes": 0.2,
+    "lpgDecay": 0.52,
+    "strikeAmt": 0.5,
+    "f1Attack": 0.24,
+    "f1Decay": 0.66,
+    "f1Curve": 0.55,
+    "f1Loop": false,
+    "f1Sync": false,
+    "f2Attack": 0.2,
+    "f2Decay": 0.45,
+    "f2Loop": false,
+    "f2Sync": false,
+    "f2ToFold": 0.2,
+    "f2ToFm": 0.1,
+    "f2ToPitch": 0,
+    "rndRate": 0.2,
+    "rndSmooth": 0.5,
+    "rndToFold": 0,
+    "rndToPitch": 0,
+    "glide": 0,
+    "masterVol": 0.675
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "WARMTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "OPEN",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbMix": 0.26,
+    "reverbDecay": 0.65
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "wc259.foldTimbre",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.44
+    },
+    {
+      "source": "macro1",
+      "target": "wc259.subLevel",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.4
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.lpgOffset",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.1,
+      "max": 0.34
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.lpgDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.32,
+      "max": 0.72
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.foldTimbre",
+      "depth": 1,
+      "min": 0.22,
+      "max": 0.67
+    }
+  ]
+}

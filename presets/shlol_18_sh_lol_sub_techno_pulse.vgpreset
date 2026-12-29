@@ -1,0 +1,113 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "shlol",
+  "name": "SH-LOL Sub Techno Pulse",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "shlol_18_sh_lol_sub_techno_pulse.vgpreset",
+  "params": {
+    "revision": "stock_gray",
+    "range": "16",
+    "sawLevel": 0.45,
+    "pulseLevel": 0.78,
+    "subLevel": 0.96,
+    "subMode": "1oct",
+    "cutoff": 0.22,
+    "resonance": 0.42,
+    "envAmt": 0.68,
+    "attack": 0,
+    "decay": 0.26,
+    "sustain": 0.18,
+    "release": 0.16,
+    "masterVol": 0.831
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "shlolNotes": [
+    36,
+    36,
+    36,
+    48,
+    36,
+    36,
+    43,
+    36,
+    36,
+    36,
+    46,
+    36,
+    39,
+    43,
+    36,
+    41
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "shlol.voiceAmp",
+      "min": 0.16,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "velocity",
+      "target": "shlol.cutoff",
+      "min": 0.12,
+      "max": 0.8,
+      "depth": 0.32
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.cutoff",
+      "min": 0.22,
+      "max": 0.6,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.resonance",
+      "min": 0.42,
+      "max": 0.64,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "shlol.cutoff",
+      "min": 0.088,
+      "max": 0.352,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.decay",
+      "min": 0.104,
+      "max": 0.416,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.release",
+      "min": 0.064,
+      "max": 0.256,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

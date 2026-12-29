@@ -1,0 +1,120 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "xpanda",
+  "name": "CEM Saw Soloist",
+  "category": "Lead",
+  "author": "Factory",
+  "filename": "xpanda_18_cem_saw_soloist.vgpreset",
+  "params": {
+    "revision": "xpanda_1984",
+    "polyMode": "unison",
+    "unisonDetune": 0.22,
+    "panSpread": 0.42,
+    "vco1Saw": true,
+    "vco1Tri": false,
+    "vco1Pulse": false,
+    "vco1Level": 0.84,
+    "vco2Saw": true,
+    "vco2Tri": false,
+    "vco2Pulse": false,
+    "vco2Pitch": 0,
+    "vco2Fine": 0.14,
+    "vco2Level": 0.78,
+    "filterMode": "lp4",
+    "cutoff": 0.56,
+    "resonance": 0.44,
+    "fltEnvAmt": 0.52,
+    "kbdTrack": 0.72,
+    "env1Attack": 0.012,
+    "env1Decay": 0.42,
+    "env1Sustain": 0.56,
+    "env1Release": 0.28,
+    "env2Attack": 0.008,
+    "env2Decay": 0.35,
+    "env2Sustain": 0.8,
+    "env2Release": 0.3,
+    "lfo1Rate": 0.48,
+    "mod1Src": "lfo1",
+    "mod1Dst": "vco12Pitch",
+    "mod1Amt": 0.014,
+    "mod2Src": "vel",
+    "mod2Dst": "cutoff",
+    "mod2Amt": 0.32,
+    "masterVol": 0.581
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "BITE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "chainOrder": "drive,mod,delay,reverb,eq,comp",
+    "driveEnabled": true,
+    "driveModel": "tape_1073",
+    "driveAmount": 0.38,
+    "driveTone": 0.65,
+    "driveMix": 0.75,
+    "delayEnabled": true,
+    "delayModel": "space_vibe_201",
+    "delayTimeL": 0.32,
+    "delayTimeR": 0.48,
+    "delayFeedback": 0.36,
+    "delayMix": 0.26,
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbSize": 0.62,
+    "reverbMix": 0.24
+  },
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "xpanda.cutoff",
+      "min": 0.56,
+      "max": 0.92,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "xpanda.resonance",
+      "min": 0.44,
+      "max": 0.66,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "xpanda.cutoff",
+      "min": 0.32,
+      "max": 0.8,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xpanda.resonance",
+      "min": 0.176,
+      "max": 0.704,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xpanda.fltEnvAmt",
+      "min": 0.56,
+      "max": 0.96,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

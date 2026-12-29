@@ -1,0 +1,116 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "shlol",
+  "name": "Glass Sub Pluck",
+  "category": "Pluck & Arp",
+  "author": "Factory",
+  "filename": "shlol_37_glass_sub_pluck.vgpreset",
+  "params": {
+    "revision": "stock_gray",
+    "range": "8",
+    "tune": 0,
+    "portamento": 0,
+    "sawLevel": 0.15,
+    "pulseLevel": 0.9,
+    "subLevel": 0.62,
+    "subMode": "1oct",
+    "noiseLevel": 0,
+    "pwmSource": "lfo",
+    "pwmAmt": 0.42,
+    "lfoRate": 0.32,
+    "lfoShape": "tri",
+    "vcoMod": 0,
+    "cutoff": 0.36,
+    "resonance": 0.44,
+    "envAmt": 0.56,
+    "modAmt": 0,
+    "kbdTrack": 0.65,
+    "vcaMode": "env",
+    "attack": 0,
+    "decay": 0.19,
+    "sustain": 0,
+    "release": 0.26,
+    "masterVol": 0.99
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "GLASS",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "BODY",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "modEnabled": true,
+    "modMode": "chorus",
+    "modMix": 0.26,
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayMix": 0.22,
+    "delayFeedback": 0.38
+  },
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "shlol.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "shlol.cutoff",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.12,
+      "max": 0.6
+    },
+    {
+      "source": "macro1",
+      "target": "shlol.resonance",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.22,
+      "max": 0.66
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.subLevel",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.36,
+      "max": 0.88
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.decay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.01,
+      "max": 0.37
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.cutoff",
+      "depth": 1,
+      "min": 0.36,
+      "max": 0.68
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.pwmAmt",
+      "depth": 1,
+      "min": 0.42,
+      "max": 0.7
+    }
+  ]
+}

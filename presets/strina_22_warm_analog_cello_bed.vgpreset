@@ -1,0 +1,97 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "strina",
+  "name": "Warm Analog Cello Bed",
+  "category": "Strings & Choir",
+  "author": "Factory",
+  "filename": "strina_22_warm_analog_cello_bed.vgpreset",
+  "params": {
+    "revision": "strina_1974",
+    "contraLevel": 0.56,
+    "celloLevel": 0.92,
+    "violaLevel": 0.46,
+    "violinLevel": 0.12,
+    "trumpetLevel": 0,
+    "hornLevel": 0.26,
+    "choirLevel": 0,
+    "bassLevel": 0.48,
+    "bassSplit": true,
+    "paraphonic": false,
+    "crescendo": 0.46,
+    "sustain": 0.66,
+    "brilliance": 0.52,
+    "vibRate": 0.26,
+    "vibDepth": 0.14,
+    "vibDelay": 0.32,
+    "ensembleMode": "triple_bbd",
+    "ensDepth": 0.68,
+    "ensRate": 0.44,
+    "stereoWidth": 0.86,
+    "phaserOn": false,
+    "masterVol": 0.595
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SWELL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbSize": 0.8,
+    "reverbDecay": 0.68,
+    "reverbMix": 0.32
+  },
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "strina.brilliance",
+      "min": 0.52,
+      "max": 0.86,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "strina.vibDepth",
+      "min": 0.14,
+      "max": 0.42,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "strina.brilliance",
+      "min": 0.22,
+      "max": 0.82,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "strina.crescendo",
+      "min": 0.184,
+      "max": 0.736,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "strina.sustain",
+      "min": 0.41,
+      "max": 0.91,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

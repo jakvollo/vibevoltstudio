@@ -1,0 +1,103 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Hollow Glacier Drone",
+  "category": "Pad",
+  "author": "Factory",
+  "filename": "wc259_52_hollow_glacier_drone.vgpreset",
+  "params": {
+    "revision": "wc259_1975",
+    "polyMode": "poly",
+    "waveMorph": 0.2,
+    "foldTimbre": 0.3,
+    "foldSymmetry": 0.2,
+    "subLevel": 0.45,
+    "modMode": "track",
+    "modWave": "sine",
+    "modCoarse": 7,
+    "modFine": 0.02,
+    "fmIndex": 0.3,
+    "amAmt": 0,
+    "modToFold": 0,
+    "lpgMode": "both",
+    "lpgSpeed": "slow",
+    "lpgOffset": 0.2,
+    "lpgRes": 0.2,
+    "lpgDecay": 0.76,
+    "strikeAmt": 0.5,
+    "f1Attack": 0.58,
+    "f1Decay": 0.82,
+    "f1Curve": 0.55,
+    "f1Loop": true,
+    "f1Sync": false,
+    "f2Attack": 0.62,
+    "f2Decay": 0.75,
+    "f2Loop": true,
+    "f2Sync": false,
+    "f2ToFold": -0.3,
+    "f2ToFm": -0.2,
+    "f2ToPitch": 0,
+    "rndRate": 0.2,
+    "rndSmooth": 0.5,
+    "rndToFold": 0,
+    "rndToPitch": 0,
+    "glide": 0,
+    "masterVol": 0.675
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "ICE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "HOLLOW",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbMix": 0.46,
+    "reverbDecay": 0.9
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "wc259.fmIndex",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.02,
+      "max": 0.58
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.foldSymmetry",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.4
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.foldTimbre",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.02,
+      "max": 0.58
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.amAmt",
+      "depth": 1,
+      "min": 0,
+      "max": 0.6
+    }
+  ]
+}

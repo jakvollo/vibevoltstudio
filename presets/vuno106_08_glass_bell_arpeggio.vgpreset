@@ -1,0 +1,91 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "Glass Bell Arpeggio",
+  "category": "Arp & Seq",
+  "author": "Factory",
+  "filename": "vuno106_08_glass_bell_arpeggio.vgpreset",
+  "params": {
+    "revision": "vuno60",
+    "range": "4",
+    "sawOn": false,
+    "pulseOn": true,
+    "subLevel": 0.25,
+    "pwmMode": "man",
+    "pwmAmt": 0.15,
+    "hpfMode": 2,
+    "cutoff": 0.36,
+    "resonance": 0.62,
+    "envAmt": 0.74,
+    "attack": 0,
+    "decay": 0.26,
+    "sustain": 0.08,
+    "release": 0.28,
+    "chorusMode": 3,
+    "vcaLevel": 1
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "vuno106.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.cutoff",
+      "min": 0.36,
+      "max": 0.72,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.pwmAmt",
+      "min": 0.15,
+      "max": 0.43,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "min": 0.144,
+      "max": 0.576,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.decay",
+      "min": 0.104,
+      "max": 0.416,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.release",
+      "min": 0.112,
+      "max": 0.448,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

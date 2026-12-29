@@ -1,0 +1,86 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "mvs20",
+  "name": "Nasal Band Horn",
+  "category": "Brass & Poly",
+  "author": "Factory",
+  "filename": "mvs20_30_nasal_band_horn.vgpreset",
+  "params": {
+    "revision": "rev1_v35",
+    "vco1Wave": 2,
+    "vco1Scale": "8",
+    "vco2Wave": 1,
+    "vco2Scale": "8",
+    "vco2Pitch": 0.06,
+    "vco1Level": 0.8,
+    "vco2Level": 0.7,
+    "hpfCutoff": 0.36,
+    "hpfPeak": 0.55,
+    "hpfMgAmt": 0,
+    "hpfEg2Amt": 0,
+    "lpfCutoff": 0.42,
+    "lpfPeak": 0.46,
+    "mgRate": 0.35,
+    "mgPitchAmt": 0,
+    "mgFilterAmt": 0,
+    "eg1PitchAmt": 0,
+    "eg2FilterAmt": 0.4,
+    "modAmt": 1,
+    "eg2Attack": 0.1,
+    "eg2Decay": 0.4,
+    "eg2Sustain": 0.6,
+    "eg2Release": 0.3,
+    "portamento": 0,
+    "masterVol": 0.54
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "BITE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "mvs20.hpfCutoff",
+      "min": 0.36,
+      "max": 0.6,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "mvs20.lpfCutoff",
+      "min": 0.2,
+      "max": 0.64,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "mvs20.lpfPeak",
+      "min": 0.184,
+      "max": 0.736,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "mvs20.eg2FilterAmt",
+      "min": 0.2,
+      "max": 0.6,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

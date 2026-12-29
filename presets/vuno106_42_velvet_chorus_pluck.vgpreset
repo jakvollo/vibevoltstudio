@@ -1,0 +1,113 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "Velvet Chorus Pluck",
+  "category": "Pluck & Arp",
+  "author": "Factory",
+  "filename": "vuno106_42_velvet_chorus_pluck.vgpreset",
+  "params": {
+    "revision": "j106_1984",
+    "range": "8",
+    "sawOn": true,
+    "pulseOn": true,
+    "subLevel": 0.32,
+    "pwmMode": "lfo",
+    "pwmAmt": 0.3,
+    "lfoRate": 0.42,
+    "lfoDelay": 0.15,
+    "hpfMode": 1,
+    "cutoff": 0.32,
+    "resonance": 0.3,
+    "envAmt": 0.66,
+    "kbdTrack": 0.65,
+    "attack": 0,
+    "decay": 0.26,
+    "sustain": 0,
+    "release": 0.3,
+    "chorusMode": 2,
+    "masterVol": 0.675,
+    "vcaLevel": 0.988
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "BLOOM",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "CHIME",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayMix": 0.22,
+    "delayFeedback": 0.36,
+    "reverbEnabled": true,
+    "reverbModel": "plate_140",
+    "reverbMix": 0.16,
+    "reverbDecay": 0.42
+  },
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "vuno106.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.04,
+      "max": 0.6
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.decay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.06,
+      "max": 0.46
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.resonance",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.06,
+      "max": 0.54
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.pwmAmt",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.05,
+      "max": 0.55
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.cutoff",
+      "depth": 1,
+      "min": 0.32,
+      "max": 0.7
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.resonance",
+      "depth": 1,
+      "min": 0.3,
+      "max": 0.5
+    }
+  ]
+}

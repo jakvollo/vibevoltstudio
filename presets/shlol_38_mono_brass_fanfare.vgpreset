@@ -1,0 +1,106 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "shlol",
+  "name": "Mono Brass Fanfare",
+  "category": "Brass & Poly",
+  "author": "Factory",
+  "filename": "shlol_38_mono_brass_fanfare.vgpreset",
+  "params": {
+    "revision": "stock_gray",
+    "range": "8",
+    "tune": 0,
+    "portamento": 0,
+    "sawLevel": 0.95,
+    "pulseLevel": 0.38,
+    "subLevel": 0.22,
+    "subMode": "1oct",
+    "noiseLevel": 0,
+    "pwmSource": "man",
+    "pwmAmt": 0.28,
+    "lfoRate": 0.56,
+    "lfoShape": "tri",
+    "vcoMod": 0,
+    "cutoff": 0.42,
+    "resonance": 0.22,
+    "envAmt": 0.52,
+    "modAmt": 0,
+    "kbdTrack": 0.65,
+    "vcaMode": "env",
+    "attack": 0.06,
+    "decay": 0.38,
+    "sustain": 0.58,
+    "release": 0.24,
+    "masterVol": 0.774
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "PUNCH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "WARMTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "plate_140",
+    "reverbMix": 0.18,
+    "reverbDecay": 0.46
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "shlol.cutoff",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.16,
+      "max": 0.68
+    },
+    {
+      "source": "macro1",
+      "target": "shlol.envAmt",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.3,
+      "max": 0.74
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.subLevel",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.46
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.attack",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.12
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.cutoff",
+      "depth": 1,
+      "min": 0.42,
+      "max": 0.76
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.vcoMod",
+      "depth": 1,
+      "min": 0,
+      "max": 0.18
+    }
+  ]
+}

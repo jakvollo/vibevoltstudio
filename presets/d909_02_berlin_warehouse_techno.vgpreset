@@ -1,0 +1,232 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "d909",
+  "name": "Berlin Warehouse Techno",
+  "category": "Drum Kits",
+  "author": "Factory",
+  "filename": "d909_02_berlin_warehouse_techno.vgpreset",
+  "params": {
+    "revision": "techno_clip",
+    "bpm": 138,
+    "shuffle": 0,
+    "bdDecay": 0.72,
+    "bdAttack": 0.78,
+    "chDecay": 0.25,
+    "masterVol": 0.583
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "SNAP",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "drumPattern": {
+    "bd": [
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "ch": [
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "oh": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "rd": [
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false
+    ],
+    "cp": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "lt": [
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true
+    ]
+  },
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "d909.ohDecay",
+      "min": 0.55,
+      "max": 0.91,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "d909.sdTone",
+      "min": 0.55,
+      "max": 0.87,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "d909.bdAttack",
+      "min": 0.3,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "d909.sdSnappy",
+      "min": 0.3,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "d909.sdTone",
+      "min": 0.25,
+      "max": 0.85,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "d909.bdDecay",
+      "min": 0.4,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "d909.chDecay",
+      "min": 0.1,
+      "max": 0.4,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "d909.ohDecay",
+      "min": 0.25,
+      "max": 0.85,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "d909.ltDecay",
+      "min": 0.25,
+      "max": 0.75,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "d909.mtDecay",
+      "min": 0.25,
+      "max": 0.75,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "d909.htDecay",
+      "min": 0.25,
+      "max": 0.75,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

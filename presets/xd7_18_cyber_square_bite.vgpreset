@@ -1,0 +1,129 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "xd7",
+  "name": "Cyber Square Bite",
+  "category": "Lead",
+  "author": "Factory",
+  "filename": "xd7_18_cyber_square_bite.vgpreset",
+  "params": {
+    "revision": "mk1_12bit",
+    "algorithm": 5,
+    "feedback": 6,
+    "op1.on": true,
+    "op1.level": 96,
+    "op1.ratio": 1,
+    "op1.r1": 99,
+    "op1.r4": 78,
+    "op2.on": true,
+    "op2.level": 82,
+    "op2.ratio": 2,
+    "op2.r1": 99,
+    "op2.r2": 68,
+    "op2.l2": 58,
+    "op3.on": true,
+    "op3.level": 90,
+    "op3.ratio": 1,
+    "op3.detune": 4,
+    "op3.r1": 99,
+    "op3.r4": 76,
+    "op4.on": true,
+    "op4.level": 76,
+    "op4.ratio": 3,
+    "op4.r1": 99,
+    "op4.r2": 62,
+    "op4.l2": 48,
+    "op5.on": false,
+    "op6.on": false,
+    "masterVol": 0.664
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "BITE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "chainOrder": "drive,eq,comp,delay,mod,reverb",
+    "driveEnabled": true,
+    "driveModel": "ivanez_808",
+    "driveAmount": 0.52,
+    "driveTone": 0.68,
+    "driveMix": 0.62,
+    "eqMidDb": 2
+  },
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "xd7.lfoPmd",
+      "min": 0,
+      "max": 0.26,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "xd7.op2.level",
+      "min": 0.608,
+      "max": 0.828,
+      "depth": -1
+    },
+    {
+      "source": "macro1",
+      "target": "xd7.op2.level",
+      "min": 0.668,
+      "max": 0.988,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "xd7.op4.level",
+      "min": 0.608,
+      "max": 0.928,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xd7.op2.l2",
+      "min": 0.386,
+      "max": 0.786,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xd7.op2.l3",
+      "min": 0.356,
+      "max": 0.856,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xd7.op4.l2",
+      "min": 0.285,
+      "max": 0.685,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xd7.op4.l3",
+      "min": 0.356,
+      "max": 0.856,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

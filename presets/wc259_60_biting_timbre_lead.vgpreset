@@ -1,0 +1,103 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Biting Timbre Lead",
+  "category": "Lead",
+  "author": "Factory",
+  "filename": "wc259_60_biting_timbre_lead.vgpreset",
+  "params": {
+    "revision": "wc259_hot",
+    "polyMode": "mono",
+    "waveMorph": 0.6,
+    "foldTimbre": 0.42,
+    "foldSymmetry": 0.34,
+    "subLevel": 0.1,
+    "modMode": "track",
+    "modWave": "sine",
+    "modCoarse": 0,
+    "modFine": 0.02,
+    "fmIndex": 0.14,
+    "amAmt": 0,
+    "modToFold": 0,
+    "lpgMode": "both",
+    "lpgSpeed": "med",
+    "lpgOffset": 0.34,
+    "lpgRes": 0.2,
+    "lpgDecay": 0.62,
+    "strikeAmt": 0.5,
+    "f1Attack": 0.06,
+    "f1Decay": 0.82,
+    "f1Curve": 0.55,
+    "f1Loop": false,
+    "f1Sync": false,
+    "f2Attack": 0.02,
+    "f2Decay": 0.4,
+    "f2Loop": false,
+    "f2Sync": false,
+    "f2ToFold": 0.3,
+    "f2ToFm": 0.1,
+    "f2ToPitch": 0,
+    "rndRate": 0.2,
+    "rndSmooth": 0.5,
+    "rndToFold": 0,
+    "rndToPitch": 0,
+    "glide": 0.14,
+    "masterVol": 0.637
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "BITE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "EDGE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayMix": 0.18,
+    "delayFeedback": 0.35
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "wc259.foldTimbre",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.84
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.foldSymmetry",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.68
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.lpgRes",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.632
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.fmIndex",
+      "depth": 1,
+      "min": 0.14,
+      "max": 0.69
+    }
+  ]
+}

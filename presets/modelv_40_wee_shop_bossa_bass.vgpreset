@@ -1,0 +1,102 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "modelv",
+  "name": "Wee Shop Bossa Bass",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "modelv_40_wee_shop_bossa_bass.vgpreset",
+  "params": {
+    "revision": "rev1_discrete",
+    "osc1Range": "16",
+    "osc1Wave": 0,
+    "osc1On": true,
+    "osc1Vol": 0.9,
+    "osc2Range": "16",
+    "osc2Detune": 0,
+    "osc2Wave": 1,
+    "osc2On": true,
+    "osc2Vol": 0.35,
+    "osc3Range": "32",
+    "osc3Detune": 0,
+    "osc3Wave": 0,
+    "osc3On": false,
+    "osc3Vol": 0.6,
+    "noiseOn": false,
+    "cutoff": 0.24,
+    "emphasis": 0.12,
+    "contourAmt": 0.3,
+    "glide": 0,
+    "glideOn": false,
+    "fltAttack": 0,
+    "fltDecay": 0.3,
+    "fltSustain": 0.2,
+    "ampAttack": 0,
+    "ampDecay": 0.44,
+    "ampSustain": 0.25,
+    "masterVol": 0.809
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "WARMTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "PLUCK",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "plate_140",
+    "reverbMix": 0.1,
+    "reverbDecay": 0.35
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "modelv.cutoff",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.06,
+      "max": 0.42
+    },
+    {
+      "source": "macro1",
+      "target": "modelv.osc2Vol",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.1,
+      "max": 0.6
+    },
+    {
+      "source": "macro2",
+      "target": "modelv.contourAmt",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.05,
+      "max": 0.55
+    },
+    {
+      "source": "macro2",
+      "target": "modelv.ampDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.28,
+      "max": 0.6
+    },
+    {
+      "source": "modWheel",
+      "target": "modelv.emphasis",
+      "depth": 1,
+      "min": 0.12,
+      "max": 0.67
+    }
+  ]
+}

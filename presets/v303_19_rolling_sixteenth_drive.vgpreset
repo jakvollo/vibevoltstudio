@@ -1,0 +1,97 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "v303",
+  "name": "Rolling Sixteenth Drive",
+  "category": "Arp & Seq",
+  "author": "Factory",
+  "filename": "v303_19_rolling_sixteenth_drive.vgpreset",
+  "params": {
+    "wave": "saw",
+    "bpm": 142,
+    "masterVol": 0.653,
+    "shuffle": 0.04,
+    "cutoff": 0.3,
+    "resonance": 0.74,
+    "envMod": 0.4,
+    "decay": 0.16,
+    "accent": 0.75,
+    "overdrive": 0.1,
+    "glideMs": 60
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "ACID",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "v303Steps": [
+    73,
+    9,
+    9,
+    73,
+    9,
+    9,
+    76,
+    9,
+    9,
+    73,
+    9,
+    9,
+    74,
+    9,
+    71,
+    9
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "v303.cutoff",
+      "min": 0.3,
+      "max": 0.7,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "v303.cutoff",
+      "min": 0.12,
+      "max": 0.48,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.resonance",
+      "min": 0.49,
+      "max": 0.99,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.envMod",
+      "min": 0.16,
+      "max": 0.64,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.accent",
+      "min": 0.5,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

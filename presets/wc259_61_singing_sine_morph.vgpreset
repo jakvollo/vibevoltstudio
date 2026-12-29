@@ -1,0 +1,103 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Singing Sine Morph",
+  "category": "Lead",
+  "author": "Factory",
+  "filename": "wc259_61_singing_sine_morph.vgpreset",
+  "params": {
+    "revision": "wc259_1975",
+    "polyMode": "mono",
+    "waveMorph": 0.3,
+    "foldTimbre": 0.26,
+    "foldSymmetry": 0.2,
+    "subLevel": 0.25,
+    "modMode": "track",
+    "modWave": "sine",
+    "modCoarse": 12,
+    "modFine": 0.02,
+    "fmIndex": 0.1,
+    "amAmt": 0,
+    "modToFold": 0,
+    "lpgMode": "both",
+    "lpgSpeed": "med",
+    "lpgOffset": 0.34,
+    "lpgRes": 0.2,
+    "lpgDecay": 0.62,
+    "strikeAmt": 0.5,
+    "f1Attack": 0.06,
+    "f1Decay": 0.82,
+    "f1Curve": 0.55,
+    "f1Loop": false,
+    "f1Sync": false,
+    "f2Attack": 0.02,
+    "f2Decay": 0.5,
+    "f2Loop": true,
+    "f2Sync": false,
+    "f2ToFold": 0.16,
+    "f2ToFm": 0.1,
+    "f2ToPitch": 0,
+    "rndRate": 0.2,
+    "rndSmooth": 0.5,
+    "rndToFold": 0,
+    "rndToPitch": 0,
+    "glide": 0.14,
+    "masterVol": 0.641
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "MORPH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "VOICE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbMix": 0.24,
+    "reverbDecay": 0.6
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "wc259.waveMorph",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.6
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.f2ToFold",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.5,
+      "max": 0.66
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.foldTimbre",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.02,
+      "max": 0.5
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.modToFold",
+      "depth": 1,
+      "min": 0,
+      "max": 0.6
+    }
+  ]
+}

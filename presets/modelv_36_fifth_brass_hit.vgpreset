@@ -1,0 +1,102 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "modelv",
+  "name": "Fifth Brass Hit",
+  "category": "Brass & Poly",
+  "author": "Factory",
+  "filename": "modelv_36_fifth_brass_hit.vgpreset",
+  "params": {
+    "revision": "rev1_discrete",
+    "osc1Range": "8",
+    "osc1Wave": 2,
+    "osc1On": true,
+    "osc1Vol": 0.9,
+    "osc2Range": "8",
+    "osc2Detune": 7,
+    "osc2Wave": 2,
+    "osc2On": true,
+    "osc2Vol": 0.82,
+    "osc3Range": "16",
+    "osc3Detune": 0.05,
+    "osc3Wave": 2,
+    "osc3On": true,
+    "osc3Vol": 0.74,
+    "noiseOn": false,
+    "cutoff": 0.3,
+    "emphasis": 0.25,
+    "contourAmt": 0.66,
+    "glide": 0,
+    "glideOn": false,
+    "fltAttack": 0.06,
+    "fltDecay": 0.24,
+    "fltSustain": 0,
+    "ampAttack": 0,
+    "ampDecay": 0.3,
+    "ampSustain": 0,
+    "masterVol": 0.833
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "BRASS",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "plate_140",
+    "reverbMix": 0.16,
+    "reverbDecay": 0.4
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "modelv.cutoff",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.04,
+      "max": 0.56
+    },
+    {
+      "source": "macro1",
+      "target": "modelv.contourAmt",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.46,
+      "max": 0.86
+    },
+    {
+      "source": "macro2",
+      "target": "modelv.ampDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.12,
+      "max": 0.48
+    },
+    {
+      "source": "macro2",
+      "target": "modelv.fltDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.1,
+      "max": 0.38
+    },
+    {
+      "source": "modWheel",
+      "target": "modelv.emphasis",
+      "depth": 1,
+      "min": 0.25,
+      "max": 0.8
+    }
+  ]
+}

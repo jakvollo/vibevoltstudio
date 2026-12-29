@@ -1,0 +1,109 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "ovxa",
+  "name": "Cross-Mod Anvil Hit",
+  "category": "SFX & Perc",
+  "author": "Factory",
+  "filename": "ovxa_38_cross_mod_anvil_hit.vgpreset",
+  "params": {
+    "revision": "ovxa_12",
+    "panSpread": 0.45,
+    "unison": false,
+    "osc1Pitch": 0,
+    "osc1Saw": true,
+    "osc1Pulse": true,
+    "osc2Pitch": 17,
+    "osc2Detune": 0.12,
+    "osc2Saw": true,
+    "osc2Pulse": false,
+    "pw": 0.5,
+    "osc2Sync": false,
+    "xmod": 0.6,
+    "noiseLevel": 0.15,
+    "cutoff": 0.48,
+    "resonance": 0.4,
+    "fltEnvAmt": 0.62,
+    "svfMorph": 0,
+    "svfBandpass": false,
+    "kbdTrack": true,
+    "lfoRate": 0.3,
+    "lfoShape": "sine",
+    "lfoOscAmt": 0,
+    "lfoFltAmt": 0,
+    "lfoPwmAmt": 0,
+    "fltAttack": 0,
+    "fltDecay": 0.22,
+    "fltSustain": 0,
+    "fltRelease": 0.14,
+    "ampAttack": 0,
+    "ampDecay": 0.28,
+    "ampSustain": 0,
+    "ampRelease": 0.16,
+    "fEnvOsc2": 0,
+    "masterVol": 0.803
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "ANVIL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "plate_140",
+    "reverbMix": 0.12,
+    "reverbDecay": 0.35
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "ovxa.xmod",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.25,
+      "max": 0.95
+    },
+    {
+      "source": "macro1",
+      "target": "ovxa.noiseLevel",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.3
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.ampDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.1,
+      "max": 0.46
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.fltDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.08,
+      "max": 0.36
+    },
+    {
+      "source": "modWheel",
+      "target": "ovxa.resonance",
+      "depth": 1,
+      "min": 0.4,
+      "max": 0.8
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "xpanda",
+  "name": "Insects In The Machine",
+  "category": "SFX & Perc",
+  "description": "A swarm of buzzing creatures that call and answer. Hold low notes for beetles, high ones for crickets.",
+  "descriptionPl": "Rój brzęczących stworzeń, które nawołują się i odpowiadają. Niskie nuty to żuki, wysokie to świerszcze.",
+  "author": "Factory",
+  "filename": "xpanda_65_insects_in_the_machine.vgpreset",
+  "params": {
+    "masterVol": 1,
+    "revision": "xpanda_1984",
+    "vco1Pitch": 0,
+    "vco1Saw": false,
+    "vco1Tri": true,
+    "vco1Pulse": false,
+    "vco1Pw": 0.5,
+    "vco1Level": 0.8,
+    "vco2Pitch": 7,
+    "vco2Fine": 0.18,
+    "vco2Saw": false,
+    "vco2Tri": true,
+    "vco2Pulse": false,
+    "vco2Pw": 0.4,
+    "vco2Sync": false,
+    "vco2Level": 0.6,
+    "fmAmt": 0.22,
+    "fmDest": "vcf",
+    "noiseLevel": 0.06,
+    "filterMode": "bp4",
+    "cutoff": 0.36,
+    "resonance": 0.55,
+    "fltEnvAmt": 0,
+    "kbdTrack": 0.7,
+    "env2Attack": 0.2,
+    "env2Decay": 0.5,
+    "env2Sustain": 0.9,
+    "env2Release": 0.5,
+    "polyMode": "poly",
+    "panSpread": 0.9
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "WINGS",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "HEAT",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayTimeLSync": true,
+    "delayTimeRSync": true,
+    "delayTimeL": 0.5954,
+    "delayTimeR": 0.5954,
+    "delayMix": 0.2,
+    "delayFeedback": 0.45,
+    "reverbEnabled": true,
+    "reverbModel": "ambient_space",
+    "reverbMix": 0.32,
+    "reverbDecay": 0.7
+  },
+  "modRoutes": [
+    {
+      "source": "lfo1",
+      "target": "xpanda.cutoff",
+      "min": 0.21,
+      "max": 1,
+      "depth": 0.4051
+    },
+    {
+      "source": "lfo2",
+      "target": "mod.lfo1.depth",
+      "min": 0.15,
+      "max": 0.95,
+      "depth": 1
+    },
+    {
+      "source": "lfo3",
+      "target": "xpanda.fmAmt",
+      "min": 0.22,
+      "max": 1,
+      "depth": 0.641
+    },
+    {
+      "source": "lfo4",
+      "target": "mod.lfo1.rate",
+      "min": 0.29,
+      "max": 1,
+      "depth": 0.4225
+    },
+    {
+      "source": "lfo5",
+      "target": "mod.lfo1.rate",
+      "min": 0.29,
+      "max": 1,
+      "depth": -0.2113
+    },
+    {
+      "source": "lfo5",
+      "target": "xpanda.cutoff",
+      "min": 0.21,
+      "max": 1,
+      "depth": 0.3038
+    },
+    {
+      "source": "lfo4",
+      "target": "xpanda.vco2Pitch",
+      "min": 0.646,
+      "max": 0.833,
+      "depth": 1
+    },
+    {
+      "source": "lfo3",
+      "target": "xpanda.noiseLevel",
+      "min": 0.06,
+      "max": 0.36,
+      "depth": 1
+    },
+    {
+      "source": "lfo5",
+      "target": "fx.xpanda.delayMix",
+      "min": 0.2,
+      "max": 0.45,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "mod.lfo1.rate",
+      "min": 0.29,
+      "max": 1,
+      "depth": 0.5634,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xpanda.cutoff",
+      "min": 0.21,
+      "max": 1,
+      "depth": 0.3797,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "xpanda.resonance",
+      "min": 0.35,
+      "max": 0.75,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "modWheel",
+      "target": "xpanda.fmAmt",
+      "min": 0.22,
+      "max": 1,
+      "depth": 0.5128
+    }
+  ],
+  "modLfos": [
+    {
+      "id": 1,
+      "visible": true,
+      "enabled": true,
+      "audioRate": true,
+      "sync": false,
+      "depth": 0.15,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "WINGS",
+      "shape": "tri",
+      "rate": 0.64
+    },
+    {
+      "id": 2,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "CALL",
+      "shape": "euclid5",
+      "rate": 0.182
+    },
+    {
+      "id": 3,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0.3,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "ANSWER",
+      "shape": "tresillo",
+      "rate": 0.364
+    },
+    {
+      "id": 4,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "SPECIES",
+      "shape": "sh",
+      "rate": 0.455
+    },
+    {
+      "id": 5,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": false,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "NIGHT",
+      "shape": "smoothRnd",
+      "rate": 0.194
+    }
+  ]
+}

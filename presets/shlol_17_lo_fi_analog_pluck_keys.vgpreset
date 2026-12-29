@@ -1,0 +1,97 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "shlol",
+  "name": "Lo-Fi Analog Pluck Keys",
+  "category": "Pluck & Arp",
+  "author": "Factory",
+  "filename": "shlol_17_lo_fi_analog_pluck_keys.vgpreset",
+  "params": {
+    "revision": "stock_gray",
+    "range": "8",
+    "sawLevel": 0.25,
+    "pulseLevel": 0.85,
+    "subLevel": 0.42,
+    "subMode": "2oct_pulse",
+    "pwmSource": "lfo",
+    "pwmAmt": 0.45,
+    "lfoRate": 0.22,
+    "cutoff": 0.38,
+    "resonance": 0.36,
+    "envAmt": 0.52,
+    "attack": 0.008,
+    "decay": 0.36,
+    "sustain": 0.22,
+    "release": 0.34
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "shlol.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "velocity",
+      "target": "shlol.cutoff",
+      "min": 0.18,
+      "max": 0.86,
+      "depth": 0.28
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.cutoff",
+      "min": 0.38,
+      "max": 0.74,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.modAmt",
+      "min": 0,
+      "max": 0.26,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "shlol.cutoff",
+      "min": 0.16,
+      "max": 0.6,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.decay",
+      "min": 0.144,
+      "max": 0.576,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.release",
+      "min": 0.14,
+      "max": 0.54,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

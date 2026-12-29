@@ -1,0 +1,324 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vp8000",
+  "name": "Slow Supernova",
+  "category": "Pad",
+  "description": "It flares up, then keeps speeding up for as long as you hold it. Two pulses take turns: one always rises while the other slips away unheard.",
+  "descriptionPl": "Rozbłyska, a potem przyspiesza tak długo, jak trzymasz akord. Dwa pulsy się zmieniają: jeden zawsze się rozpędza, a drugi niepostrzeżenie znika.",
+  "author": "Factory",
+  "filename": "vp8000_40_slow_supernova.vgpreset",
+  "params": {
+    "masterVol": 0.554,
+    "revision": "vp8000_1997",
+    "oscBalance": 0.55,
+    "xmod": 0,
+    "osc1Wave": "hypersaw",
+    "osc1Ctrl1": 0.68,
+    "osc1Ctrl2": 0.6,
+    "osc2Wave": "square",
+    "osc2Range": 12,
+    "osc2Fine": 0.05,
+    "osc2Pw": 0.5,
+    "osc2Sync": false,
+    "ringMod": false,
+    "lfo1PitchAmt": 0,
+    "lfo2CtrlAmt": 0,
+    "filterType": "lpf",
+    "slope24": true,
+    "cutoff": 0.42,
+    "resonance": 0.24,
+    "fltEnvAmt": 0.05,
+    "keyFollow": 0.4,
+    "fltLfoAmt": 0,
+    "ampAttack": 0.25,
+    "ampDecay": 0.5,
+    "ampSustain": 0.95,
+    "ampRelease": 0.6,
+    "unison": false,
+    "portamento": 0,
+    "toneBass": 0.55,
+    "toneTreble": 0.6,
+    "chorusMix": 0.3,
+    "delayMix": 0.06,
+    "delaySync": true
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "MASS",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "HEAT",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayTimeLSync": true,
+    "delayTimeRSync": true,
+    "delayTimeL": 0.5954,
+    "delayTimeR": 0.5954,
+    "delayMix": 0.14,
+    "delayFeedback": 0.38,
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbMix": 0.36,
+    "reverbDecay": 0.84
+  },
+  "modRoutes": [
+    {
+      "source": "lfo1",
+      "target": "mod.lfo4.rate",
+      "min": 0.273,
+      "max": 0.637,
+      "depth": 1
+    },
+    {
+      "source": "lfo2",
+      "target": "mod.lfo5.rate",
+      "min": 0.273,
+      "max": 0.637,
+      "depth": 1
+    },
+    {
+      "source": "lfo3",
+      "target": "mod.lfo4.depth",
+      "min": 0,
+      "max": 0.95,
+      "depth": 1
+    },
+    {
+      "source": "lfo3",
+      "target": "mod.lfo5.depth",
+      "min": 0,
+      "max": 0.95,
+      "depth": -1
+    },
+    {
+      "source": "lfo4",
+      "target": "vp8000.cutoff",
+      "min": 0.14,
+      "max": 1,
+      "depth": 0.3488
+    },
+    {
+      "source": "lfo5",
+      "target": "vp8000.cutoff",
+      "min": 0.14,
+      "max": 1,
+      "depth": 0.3488
+    },
+    {
+      "source": "lfo4",
+      "target": "vp8000.osc2Pw",
+      "min": 0.5,
+      "max": 0.784,
+      "depth": 1
+    },
+    {
+      "source": "lfo5",
+      "target": "vp8000.osc1Ctrl2",
+      "min": 0.6,
+      "max": 0.85,
+      "depth": 1
+    },
+    {
+      "source": "env2",
+      "target": "vp8000.cutoff",
+      "min": 0.14,
+      "max": 1,
+      "depth": -0.186
+    },
+    {
+      "source": "env2",
+      "target": "vp8000.osc1Ctrl1",
+      "min": 0,
+      "max": 0.83,
+      "depth": -0.7229
+    },
+    {
+      "source": "env2",
+      "target": "vp8000.oscBalance",
+      "min": 0.05,
+      "max": 0.75,
+      "depth": -0.4286
+    },
+    {
+      "source": "env2",
+      "target": "vp8000.toneTreble",
+      "min": 0.4,
+      "max": 0.6,
+      "depth": -1
+    },
+    {
+      "source": "env2",
+      "target": "fx.vp8000.reverbMix",
+      "min": 0.16,
+      "max": 0.36,
+      "depth": -1
+    },
+    {
+      "source": "env1",
+      "target": "vp8000.resonance",
+      "min": 0.09,
+      "max": 0.53,
+      "depth": 0.3182
+    },
+    {
+      "source": "macro1",
+      "target": "vp8000.osc1Ctrl1",
+      "min": 0,
+      "max": 0.83,
+      "depth": 0.3614,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "vp8000.oscBalance",
+      "min": 0.05,
+      "max": 0.75,
+      "depth": 0.5714,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vp8000.cutoff",
+      "min": 0.14,
+      "max": 1,
+      "depth": 0.2791,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vp8000.resonance",
+      "min": 0.09,
+      "max": 0.53,
+      "depth": 0.6818,
+      "bipolar": true
+    },
+    {
+      "source": "modWheel",
+      "target": "vp8000.cutoff",
+      "min": 0.14,
+      "max": 1,
+      "depth": 0.2326
+    },
+    {
+      "source": "modWheel",
+      "target": "vp8000.xmod",
+      "min": 0,
+      "max": 0.15,
+      "depth": 1
+    }
+  ],
+  "modLfos": [
+    {
+      "id": 1,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": true,
+      "bipolar": false,
+      "name": "CLIMB A",
+      "shape": "sawUp",
+      "rate": 0
+    },
+    {
+      "id": 2,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0.5,
+      "retrigger": true,
+      "bipolar": false,
+      "name": "CLIMB B",
+      "shape": "sawUp",
+      "rate": 0
+    },
+    {
+      "id": 3,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": true,
+      "bipolar": false,
+      "name": "HAND OVER",
+      "shape": "tri",
+      "rate": 0
+    },
+    {
+      "id": 4,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 0,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "PULSE A",
+      "shape": "sawDown",
+      "rate": 0.273
+    },
+    {
+      "id": 5,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 0.95,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "PULSE B",
+      "shape": "sawDown",
+      "rate": 0.273
+    }
+  ],
+  "modEnvs": [
+    {
+      "id": 1,
+      "visible": true,
+      "enabled": true,
+      "trigger": "midi",
+      "depth": 1,
+      "sensitivity": 0.55,
+      "smoothing": 0,
+      "name": "IGNITION",
+      "attack": 1,
+      "decay": 1,
+      "sustain": 1,
+      "release": 0.7
+    },
+    {
+      "id": 2,
+      "visible": true,
+      "enabled": true,
+      "trigger": "midi",
+      "depth": 1,
+      "sensitivity": 0.55,
+      "smoothing": 0,
+      "name": "DARKNESS",
+      "attack": 0,
+      "decay": 1,
+      "sustain": 0,
+      "release": 0.5
+    }
+  ]
+}

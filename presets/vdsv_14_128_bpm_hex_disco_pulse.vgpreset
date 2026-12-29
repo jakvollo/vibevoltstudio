@@ -1,0 +1,208 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vdsv",
+  "name": "128 BPM Hex Disco Pulse",
+  "category": "Drum Kits",
+  "author": "Factory",
+  "filename": "vdsv_14_128_bpm_hex_disco_pulse.vgpreset",
+  "params": {
+    "revision": "vdsv_1981",
+    "bpm": 128,
+    "shuffle": 0,
+    "masterVol": 0.753,
+    "bdPitch": 0.35,
+    "bdBend": 0.62,
+    "bdDecay": 0.44,
+    "bdTone": 0.58,
+    "bdBalance": 0.12,
+    "bdClick": 0.78,
+    "sdPitch": 0.5,
+    "sdBend": 0.3,
+    "sdDecay": 0.36,
+    "sdTone": 0.72,
+    "sdBalance": 0.68,
+    "hhPitch": 0.66,
+    "hhDecay": 0.24,
+    "hhTone": 0.84,
+    "hhBalance": 0.36
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "SNAP",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "drumPattern": {
+    "bd": [
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "sd": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "hh": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    "mt": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false
+    ]
+  },
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "vdsv.sdTone",
+      "min": 0.72,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vdsv.bdTone",
+      "min": 0.58,
+      "max": 0.88,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vdsv.bdClick",
+      "min": 0.3,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "vdsv.sdClick",
+      "min": 0.18,
+      "max": 0.72,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "vdsv.sdTone",
+      "min": 0.4,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "vdsv.sdBalance",
+      "min": 0.43,
+      "max": 0.93,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vdsv.bdDecay",
+      "min": 0.19,
+      "max": 0.69,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vdsv.sdDecay",
+      "min": 0.144,
+      "max": 0.576,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vdsv.ltDecay",
+      "min": 0.31,
+      "max": 0.81,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vdsv.mtDecay",
+      "min": 0.27,
+      "max": 0.77,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vdsv.htDecay",
+      "min": 0.23,
+      "max": 0.73,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

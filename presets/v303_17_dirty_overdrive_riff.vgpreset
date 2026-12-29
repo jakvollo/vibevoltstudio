@@ -1,0 +1,97 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "v303",
+  "name": "Dirty Overdrive Riff",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "v303_17_dirty_overdrive_riff.vgpreset",
+  "params": {
+    "wave": "saw",
+    "bpm": 135,
+    "masterVol": 0.49,
+    "shuffle": 0.04,
+    "cutoff": 0.24,
+    "resonance": 0.7,
+    "envMod": 0.5,
+    "decay": 0.35,
+    "accent": 0.85,
+    "overdrive": 0.72,
+    "glideMs": 60
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "ACID",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "v303Steps": [
+    71,
+    7,
+    268,
+    7,
+    83,
+    268,
+    7,
+    138,
+    12,
+    268,
+    71,
+    7,
+    268,
+    197,
+    7,
+    19
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "v303.cutoff",
+      "min": 0.24,
+      "max": 0.64,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "v303.cutoff",
+      "min": 0.096,
+      "max": 0.384,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.resonance",
+      "min": 0.45,
+      "max": 0.95,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.envMod",
+      "min": 0.2,
+      "max": 0.8,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.accent",
+      "min": 0.5,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

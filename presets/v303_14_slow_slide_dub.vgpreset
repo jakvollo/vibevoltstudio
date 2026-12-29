@@ -1,0 +1,97 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "v303",
+  "name": "Slow Slide Dub",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "v303_14_slow_slide_dub.vgpreset",
+  "params": {
+    "wave": "square",
+    "bpm": 92,
+    "masterVol": 0.554,
+    "shuffle": 0.2,
+    "cutoff": 0.18,
+    "resonance": 0.45,
+    "envMod": 0.3,
+    "decay": 0.7,
+    "accent": 0.75,
+    "overdrive": 0.1,
+    "glideMs": 140
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "ACID",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "v303Steps": [
+    69,
+    268,
+    268,
+    133,
+    8,
+    268,
+    268,
+    268,
+    67,
+    268,
+    131,
+    138,
+    8,
+    268,
+    268,
+    268
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "v303.cutoff",
+      "min": 0.18,
+      "max": 0.58,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "v303.cutoff",
+      "min": 0.072,
+      "max": 0.288,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.resonance",
+      "min": 0.2,
+      "max": 0.7,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.envMod",
+      "min": 0.12,
+      "max": 0.48,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.accent",
+      "min": 0.5,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

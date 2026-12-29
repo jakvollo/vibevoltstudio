@@ -1,0 +1,108 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Rubber Acid West Pluck",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "wc259_08_rubber_acid_west_pluck.vgpreset",
+  "params": {
+    "waveMorph": 0.48,
+    "foldTimbre": 0.64,
+    "foldSymmetry": 0.28,
+    "subLevel": 0.55,
+    "modMode": "track",
+    "modWave": "saw",
+    "modCoarse": 0,
+    "modFine": -0.05,
+    "fmIndex": 0.12,
+    "amAmt": 0,
+    "modToFold": 0.2,
+    "lpgMode": "both",
+    "lpgSpeed": "fast",
+    "lpgOffset": 0,
+    "lpgRes": 0.58,
+    "lpgDecay": 0.34,
+    "strikeAmt": 0.82,
+    "f1Attack": 0.001,
+    "f1Decay": 0.28,
+    "f1Curve": 0.82,
+    "f1Loop": false,
+    "f2Attack": 0.001,
+    "f2Decay": 0.22,
+    "f2Loop": false,
+    "f2ToFold": 0.72,
+    "f2ToFm": 0.18,
+    "f2ToPitch": 0,
+    "rndRate": 0,
+    "rndSmooth": 0.5,
+    "rndToFold": 0,
+    "rndToPitch": 0,
+    "polyMode": "mono",
+    "glide": 0.08,
+    "masterVol": 0.836
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TIMBRE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "wc259.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.foldTimbre",
+      "min": 0.64,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.fmIndex",
+      "min": 0.12,
+      "max": 0.36,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "wc259.foldTimbre",
+      "min": 0.39,
+      "max": 0.89,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.lpgDecay",
+      "min": 0.136,
+      "max": 0.544,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.f1Decay",
+      "min": 0.112,
+      "max": 0.448,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "mvs20",
+  "name": "MG Square Chopper",
+  "category": "Arp & Seq",
+  "author": "Factory",
+  "filename": "mvs20_14_mg_square_chopper.vgpreset",
+  "params": {
+    "revision": "rev1_v35",
+    "vco1Wave": 1,
+    "vco1Scale": "16",
+    "vco2Wave": 2,
+    "vco2Scale": "8",
+    "vco2Pitch": 0.08,
+    "vco1Level": 0.82,
+    "vco2Level": 0.78,
+    "hpfCutoff": 0.2,
+    "hpfPeak": 0.38,
+    "hpfMgAmt": 0.18,
+    "lpfCutoff": 0.42,
+    "lpfPeak": 0.48,
+    "mgRate": 0.48,
+    "mgShape": 0.5,
+    "mgFilterAmt": 0.24,
+    "eg2FilterAmt": 0.35,
+    "modAmt": 0.45,
+    "eg2Attack": 0.01,
+    "eg2Decay": 0.4,
+    "eg2Sustain": 0.7,
+    "eg2Release": 0.3,
+    "masterVol": 0.572
+  },
+  "mvs20Cables": [
+    {
+      "from": "mg_sq",
+      "to": "vca_gain"
+    },
+    {
+      "from": "mg_sq",
+      "to": "lpf_cut"
+    }
+  ],
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "mvs20.lpfCutoff",
+      "min": 0.42,
+      "max": 0.8,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "mvs20.mgFilterAmt",
+      "min": 0.24,
+      "max": 0.52,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "mvs20.lpfCutoff",
+      "min": 0.2,
+      "max": 0.64,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "mvs20.eg2Decay",
+      "min": 0.16,
+      "max": 0.64,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "mvs20.eg2Release",
+      "min": 0.12,
+      "max": 0.48,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

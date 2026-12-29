@@ -1,0 +1,109 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vp8000",
+  "name": "Ring-Mod Cyber Sci-Fi FX",
+  "category": "SFX & Perc",
+  "author": "Factory",
+  "filename": "vp8000_14_ring_mod_cyber_sci_fi_fx.vgpreset",
+  "params": {
+    "revision": "vp8000_1997",
+    "osc1Wave": "tri_mod",
+    "osc1Ctrl1": 0.86,
+    "osc1Ctrl2": 0.7,
+    "osc2Wave": "saw",
+    "osc2Range": -7,
+    "osc2Fine": 0.42,
+    "oscBalance": 0.5,
+    "xmod": 0.52,
+    "ringMod": true,
+    "pitchEnvDepth": -0.65,
+    "pitchEnvDecay": 0.36,
+    "filterType": "bpf",
+    "slope24": true,
+    "cutoff": 0.46,
+    "resonance": 0.74,
+    "fltEnvAmt": 0.55,
+    "fltLfoAmt": 0.38,
+    "lfo1Rate": 0.62,
+    "lfo2Rate": 0.48,
+    "lfo2CtrlAmt": 0.42,
+    "fltAttack": 0.04,
+    "fltDecay": 0.62,
+    "fltSustain": 0.35,
+    "fltRelease": 0.52,
+    "ampAttack": 0.02,
+    "ampDecay": 0.58,
+    "ampSustain": 0.65,
+    "ampRelease": 0.56,
+    "chorusMix": 0.4,
+    "delayTime": 0.42,
+    "delayFeedback": 0.52,
+    "delayMix": 0.34,
+    "masterVol": 0.661
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "vp8000.cutoff",
+      "min": 0.46,
+      "max": 0.82,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vp8000.resonance",
+      "min": 0.74,
+      "max": 0.96,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vp8000.cutoff",
+      "min": 0.22,
+      "max": 0.7,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vp8000.fltDecay",
+      "min": 0.4,
+      "max": 0.84,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vp8000.ampDecay",
+      "min": 0.33,
+      "max": 0.83,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vp8000.ampRelease",
+      "min": 0.36,
+      "max": 0.76,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

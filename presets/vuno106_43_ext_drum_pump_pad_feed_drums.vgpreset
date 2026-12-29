@@ -1,0 +1,75 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "EXT Drum Pump Pad (feed drums)",
+  "category": "Pad",
+  "description": "Hold a chord while drums play on EXT IN: every hit pushes the pad up.",
+  "descriptionPl": "Trzymaj akord, gdy na EXT IN gra perkusja: każde uderzenie podbija pad.",
+  "author": "Factory",
+  "filename": "vuno106_43_ext_drum_pump_pad_feed_drums.vgpreset",
+  "params": {
+    "extAm": 1,
+    "extModGain": 1.3,
+    "extModTone": 0.5,
+    "attack": 0.3,
+    "release": 0.6,
+    "sustain": 1
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SWELL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "vuno106.cutoff",
+      "min": 0.48,
+      "max": 0.82,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.lfoFilterAmt",
+      "min": 0,
+      "max": 0.28,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "min": 0.26,
+      "max": 0.7,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.attack",
+      "min": 0,
+      "max": 0.6,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.release",
+      "min": 0.4,
+      "max": 0.8,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

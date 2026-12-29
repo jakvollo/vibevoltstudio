@@ -1,0 +1,246 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vdsv",
+  "name": "Minimal Electro Toms",
+  "category": "Drum Kits",
+  "author": "Factory",
+  "filename": "vdsv_16_minimal_electro_toms.vgpreset",
+  "params": {
+    "revision": "vdsv_1981",
+    "bpm": 130,
+    "shuffle": 0.04,
+    "masterVol": 0.753,
+    "bdPitch": 0.34,
+    "bdBend": 0.66,
+    "bdDecay": 0.46,
+    "bdTone": 0.56,
+    "bdBalance": 0.08,
+    "ltPitch": 0.32,
+    "ltBend": 0.42,
+    "ltDecay": 0.44,
+    "mtPitch": 0.52,
+    "mtBend": 0.44,
+    "mtDecay": 0.4,
+    "htPitch": 0.72,
+    "htBend": 0.46,
+    "htDecay": 0.36,
+    "hhPitch": 0.68,
+    "hhDecay": 0.14,
+    "hhBalance": 0.34
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "SNAP",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "drumPattern": {
+    "bd": [
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "sd": [
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "ht": [
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "mt": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "lt": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "hh": [
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false
+    ]
+  },
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "vdsv.sdTone",
+      "min": 0.68,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vdsv.bdTone",
+      "min": 0.56,
+      "max": 0.86,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vdsv.bdClick",
+      "min": 0.3,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "vdsv.sdClick",
+      "min": 0.18,
+      "max": 0.72,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "vdsv.sdTone",
+      "min": 0.38,
+      "max": 0.98,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "vdsv.sdBalance",
+      "min": 0.39,
+      "max": 0.89,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vdsv.bdDecay",
+      "min": 0.21,
+      "max": 0.71,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vdsv.sdDecay",
+      "min": 0.152,
+      "max": 0.608,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vdsv.ltDecay",
+      "min": 0.19,
+      "max": 0.69,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vdsv.mtDecay",
+      "min": 0.16,
+      "max": 0.64,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vdsv.htDecay",
+      "min": 0.144,
+      "max": 0.576,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Copper Raindrops",
+  "category": "SFX & Perc",
+  "author": "Factory",
+  "filename": "wc259_26_copper_raindrops.vgpreset",
+  "params": {
+    "waveMorph": 0.21,
+    "foldTimbre": 0.25,
+    "foldSymmetry": 0.46,
+    "modMode": "track",
+    "modWave": "sine",
+    "fmIndex": 0.13,
+    "lpgMode": "both",
+    "lpgSpeed": "med",
+    "lpgDecay": 0.28,
+    "strikeAmt": 0.81,
+    "f1Attack": 0.002,
+    "f1Decay": 0.31,
+    "f2Attack": 0.003,
+    "f2Decay": 0.14,
+    "f2ToFold": 0.61,
+    "f2ToFm": 0.27,
+    "rndToFold": 0.08,
+    "rndToPitch": 0,
+    "polyMode": "poly",
+    "masterVol": 0.756
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TIMBRE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "wc259.foldTimbre",
+      "min": 0.25,
+      "max": 0.61,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.fmIndex",
+      "min": 0.13,
+      "max": 0.37,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "wc259.foldTimbre",
+      "min": 0.1,
+      "max": 0.4,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.lpgDecay",
+      "min": 0.112,
+      "max": 0.448,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.f1Decay",
+      "min": 0.124,
+      "max": 0.496,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "shlol",
+  "name": "Sub-Bite Acid Ripper",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "shlol_19_sub_bite_acid_ripper.vgpreset",
+  "params": {
+    "revision": "stock_gray",
+    "range": "16",
+    "sawLevel": 0.92,
+    "pulseLevel": 0.76,
+    "pw": 0.24,
+    "subLevel": 1,
+    "subMode": "1oct",
+    "cutoff": 0.24,
+    "resonance": 0.64,
+    "envAmt": 0.88,
+    "kbdTrack": 0.45,
+    "attack": 0,
+    "decay": 0.22,
+    "sustain": 0.14,
+    "release": 0.14,
+    "masterVol": 0.948
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "CHARACTER",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "shlol.cutoff",
+      "min": 0.12,
+      "max": 0.78,
+      "depth": 0.38,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "shlol.resonance",
+      "min": 0.32,
+      "max": 0.86,
+      "depth": 0.3,
+      "bipolar": true
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.cutoff",
+      "min": 0.24,
+      "max": 0.62,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.resonance",
+      "min": 0.64,
+      "max": 0.86,
+      "depth": 1
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.decay",
+      "min": 0.088,
+      "max": 0.352,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.release",
+      "min": 0.056,
+      "max": 0.224,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

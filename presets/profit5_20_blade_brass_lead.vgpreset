@@ -1,0 +1,104 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "profit5",
+  "name": "Blade Brass Lead",
+  "category": "Lead",
+  "description": "Slow swelling brass over a rainy city. Long single notes, mod wheel for more light.",
+  "descriptionPl": "Powoli wzbierający dęciak nad deszczowym miastem. Długie pojedyncze nuty, mod wheel rozjaśnia.",
+  "author": "Factory",
+  "filename": "profit5_20_blade_brass_lead.vgpreset",
+  "params": {
+    "oscASaw": true,
+    "oscAPulse": false,
+    "oscBSaw": true,
+    "oscBTri": false,
+    "oscBFine": 0.045,
+    "oscALevel": 0.82,
+    "oscBLevel": 0.78,
+    "cutoff": 0.33,
+    "resonance": 0.2,
+    "fltEnvAmt": 0.52,
+    "kbdTrack": true,
+    "fltAttack": 0.3,
+    "fltDecay": 0.52,
+    "fltSustain": 0.46,
+    "fltRelease": 0.5,
+    "ampAttack": 0.16,
+    "ampDecay": 0.45,
+    "ampSustain": 0.85,
+    "ampRelease": 0.46,
+    "glide": 0.1,
+    "masterVol": 0.854,
+    "oscBFreq": 0
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "BITE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "chainOrder": "mod,delay,reverb,drive,eq,comp",
+    "modEnabled": true,
+    "modMode": "dimension_v",
+    "modDepth": 0.45,
+    "modMix": 0.3,
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbSize": 0.88,
+    "reverbMix": 0.42,
+    "modRate": 0.28,
+    "reverbDecay": 0.62
+  },
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "profit5.lfoInitialAmt",
+      "min": 0,
+      "max": 0.28,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "profit5.cutoff",
+      "min": 0.33,
+      "max": 0.65,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "profit5.cutoff",
+      "min": 0.132,
+      "max": 0.528,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "profit5.resonance",
+      "min": 0.08,
+      "max": 0.32,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "profit5.fltEnvAmt",
+      "min": 0.3,
+      "max": 0.74,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

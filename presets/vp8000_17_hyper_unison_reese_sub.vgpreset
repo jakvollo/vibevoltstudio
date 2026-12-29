@@ -1,0 +1,119 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vp8000",
+  "name": "Hyper-Unison Reese Sub",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "vp8000_17_hyper_unison_reese_sub.vgpreset",
+  "params": {
+    "revision": "vp8000_1997",
+    "osc1Wave": "hypersaw",
+    "osc1Ctrl1": 0.74,
+    "osc1Ctrl2": 0.82,
+    "osc2Wave": "saw",
+    "osc2Range": -12,
+    "osc2Fine": 0.12,
+    "oscBalance": 0.44,
+    "filterType": "lpf",
+    "slope24": true,
+    "cutoff": 0.24,
+    "resonance": 0.38,
+    "keyFollow": 0.4,
+    "fltEnvAmt": 0.54,
+    "fltAttack": 0.002,
+    "fltDecay": 0.34,
+    "fltSustain": 0.32,
+    "fltRelease": 0.22,
+    "ampAttack": 0.002,
+    "ampDecay": 0.3,
+    "ampSustain": 0.82,
+    "ampRelease": 0.24,
+    "unison": true,
+    "unisonMode": "mono",
+    "unisonDetune": 0.48,
+    "toneBass": 0.7,
+    "toneTreble": 0.48,
+    "chorusMix": 0.18,
+    "delayMix": 0,
+    "masterVol": 0.506
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "vp8000.voiceAmp",
+      "min": 0.16,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "velocity",
+      "target": "vp8000.cutoff",
+      "min": 0.1,
+      "max": 0.82,
+      "depth": 0.32
+    },
+    {
+      "source": "modWheel",
+      "target": "vp8000.cutoff",
+      "min": 0.24,
+      "max": 0.6,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vp8000.resonance",
+      "min": 0.38,
+      "max": 0.6,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vp8000.cutoff",
+      "min": 0.096,
+      "max": 0.384,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vp8000.fltDecay",
+      "min": 0.136,
+      "max": 0.544,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vp8000.ampDecay",
+      "min": 0.12,
+      "max": 0.48,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vp8000.ampRelease",
+      "min": 0.096,
+      "max": 0.384,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

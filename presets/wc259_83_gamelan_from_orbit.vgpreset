@@ -1,0 +1,376 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Gamelan From Orbit",
+  "category": "Arp & Seq",
+  "description": "Hold a chord: it opens with a few dark wooden strikes, then slowly fills with metal, speed and light over ten seconds, and drifts back.",
+  "descriptionPl": "Przytrzymaj akord: zaczyna się od kilku ciemnych, drewnianych uderzeń, przez dziesięć sekund wypełnia się metalem, pędem i światłem, po czym odpływa.",
+  "author": "Factory",
+  "filename": "wc259_83_gamelan_from_orbit.vgpreset",
+  "params": {
+    "masterVol": 0.733,
+    "revision": "wc259_1975",
+    "polyMode": "poly",
+    "waveMorph": 0.02,
+    "foldTimbre": 0.06,
+    "foldSymmetry": 0.08,
+    "subLevel": 0.25,
+    "modMode": "track",
+    "modWave": "sine",
+    "modCoarse": 12,
+    "modFine": 0.02,
+    "fmIndex": 0.03,
+    "amAmt": 0,
+    "modToFold": 0,
+    "lpgMode": "both",
+    "lpgSpeed": "fast",
+    "lpgOffset": 0.02,
+    "lpgRes": 0.3,
+    "lpgDecay": 0.22,
+    "strikeAmt": 0.6,
+    "f1Attack": 0,
+    "f1Decay": 0.82,
+    "f1Curve": 0.6,
+    "f1Loop": true,
+    "f1Sync": true,
+    "f2Attack": 0,
+    "f2Decay": 0.54,
+    "f2Loop": true,
+    "f2Sync": true,
+    "f2ToFold": 0.12,
+    "f2ToFm": 0.08,
+    "f2ToPitch": 0,
+    "rndRate": 0.2,
+    "rndSmooth": 0.5,
+    "rndToFold": 0,
+    "rndToPitch": 0,
+    "glide": 0
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "RING",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "DAMP",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayTimeLSync": true,
+    "delayTimeRSync": true,
+    "delayTimeL": 0.5954,
+    "delayTimeR": 0.5954,
+    "delayMix": 0.12,
+    "delayFeedback": 0.3,
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbMix": 0.2,
+    "reverbDecay": 0.74
+  },
+  "modRoutes": [
+    {
+      "source": "lfo1",
+      "target": "wc259.f1Decay",
+      "min": 0.18,
+      "max": 0.82,
+      "depth": -0.8125
+    },
+    {
+      "source": "lfo1",
+      "target": "wc259.lpgDecay",
+      "min": 0.06,
+      "max": 1,
+      "depth": 0.4468
+    },
+    {
+      "source": "lfo1",
+      "target": "wc259.amAmt",
+      "min": 0,
+      "max": 1,
+      "depth": 0.42
+    },
+    {
+      "source": "lfo1",
+      "target": "wc259.foldTimbre",
+      "min": 0,
+      "max": 0.78,
+      "depth": 0.641
+    },
+    {
+      "source": "lfo1",
+      "target": "wc259.fmIndex",
+      "min": 0.03,
+      "max": 0.68,
+      "depth": 0.4615
+    },
+    {
+      "source": "lfo1",
+      "target": "wc259.waveMorph",
+      "min": 0.02,
+      "max": 0.47,
+      "depth": 1
+    },
+    {
+      "source": "lfo1",
+      "target": "wc259.subLevel",
+      "min": 0.05,
+      "max": 0.25,
+      "depth": -1
+    },
+    {
+      "source": "lfo1",
+      "target": "mod.lfo2.depth",
+      "min": 0.1,
+      "max": 0.95,
+      "depth": 1
+    },
+    {
+      "source": "lfo1",
+      "target": "wc259.masterVol",
+      "min": 0.68,
+      "max": 0.98,
+      "depth": 1,
+      "curve": "exp"
+    },
+    {
+      "source": "lfo1",
+      "target": "fx.wc259.reverbMix",
+      "min": 0.2,
+      "max": 0.42,
+      "depth": 1
+    },
+    {
+      "source": "lfo1",
+      "target": "fx.wc259.delayMix",
+      "min": 0.12,
+      "max": 0.28,
+      "depth": 1
+    },
+    {
+      "source": "lfo4",
+      "target": "wc259.f1Decay",
+      "min": 0.18,
+      "max": 0.82,
+      "depth": -0.1875
+    },
+    {
+      "source": "lfo4",
+      "target": "wc259.lpgDecay",
+      "min": 0.06,
+      "max": 1,
+      "depth": 0.2128
+    },
+    {
+      "source": "lfo4",
+      "target": "wc259.strikeAmt",
+      "min": 0.2,
+      "max": 0.6,
+      "depth": -1
+    },
+    {
+      "source": "lfo2",
+      "target": "wc259.amAmt",
+      "min": 0,
+      "max": 1,
+      "depth": 0.25
+    },
+    {
+      "source": "lfo2",
+      "target": "wc259.lpgOffset",
+      "min": 0,
+      "max": 0.18,
+      "depth": 0.7778
+    },
+    {
+      "source": "lfo3",
+      "target": "wc259.foldTimbre",
+      "min": 0,
+      "max": 0.78,
+      "depth": 0.2051
+    },
+    {
+      "source": "lfo5",
+      "target": "wc259.foldSymmetry",
+      "min": 0.08,
+      "max": 0.43,
+      "depth": 1
+    },
+    {
+      "source": "lfo5",
+      "target": "mod.lfo3.depth",
+      "min": 0.4,
+      "max": 1,
+      "depth": -1
+    },
+    {
+      "source": "lfo5",
+      "target": "wc259.modFine",
+      "min": 0.51,
+      "max": 0.525,
+      "depth": 1
+    },
+    {
+      "source": "lfo6",
+      "target": "mod.lfo2.rate",
+      "min": 0.273,
+      "max": 0.455,
+      "depth": 1
+    },
+    {
+      "source": "lfo6",
+      "target": "mod.lfo3.rate",
+      "min": 0.273,
+      "max": 0.455,
+      "depth": 1
+    },
+    {
+      "source": "lfo6",
+      "target": "mod.lfo4.rate",
+      "min": 0.636,
+      "max": 0.818,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "wc259.lpgDecay",
+      "min": 0.06,
+      "max": 1,
+      "depth": 0.3404,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "wc259.amAmt",
+      "min": 0,
+      "max": 1,
+      "depth": 0.24,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.lpgOffset",
+      "min": 0,
+      "max": 0.18,
+      "depth": -0.2222,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.foldTimbre",
+      "min": 0,
+      "max": 0.78,
+      "depth": -0.1538,
+      "bipolar": true
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.amAmt",
+      "min": 0,
+      "max": 1,
+      "depth": 0.35
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.fmIndex",
+      "min": 0.03,
+      "max": 0.68,
+      "depth": 0.5385
+    }
+  ],
+  "modLfos": [
+    {
+      "id": 1,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": false,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": true,
+      "bipolar": false,
+      "name": "JOURNEY",
+      "shape": "tri",
+      "rate": 0
+    },
+    {
+      "id": 2,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 0.1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "BELLS",
+      "shape": "euclid5",
+      "rate": 0.273
+    },
+    {
+      "id": 3,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "DRUM",
+      "shape": "tresillo",
+      "rate": 0.273
+    },
+    {
+      "id": 4,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "HANDS",
+      "shape": "sh",
+      "rate": 0.636
+    },
+    {
+      "id": 5,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": false,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "ORBIT",
+      "shape": "smoothRnd",
+      "rate": 0.146
+    },
+    {
+      "id": 6,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "CONDUCTOR",
+      "shape": "sh",
+      "rate": 0.182
+    }
+  ]
+}

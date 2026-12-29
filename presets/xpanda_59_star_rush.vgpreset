@@ -1,0 +1,116 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "xpanda",
+  "name": "Star Rush",
+  "category": "Arp & Seq",
+  "author": "Factory",
+  "filename": "xpanda_59_star_rush.vgpreset",
+  "params": {
+    "revision": "xpanda_1984",
+    "polyMode": "poly",
+    "panSpread": 0.6,
+    "vco1Pitch": 6,
+    "vco1Tri": false,
+    "vco1Saw": false,
+    "vco1Pulse": true,
+    "vco1Pw": 0.5,
+    "vco1Level": 1,
+    "vco2Pitch": 18,
+    "vco2Fine": 0,
+    "vco2Tri": false,
+    "vco2Saw": false,
+    "vco2Pulse": true,
+    "vco2Pw": 0.25,
+    "vco2Sync": false,
+    "vco2Level": 0.6,
+    "fmAmt": 0,
+    "noiseLevel": 0,
+    "filterMode": "lp4",
+    "cutoff": 0.66,
+    "resonance": 0.2,
+    "fltEnvAmt": 0,
+    "kbdTrack": 0.6,
+    "env1Attack": 0,
+    "env1Decay": 0.3,
+    "env1Sustain": 0,
+    "env1Release": 0.2,
+    "env2Attack": 0,
+    "env2Decay": 0.42,
+    "env2Sustain": 0.8,
+    "env2Release": 0.2,
+    "env3Delay": 0,
+    "env3Attack": 0,
+    "env3Decay": 0.5,
+    "env3Sustain": 1,
+    "env3Release": 0.3,
+    "lfo1Rate": 0.74,
+    "lfo1Shape": "square",
+    "lfo2Rate": 0.3,
+    "lfo2Shape": "sine",
+    "rampTime": 0.3,
+    "masterVol": 0.661,
+    "mod1Src": "lfo1",
+    "mod1Dst": "vco12Pitch",
+    "mod1Amt": 0.857,
+    "mod2Src": "lfo2",
+    "mod2Dst": "cutoff",
+    "mod2Amt": 0.2
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "SPEED",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SHINE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayMix": 0.22,
+    "delayFeedback": 0.4,
+    "delayPingPong": true
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "xpanda.lfo1Rate",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.56,
+      "max": 0.92
+    },
+    {
+      "source": "macro2",
+      "target": "xpanda.cutoff",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.38,
+      "max": 0.94
+    },
+    {
+      "source": "macro2",
+      "target": "xpanda.vco2Level",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.3,
+      "max": 0.9
+    },
+    {
+      "source": "modWheel",
+      "target": "xpanda.lfo2Rate",
+      "depth": 1,
+      "min": 0.3,
+      "max": 0.8
+    }
+  ]
+}

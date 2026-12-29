@@ -1,0 +1,90 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "Resonant Sweep Arp",
+  "category": "Arp & Seq",
+  "author": "Factory",
+  "filename": "vuno106_33_resonant_sweep_arp.vgpreset",
+  "params": {
+    "revision": "vuno106",
+    "range": "4",
+    "sawOn": true,
+    "pulseOn": false,
+    "subLevel": 0.3,
+    "noiseLevel": 0,
+    "pwmMode": "man",
+    "pwmAmt": 0.3,
+    "lfoRate": 0.3,
+    "lfoDelay": 0.1,
+    "lfoFilterAmt": 0,
+    "hpfMode": 1,
+    "cutoff": 0.3,
+    "resonance": 0.7,
+    "envAmt": 0.56,
+    "kbdTrack": 0.6,
+    "attack": 0.02,
+    "decay": 0.36,
+    "sustain": 0.18,
+    "release": 0.22,
+    "chorusMode": 2,
+    "masterVol": 0.667,
+    "vcaLevel": 1
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "vuno106.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.cutoff",
+      "min": 0.3,
+      "max": 0.72,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "min": 0.12,
+      "max": 0.48,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.decay",
+      "min": 0.144,
+      "max": 0.576,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.release",
+      "min": 0.088,
+      "max": 0.352,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

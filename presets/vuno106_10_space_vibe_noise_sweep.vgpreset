@@ -1,0 +1,86 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "Space Vibe Noise Sweep",
+  "category": "SFX & Perc",
+  "author": "Factory",
+  "filename": "vuno106_10_space_vibe_noise_sweep.vgpreset",
+  "params": {
+    "revision": "vuno106",
+    "range": "8",
+    "sawOn": false,
+    "pulseOn": false,
+    "subLevel": 0,
+    "noiseLevel": 0.75,
+    "hpfMode": 1,
+    "cutoff": 0.24,
+    "resonance": 0.9,
+    "envAmt": 0.58,
+    "kbdTrack": 0.8,
+    "lfoFilterAmt": 0.22,
+    "lfoRate": 0.12,
+    "attack": 0.62,
+    "decay": 0.86,
+    "sustain": 0.28,
+    "release": 0.78,
+    "chorusMode": 3,
+    "vcaLevel": 0.796
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "vuno106.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.cutoff",
+      "min": 0.24,
+      "max": 0.7,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "min": 0.096,
+      "max": 0.384,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.decay",
+      "min": 0.44,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.release",
+      "min": 0.58,
+      "max": 0.98,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

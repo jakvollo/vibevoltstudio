@@ -1,0 +1,218 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "v303",
+  "name": "Last Train Under Ice",
+  "category": "Arp & Seq",
+  "author": "Factory",
+  "filename": "v303_08_last_train_under_ice.vgpreset",
+  "params": {
+    "wave": "saw",
+    "bpm": 84,
+    "masterVol": 0.677,
+    "shuffle": 0.06,
+    "cutoff": 0.27,
+    "resonance": 0.82,
+    "envMod": 0.54,
+    "decay": 0.93,
+    "accent": 0.63,
+    "overdrive": 0.08,
+    "glideMs": 180
+  },
+  "patternSlots": [
+    {
+      "populated": true,
+      "label": "A",
+      "v303Steps": [
+        208,
+        151,
+        156,
+        26,
+        268,
+        268,
+        19,
+        268,
+        204,
+        147,
+        23,
+        268,
+        18,
+        268,
+        203,
+        142
+      ]
+    },
+    {
+      "populated": true,
+      "label": "B",
+      "v303Steps": [
+        208,
+        151,
+        156,
+        26,
+        268,
+        268,
+        31,
+        268,
+        204,
+        147,
+        24,
+        268,
+        23,
+        268,
+        203,
+        146
+      ]
+    },
+    {
+      "populated": true,
+      "label": "C",
+      "v303Steps": [
+        208,
+        151,
+        156,
+        26,
+        268,
+        268,
+        19,
+        268,
+        216,
+        159,
+        35,
+        268,
+        30,
+        268,
+        215,
+        154
+      ]
+    },
+    {
+      "populated": true,
+      "label": "D",
+      "v303Steps": [
+        208,
+        151,
+        156,
+        26,
+        268,
+        268,
+        19,
+        268,
+        204,
+        268,
+        19,
+        268,
+        18,
+        268,
+        206,
+        143
+      ]
+    }
+  ],
+  "patternChainEnabled": true,
+  "patternRepeatCounts": [
+    2,
+    1,
+    1,
+    1
+  ],
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "ACID",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "v303Steps": [
+    208,
+    151,
+    156,
+    26,
+    268,
+    268,
+    19,
+    268,
+    204,
+    147,
+    23,
+    268,
+    18,
+    268,
+    203,
+    142
+  ],
+  "channelFx": {
+    "chainOrder": "drive,eq,delay,mod,reverb,comp",
+    "delayEnabled": true,
+    "delayModel": "space_vibe_201",
+    "delayLink": true,
+    "delayTimeLSync": false,
+    "delayTimeRSync": false,
+    "delayTimeL": 0.535714,
+    "delayTimeR": 0.535714,
+    "delayFeedback": 0.35,
+    "delayMix": 0.18,
+    "reverbEnabled": true,
+    "reverbModel": "ambient_space",
+    "reverbSize": 0.79,
+    "reverbDecay": 0.61,
+    "reverbMix": 0.27
+  },
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "v303.cutoff",
+      "min": 0.27,
+      "max": 0.69,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "v303.resonance",
+      "min": 0.58,
+      "max": 0.82,
+      "depth": -1
+    },
+    {
+      "source": "macro1",
+      "target": "v303.cutoff",
+      "min": 0.108,
+      "max": 0.432,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.resonance",
+      "min": 0.5,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.envMod",
+      "min": 0.24,
+      "max": 0.84,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.accent",
+      "min": 0.38,
+      "max": 0.88,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

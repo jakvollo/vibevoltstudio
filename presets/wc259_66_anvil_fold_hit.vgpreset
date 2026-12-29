@@ -1,0 +1,111 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Anvil Fold Hit",
+  "category": "SFX & Perc",
+  "author": "Factory",
+  "filename": "wc259_66_anvil_fold_hit.vgpreset",
+  "params": {
+    "revision": "wc259_hot",
+    "polyMode": "poly",
+    "waveMorph": 0.2,
+    "foldTimbre": 0.75,
+    "foldSymmetry": 0.2,
+    "subLevel": 0.1,
+    "modMode": "track",
+    "modWave": "sine",
+    "modCoarse": 17,
+    "modFine": 0.27,
+    "fmIndex": 0.1,
+    "amAmt": 0.6,
+    "modToFold": 0,
+    "lpgMode": "both",
+    "lpgSpeed": "fast",
+    "lpgOffset": 0,
+    "lpgRes": 0.2,
+    "lpgDecay": 0.28,
+    "strikeAmt": 0.85,
+    "f1Attack": 0,
+    "f1Decay": 0.3,
+    "f1Curve": 0.6,
+    "f1Loop": false,
+    "f1Sync": false,
+    "f2Attack": 0,
+    "f2Decay": 0.2,
+    "f2Loop": false,
+    "f2Sync": false,
+    "f2ToFold": 0.3,
+    "f2ToFm": 0.4,
+    "f2ToPitch": 0,
+    "rndRate": 0.2,
+    "rndSmooth": 0.5,
+    "rndToFold": 0,
+    "rndToPitch": 0,
+    "glide": 0,
+    "masterVol": 0.675
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "METAL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "plate_140",
+    "reverbMix": 0.12,
+    "reverbDecay": 0.3
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "wc259.amAmt",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.25,
+      "max": 0.95
+    },
+    {
+      "source": "macro1",
+      "target": "wc259.modCoarse",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.75,
+      "max": 0.958
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.lpgDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.12,
+      "max": 0.44
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.f1Decay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.14,
+      "max": 0.46
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.fmIndex",
+      "depth": 1,
+      "min": 0.1,
+      "max": 0.7
+    }
+  ]
+}

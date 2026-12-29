@@ -1,0 +1,103 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Polyrhythm Woodpeckers",
+  "category": "Arp & Seq",
+  "author": "Factory",
+  "filename": "wc259_37_polyrhythm_woodpeckers.vgpreset",
+  "params": {
+    "revision": "wc259_1975",
+    "polyMode": "mono",
+    "waveMorph": 0.36,
+    "foldTimbre": 0.35,
+    "foldSymmetry": 0.2,
+    "subLevel": 0.1,
+    "modMode": "track",
+    "modWave": "tri",
+    "modCoarse": 12,
+    "modFine": 0.02,
+    "fmIndex": 0.1,
+    "amAmt": 0,
+    "modToFold": 0,
+    "lpgMode": "both",
+    "lpgSpeed": "med",
+    "lpgOffset": 0.05,
+    "lpgRes": 0.2,
+    "lpgDecay": 0.24,
+    "strikeAmt": 0.5,
+    "f1Attack": 0,
+    "f1Decay": 0.25,
+    "f1Curve": 0.55,
+    "f1Loop": true,
+    "f1Sync": true,
+    "f2Attack": 0.02,
+    "f2Decay": 0.54,
+    "f2Loop": true,
+    "f2Sync": true,
+    "f2ToFold": 0.5,
+    "f2ToFm": 0.1,
+    "f2ToPitch": 0,
+    "rndRate": 0.2,
+    "rndSmooth": 0.5,
+    "rndToFold": 0,
+    "rndToPitch": 0,
+    "glide": 0,
+    "masterVol": 0.675
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "LEAP",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "WOOD",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "vrs_room",
+    "reverbMix": 0.16,
+    "reverbDecay": 0.45
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "wc259.f2ToFold",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.5,
+      "max": 1
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.lpgDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.04,
+      "max": 0.44
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.foldSymmetry",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.4
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.f2ToFm",
+      "depth": 1,
+      "min": 0.55,
+      "max": 0.8
+    }
+  ]
+}

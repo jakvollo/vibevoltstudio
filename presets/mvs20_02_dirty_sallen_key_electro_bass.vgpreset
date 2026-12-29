@@ -1,0 +1,96 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "mvs20",
+  "name": "Dirty Sallen-Key Electro Bass",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "mvs20_02_dirty_sallen_key_electro_bass.vgpreset",
+  "params": {
+    "revision": "rev1_v35",
+    "vco1Wave": 1,
+    "vco1Scale": "16",
+    "vco2Wave": 1,
+    "vco2Scale": "16",
+    "vco2Pitch": 0,
+    "vco1Level": 0.85,
+    "vco2Level": 0.75,
+    "hpfCutoff": 0.2,
+    "hpfPeak": 0.62,
+    "hpfMgAmt": 0,
+    "hpfEg2Amt": 0.18,
+    "lpfCutoff": 0.34,
+    "lpfPeak": 0.68,
+    "mgFilterAmt": 0,
+    "eg2FilterAmt": 0.72,
+    "modAmt": 1,
+    "eg2Attack": 0,
+    "eg2Decay": 0.26,
+    "eg2Sustain": 0.25,
+    "eg2Release": 0.18,
+    "portamento": 0.04,
+    "masterVol": 0.778
+  },
+  "mvs20Cables": [
+    {
+      "from": "kbd_cv",
+      "to": "lpf_cut"
+    }
+  ],
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "mvs20.lpfCutoff",
+      "min": 0.34,
+      "max": 0.72,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "mvs20.mgFilterAmt",
+      "min": 0,
+      "max": 0.28,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "mvs20.lpfCutoff",
+      "min": 0.136,
+      "max": 0.544,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "mvs20.eg2Decay",
+      "min": 0.104,
+      "max": 0.416,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "mvs20.eg2Release",
+      "min": 0.072,
+      "max": 0.288,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

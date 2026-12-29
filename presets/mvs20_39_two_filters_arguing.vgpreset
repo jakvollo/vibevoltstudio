@@ -1,0 +1,295 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "mvs20",
+  "name": "Two Filters Arguing",
+  "category": "Lead",
+  "description": "A low voice says something, a high voice answers. Two peaking filters shape the vowels, the mod wheel decides how fast they talk over each other.",
+  "descriptionPl": "Niski głos coś mówi, wysoki odpowiada. Dwa rezonujące filtry układają samogłoski, a mod wheel decyduje, jak szybko wchodzą sobie w słowo.",
+  "author": "Factory",
+  "filename": "mvs20_39_two_filters_arguing.vgpreset",
+  "params": {
+    "masterVol": 0.629,
+    "revision": "ota_1981",
+    "vco1Wave": 2,
+    "vco1Pw": 0.22,
+    "vco1Scale": "16",
+    "vco2Wave": 0,
+    "vco2Scale": "8",
+    "vco2Pitch": 0,
+    "vco1Level": 0.8,
+    "vco2Level": 0.15,
+    "portamento": 0.08,
+    "hpfCutoff": 0.3,
+    "hpfPeak": 0.5,
+    "hpfEg2Amt": 0,
+    "lpfCutoff": 0.36,
+    "lpfPeak": 0.55,
+    "eg2FilterAmt": 0.05,
+    "mgFilterAmt": 0,
+    "mgPitchAmt": 0,
+    "modAmt": 1,
+    "eg2Attack": 0.08,
+    "eg2Decay": 0.4,
+    "eg2Sustain": 0.95,
+    "eg2Release": 0.3
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "VOICE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "ANGER",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayTimeLSync": true,
+    "delayTimeRSync": true,
+    "delayTimeL": 0.5954,
+    "delayTimeR": 0.5954,
+    "delayMix": 0.16,
+    "delayFeedback": 0.35,
+    "reverbEnabled": true,
+    "reverbModel": "plate_140",
+    "reverbMix": 0.14,
+    "reverbDecay": 0.45,
+    "modEnabled": true,
+    "modMode": "dimension_v",
+    "modMix": 0.3
+  },
+  "modRoutes": [
+    {
+      "source": "lfo1",
+      "target": "mvs20.lpfCutoff",
+      "min": 0.26,
+      "max": 0.98,
+      "depth": 0.2778
+    },
+    {
+      "source": "lfo5",
+      "target": "mvs20.lpfCutoff",
+      "min": 0.26,
+      "max": 0.98,
+      "depth": 0.25
+    },
+    {
+      "source": "lfo2",
+      "target": "mvs20.hpfCutoff",
+      "min": 0.2,
+      "max": 0.7,
+      "depth": 0.4
+    },
+    {
+      "source": "lfo5",
+      "target": "mvs20.lpfPeak",
+      "min": 0.45,
+      "max": 0.85,
+      "depth": 0.5
+    },
+    {
+      "source": "lfo2",
+      "target": "mvs20.vco1Pw",
+      "min": 0.167,
+      "max": 0.524,
+      "depth": 1
+    },
+    {
+      "source": "lfo3",
+      "target": "mvs20.vco1Level",
+      "min": 0.15,
+      "max": 0.8,
+      "depth": -1
+    },
+    {
+      "source": "lfo3",
+      "target": "mvs20.vco2Level",
+      "min": 0.15,
+      "max": 0.75,
+      "depth": 1
+    },
+    {
+      "source": "lfo3",
+      "target": "mvs20.lpfCutoff",
+      "min": 0.26,
+      "max": 0.98,
+      "depth": 0.1944
+    },
+    {
+      "source": "lfo3",
+      "target": "mvs20.hpfCutoff",
+      "min": 0.2,
+      "max": 0.7,
+      "depth": 0.2
+    },
+    {
+      "source": "lfo4",
+      "target": "mod.lfo1.rate",
+      "min": 0.455,
+      "max": 0.91,
+      "depth": 0.4
+    },
+    {
+      "source": "lfo4",
+      "target": "mod.lfo3.rate",
+      "min": 0.091,
+      "max": 0.546,
+      "depth": 0.2
+    },
+    {
+      "source": "lfo4",
+      "target": "mod.lfo1.depth",
+      "min": 0.6,
+      "max": 1,
+      "depth": -1
+    },
+    {
+      "source": "lfo4",
+      "target": "mvs20.hpfPeak",
+      "min": 0.38,
+      "max": 0.82,
+      "depth": 0.4545
+    },
+    {
+      "source": "modWheel",
+      "target": "mod.lfo1.rate",
+      "min": 0.455,
+      "max": 0.91,
+      "depth": 0.6
+    },
+    {
+      "source": "modWheel",
+      "target": "mod.lfo3.rate",
+      "min": 0.091,
+      "max": 0.546,
+      "depth": 0.8
+    },
+    {
+      "source": "modWheel",
+      "target": "mod.lfo2.rate",
+      "min": 0.578,
+      "max": 0.828,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "mod.lfo5.rate",
+      "min": 0.659,
+      "max": 0.909,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "mvs20.lpfCutoff",
+      "min": 0.26,
+      "max": 0.98,
+      "depth": 0.2778,
+      "bipolar": true
+    },
+    {
+      "source": "macro1",
+      "target": "mvs20.hpfCutoff",
+      "min": 0.2,
+      "max": 0.7,
+      "depth": 0.4,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "mvs20.lpfPeak",
+      "min": 0.45,
+      "max": 0.85,
+      "depth": 0.5,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "mvs20.hpfPeak",
+      "min": 0.38,
+      "max": 0.82,
+      "depth": 0.5455,
+      "bipolar": true
+    }
+  ],
+  "modLfos": [
+    {
+      "id": 1,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "SYLLABLE",
+      "shape": "sine",
+      "rate": 0.455
+    },
+    {
+      "id": 2,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": false,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "VOWEL",
+      "shape": "smoothRnd",
+      "rate": 0.578
+    },
+    {
+      "id": 3,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "TURN",
+      "shape": "square",
+      "rate": 0.091
+    },
+    {
+      "id": 4,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": true,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "TEMPER",
+      "shape": "sh",
+      "rate": 0.182
+    },
+    {
+      "id": 5,
+      "visible": true,
+      "enabled": true,
+      "audioRate": false,
+      "sync": false,
+      "depth": 1,
+      "phaseOffset": 0,
+      "retrigger": false,
+      "bipolar": false,
+      "name": "LIPS",
+      "shape": "smoothRnd",
+      "rate": 0.659
+    }
+  ]
+}

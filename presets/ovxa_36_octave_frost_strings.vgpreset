@@ -1,0 +1,95 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "ovxa",
+  "name": "Octave Frost Strings",
+  "category": "Strings & Choir",
+  "author": "Factory",
+  "filename": "ovxa_36_octave_frost_strings.vgpreset",
+  "params": {
+    "revision": "ovxa_12",
+    "panSpread": 0.8,
+    "unison": false,
+    "lfoRate": 0.46,
+    "lfoShape": "sine",
+    "lfoOscAmt": 0.02,
+    "lfoFltAmt": 0,
+    "lfoPwmAmt": 0,
+    "osc1Pitch": 0,
+    "osc1Saw": true,
+    "osc1Pulse": false,
+    "osc2Pitch": 12,
+    "osc2Detune": 0.12,
+    "osc2Saw": true,
+    "osc2Pulse": false,
+    "pw": 0.5,
+    "osc2Sync": false,
+    "xmod": 0,
+    "noiseLevel": 0,
+    "cutoff": 0.32,
+    "resonance": 0.2,
+    "fltEnvAmt": 0.1,
+    "svfMorph": 0.72,
+    "svfBandpass": false,
+    "kbdTrack": true,
+    "fltAttack": 0.02,
+    "fltDecay": 0.42,
+    "fltSustain": 0.4,
+    "fltRelease": 0.35,
+    "ampAttack": 0.42,
+    "ampDecay": 0.45,
+    "ampSustain": 0.8,
+    "ampRelease": 0.6,
+    "fEnvOsc2": 0,
+    "masterVol": 0.743
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SWELL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "ovxa.svfMorph",
+      "min": 0.3,
+      "max": 0.72,
+      "depth": -1
+    },
+    {
+      "source": "macro1",
+      "target": "ovxa.cutoff",
+      "min": 0.128,
+      "max": 0.512,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.ampAttack",
+      "min": 0.12,
+      "max": 0.72,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.ampRelease",
+      "min": 0.4,
+      "max": 0.8,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

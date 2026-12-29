@@ -1,0 +1,108 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Crystalline Bell Pad",
+  "category": "Pad",
+  "author": "Factory",
+  "filename": "wc259_24_crystalline_bell_pad.vgpreset",
+  "params": {
+    "revision": "wc259_1975",
+    "polyMode": "poly",
+    "waveMorph": 0.1,
+    "foldTimbre": 0.34,
+    "foldSymmetry": 0.08,
+    "subLevel": 0.24,
+    "modMode": "track",
+    "modWave": "sine",
+    "modCoarse": 19,
+    "modFine": 0.02,
+    "fmIndex": 0.34,
+    "lpgMode": "lpf",
+    "lpgSpeed": "med",
+    "lpgOffset": 0,
+    "lpgRes": 0.16,
+    "lpgDecay": 0.78,
+    "strikeAmt": 0.2,
+    "f1Attack": 0.56,
+    "f1Decay": 0.78,
+    "f1Curve": 0.6,
+    "f1Loop": false,
+    "f2Attack": 0.42,
+    "f2Decay": 0.72,
+    "f2Loop": true,
+    "f2ToFold": 0.24,
+    "f2ToFm": 0.18,
+    "masterVol": 0.669
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TIMBRE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SWELL",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "ambient_space",
+    "reverbSize": 0.9,
+    "reverbDecay": 0.82,
+    "reverbMix": 0.42
+  },
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "wc259.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.foldTimbre",
+      "min": 0.34,
+      "max": 0.7,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.fmIndex",
+      "min": 0.34,
+      "max": 0.58,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "wc259.foldTimbre",
+      "min": 0.136,
+      "max": 0.544,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.f1Attack",
+      "min": 0.26,
+      "max": 0.86,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.f1Decay",
+      "min": 0.58,
+      "max": 0.98,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

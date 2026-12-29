@@ -1,0 +1,110 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "ovxa",
+  "name": "Notch Glass Pluck",
+  "category": "Pluck & Arp",
+  "author": "Factory",
+  "filename": "ovxa_33_notch_glass_pluck.vgpreset",
+  "params": {
+    "revision": "ovxa_12",
+    "panSpread": 0.6,
+    "unison": false,
+    "lfoRate": 0.3,
+    "lfoShape": "sine",
+    "lfoOscAmt": 0,
+    "lfoFltAmt": 0,
+    "lfoPwmAmt": 0,
+    "osc1Pitch": 0,
+    "osc1Saw": true,
+    "osc1Pulse": false,
+    "osc2Pitch": 12,
+    "osc2Detune": 0.08,
+    "osc2Saw": true,
+    "osc2Pulse": false,
+    "pw": 0.5,
+    "osc2Sync": false,
+    "xmod": 0,
+    "noiseLevel": 0,
+    "cutoff": 0.42,
+    "resonance": 0.6,
+    "fltEnvAmt": 0.58,
+    "svfMorph": 0.5,
+    "svfBandpass": false,
+    "kbdTrack": true,
+    "fltAttack": 0.02,
+    "fltDecay": 0.24,
+    "fltSustain": 0,
+    "fltRelease": 0.35,
+    "ampAttack": 0.01,
+    "ampDecay": 0.34,
+    "ampSustain": 0,
+    "ampRelease": 0.3,
+    "fEnvOsc2": 0,
+    "masterVol": 0.667
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "ovxa.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "ovxa.cutoff",
+      "min": 0.42,
+      "max": 0.75,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "ovxa.cutoff",
+      "min": 0.18,
+      "max": 0.66,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.fltDecay",
+      "min": 0.096,
+      "max": 0.384,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.ampDecay",
+      "min": 0.136,
+      "max": 0.544,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "ovxa.ampRelease",
+      "min": 0.12,
+      "max": 0.48,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

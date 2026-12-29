@@ -1,0 +1,84 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "Self-Oscillating Zap",
+  "category": "SFX & Perc",
+  "author": "Factory",
+  "filename": "vuno106_11_self_oscillating_zap.vgpreset",
+  "params": {
+    "vcaLevel": 1,
+    "revision": "vuno60",
+    "range": "8",
+    "sawOn": false,
+    "pulseOn": false,
+    "subLevel": 0,
+    "noiseLevel": 0.12,
+    "hpfMode": 0,
+    "cutoff": 0.22,
+    "resonance": 0.96,
+    "envAmt": 0.92,
+    "kbdTrack": 1,
+    "attack": 0,
+    "decay": 0.16,
+    "sustain": 0,
+    "release": 0.14,
+    "chorusMode": 0
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "vuno106.cutoff",
+      "min": 0.22,
+      "max": 0.58,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.pwmAmt",
+      "min": 0.45,
+      "max": 0.73,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "min": 0.088,
+      "max": 0.352,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.decay",
+      "min": 0.064,
+      "max": 0.256,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.release",
+      "min": 0.056,
+      "max": 0.224,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vp8000",
+  "name": "HyperSaw Sharp Trance Pluck",
+  "category": "Lead",
+  "author": "Factory",
+  "filename": "vp8000_04_hypersaw_sharp_trance_pluck.vgpreset",
+  "params": {
+    "revision": "vp8000_1997",
+    "osc1Wave": "hypersaw",
+    "osc1Ctrl1": 0.48,
+    "osc1Ctrl2": 0.64,
+    "osc2Wave": "pulse",
+    "osc2Range": 12,
+    "osc2Fine": 0.05,
+    "osc2Pw": 0.32,
+    "oscBalance": 0.32,
+    "pitchEnvDepth": 0.08,
+    "pitchEnvDecay": 0.05,
+    "filterType": "lpf",
+    "slope24": true,
+    "cutoff": 0.32,
+    "resonance": 0.46,
+    "keyFollow": 0.6,
+    "fltEnvAmt": 0.78,
+    "fltAttack": 0,
+    "fltDecay": 0.16,
+    "fltSustain": 0.08,
+    "fltRelease": 0.16,
+    "ampAttack": 0,
+    "ampDecay": 0.18,
+    "ampSustain": 0.12,
+    "ampRelease": 0.18,
+    "unison": true,
+    "unisonMode": "mono",
+    "unisonDetune": 0.28,
+    "toneBass": 0.52,
+    "toneTreble": 0.66,
+    "chorusMix": 0.16,
+    "delayTime": 0.28,
+    "delayFeedback": 0.32,
+    "delayMix": 0.24,
+    "masterVol": 0.777
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "BITE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "vp8000.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vp8000.lfo1PitchAmt",
+      "min": 0,
+      "max": 0.24,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vp8000.cutoff",
+      "min": 0.32,
+      "max": 0.64,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vp8000.cutoff",
+      "min": 0.128,
+      "max": 0.512,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vp8000.resonance",
+      "min": 0.184,
+      "max": 0.736,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vp8000.fltEnvAmt",
+      "min": 0.76,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

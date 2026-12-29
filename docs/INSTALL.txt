@@ -1,0 +1,21 @@
+﻿VibeVolt - Windows 10/11, 64-bit
+
+EN
+1. Close your DAW and extract the whole ZIP.
+2. Run install-vst3.bat.
+   Or copy VibeVolt.vst3 and VibeVoltBridge.vst3 yourself to
+   C:\Program Files\Common Files\VST3
+3. Rescan plugins. VibeVolt is an instrument, VibeVolt Bridge is an effect.
+Windows may warn about an unknown publisher, because the files are not signed:
+More info -> Run anyway.
+
+PL
+1. Zamknij DAW i rozpakuj cały ZIP.
+2. Uruchom install-vst3.bat.
+   Albo sam skopiuj VibeVolt.vst3 i VibeVoltBridge.vst3 do
+   C:\Program Files\Common Files\VST3
+3. Przeskanuj wtyczki. VibeVolt to instrument, VibeVolt Bridge to efekt.
+Windows może ostrzec przed nieznanym wydawcą, bo pliki nie są podpisane:
+Więcej informacji -> Uruchom mimo to.
+
+https://github.com/jakvollo/vibevoltstudio

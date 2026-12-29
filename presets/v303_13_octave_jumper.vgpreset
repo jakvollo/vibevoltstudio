@@ -1,0 +1,97 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "v303",
+  "name": "Octave Jumper",
+  "category": "Arp & Seq",
+  "author": "Factory",
+  "filename": "v303_13_octave_jumper.vgpreset",
+  "params": {
+    "wave": "saw",
+    "bpm": 132,
+    "masterVol": 0.653,
+    "shuffle": 0.04,
+    "cutoff": 0.48,
+    "resonance": 0.8,
+    "envMod": 0.55,
+    "decay": 0.2,
+    "accent": 0.75,
+    "overdrive": 0.1,
+    "glideMs": 60
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "ACID",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "v303Steps": [
+    76,
+    24,
+    12,
+    24,
+    76,
+    24,
+    15,
+    27,
+    76,
+    24,
+    12,
+    24,
+    209,
+    29,
+    19,
+    31
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "v303.cutoff",
+      "min": 0.48,
+      "max": 0.88,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "v303.cutoff",
+      "min": 0.24,
+      "max": 0.72,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.resonance",
+      "min": 0.5,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.envMod",
+      "min": 0.25,
+      "max": 0.85,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "v303.accent",
+      "min": 0.5,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

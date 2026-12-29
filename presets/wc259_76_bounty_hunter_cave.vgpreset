@@ -1,0 +1,116 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Bounty Hunter Cave",
+  "category": "SFX & Perc",
+  "author": "Factory",
+  "filename": "wc259_76_bounty_hunter_cave.vgpreset",
+  "params": {
+    "revision": "wc259_1975",
+    "polyMode": "poly",
+    "waveMorph": 0.05,
+    "foldTimbre": 0.22,
+    "foldSymmetry": 0.1,
+    "subLevel": 0.1,
+    "modMode": "track",
+    "modWave": "sine",
+    "modCoarse": 7,
+    "modFine": 0.27,
+    "fmIndex": 0.3,
+    "amAmt": 0,
+    "modToFold": 0,
+    "lpgMode": "both",
+    "lpgSpeed": "slow",
+    "lpgOffset": 0,
+    "lpgRes": 0.24,
+    "lpgDecay": 0.62,
+    "strikeAmt": 0.62,
+    "f1Attack": 0,
+    "f1Decay": 0.62,
+    "f1Curve": 0.55,
+    "f1Loop": false,
+    "f1Sync": false,
+    "f2Attack": 0,
+    "f2Decay": 0.14,
+    "f2Loop": false,
+    "f2Sync": false,
+    "f2ToFold": 0.2,
+    "f2ToFm": 0.1,
+    "f2ToPitch": 0,
+    "rndRate": 0.34,
+    "rndSmooth": 0.5,
+    "rndToFold": 0,
+    "rndToPitch": 0.03,
+    "glide": 0,
+    "masterVol": 0.675
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "ALIEN",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "CAVE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayMix": 0.36,
+    "delayFeedback": 0.55,
+    "delayPingPong": true,
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbMix": 0.38,
+    "reverbDecay": 0.85
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "wc259.fmIndex",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.1,
+      "max": 0.5
+    },
+    {
+      "source": "macro1",
+      "target": "wc259.modFine",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.535,
+      "max": 0.735
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.lpgDecay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.38,
+      "max": 0.86
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.rndToPitch",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.06
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.foldTimbre",
+      "depth": 1,
+      "min": 0.22,
+      "max": 0.67
+    }
+  ]
+}

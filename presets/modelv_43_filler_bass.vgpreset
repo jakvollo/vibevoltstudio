@@ -1,0 +1,93 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "modelv",
+  "name": "Filler Bass",
+  "category": "Bass",
+  "description": "Round walking bass from a horror dance video. Play it low and even.",
+  "descriptionPl": "Okrągły, kroczący bas z tanecznego horroru. Graj nisko i równo.",
+  "author": "Factory",
+  "filename": "modelv_43_filler_bass.vgpreset",
+  "params": {
+    "revision": "rev2_ua726",
+    "osc1Range": "16",
+    "osc1Wave": 2,
+    "osc1On": true,
+    "osc1Vol": 0.88,
+    "osc2Range": "16",
+    "osc2Detune": 0.06,
+    "osc2Wave": 3,
+    "osc2On": true,
+    "osc2Vol": 0.72,
+    "osc3On": false,
+    "cutoff": 0.3,
+    "emphasis": 0.22,
+    "contourAmt": 0.42,
+    "glideOn": false,
+    "fltAttack": 0,
+    "fltDecay": 0.33,
+    "fltSustain": 0.22,
+    "ampAttack": 0,
+    "ampDecay": 0.4,
+    "ampSustain": 0.62,
+    "decaySwitch": false,
+    "masterVol": 0.854
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {},
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "modelv.cutoff",
+      "min": 0.3,
+      "max": 0.66,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "modelv.emphasis",
+      "min": 0.22,
+      "max": 0.44,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "modelv.cutoff",
+      "min": 0.12,
+      "max": 0.48,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "modelv.fltDecay",
+      "min": 0.132,
+      "max": 0.528,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "modelv.ampDecay",
+      "min": 0.16,
+      "max": 0.64,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

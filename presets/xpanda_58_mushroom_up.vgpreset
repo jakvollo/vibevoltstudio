@@ -1,0 +1,131 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "xpanda",
+  "name": "Mushroom Up",
+  "category": "SFX & Perc",
+  "author": "Factory",
+  "filename": "xpanda_58_mushroom_up.vgpreset",
+  "params": {
+    "revision": "xpanda_1984",
+    "polyMode": "poly",
+    "panSpread": 0.25,
+    "vco1Pitch": 0,
+    "vco1Tri": false,
+    "vco1Saw": false,
+    "vco1Pulse": true,
+    "vco1Pw": 0.5,
+    "vco1Level": 0.8,
+    "vco2Pitch": 0,
+    "vco2Fine": 0,
+    "vco2Tri": false,
+    "vco2Saw": false,
+    "vco2Pulse": true,
+    "vco2Pw": 0.5,
+    "vco2Sync": false,
+    "vco2Level": 0,
+    "fmAmt": 0,
+    "noiseLevel": 0,
+    "filterMode": "lp4",
+    "cutoff": 0.8,
+    "resonance": 0.05,
+    "fltEnvAmt": 0,
+    "kbdTrack": 0.6,
+    "env1Attack": 0,
+    "env1Decay": 0.3,
+    "env1Sustain": 0,
+    "env1Release": 0.2,
+    "env2Attack": 0,
+    "env2Decay": 0.55,
+    "env2Sustain": 0,
+    "env2Release": 0.24,
+    "env3Delay": 0,
+    "env3Attack": 0,
+    "env3Decay": 0.5,
+    "env3Sustain": 1,
+    "env3Release": 0.3,
+    "lfo1Rate": 0.72,
+    "lfo1Shape": "square",
+    "lfo2Rate": 0.3,
+    "lfo2Shape": "sine",
+    "rampTime": 0.42,
+    "masterVol": 0.652,
+    "mod1Src": "ramp",
+    "mod1Dst": "vco12Pitch",
+    "mod1Amt": 1,
+    "mod2Src": "ramp",
+    "mod2Dst": "vco12Pitch",
+    "mod2Amt": 0.71,
+    "mod3Src": "lfo1",
+    "mod3Dst": "vco12Pitch",
+    "mod3Amt": 0.3
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "SPEED",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "SPARKLE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "driveEnabled": true,
+    "driveModel": "bitcrusher",
+    "driveAmount": 0.25,
+    "driveMix": 0.35,
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayMix": 0.14,
+    "delayFeedback": 0.25,
+    "delayPingPong": false
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "xpanda.rampTime",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.24,
+      "max": 0.6
+    },
+    {
+      "source": "macro1",
+      "target": "xpanda.lfo1Rate",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.58,
+      "max": 0.86
+    },
+    {
+      "source": "macro2",
+      "target": "xpanda.cutoff",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.62,
+      "max": 0.98
+    },
+    {
+      "source": "macro2",
+      "target": "xpanda.vco1Pw",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.167,
+      "max": 0.833
+    },
+    {
+      "source": "modWheel",
+      "target": "xpanda.resonance",
+      "depth": 1,
+      "min": 0.05,
+      "max": 0.6
+    }
+  ]
+}

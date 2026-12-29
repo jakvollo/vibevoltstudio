@@ -1,0 +1,95 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "wc259",
+  "name": "Inverted Bloom Pad",
+  "category": "Pad",
+  "author": "Factory",
+  "filename": "wc259_50_inverted_bloom_pad.vgpreset",
+  "params": {
+    "revision": "wc259_1975",
+    "polyMode": "poly",
+    "waveMorph": 0.25,
+    "foldTimbre": 0.6,
+    "foldSymmetry": 0.2,
+    "subLevel": 0.1,
+    "modMode": "track",
+    "modWave": "sine",
+    "modCoarse": 12,
+    "modFine": 0.02,
+    "fmIndex": 0.1,
+    "amAmt": 0,
+    "modToFold": 0,
+    "lpgMode": "both",
+    "lpgSpeed": "slow",
+    "lpgOffset": 0.2,
+    "lpgRes": 0.2,
+    "lpgDecay": 0.76,
+    "strikeAmt": 0.5,
+    "f1Attack": 0.58,
+    "f1Decay": 0.82,
+    "f1Curve": 0.55,
+    "f1Loop": false,
+    "f1Sync": false,
+    "f2Attack": 0.62,
+    "f2Decay": 0.75,
+    "f2Loop": false,
+    "f2Sync": false,
+    "f2ToFold": -0.55,
+    "f2ToFm": 0.1,
+    "f2ToPitch": 0,
+    "rndRate": 0.2,
+    "rndSmooth": 0.5,
+    "rndToFold": 0,
+    "rndToPitch": 0,
+    "glide": 0,
+    "masterVol": 0.675
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "BLOOM",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "TIMBRE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbMix": 0.42,
+    "reverbDecay": 0.85
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "wc259.f2ToFold",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.025,
+      "max": 0.425
+    },
+    {
+      "source": "macro2",
+      "target": "wc259.foldTimbre",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.3,
+      "max": 0.9
+    },
+    {
+      "source": "modWheel",
+      "target": "wc259.modToFold",
+      "depth": 1,
+      "min": 0,
+      "max": 0.5
+    }
+  ]
+}

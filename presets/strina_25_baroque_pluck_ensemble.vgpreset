@@ -1,0 +1,96 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "strina",
+  "name": "Baroque Pluck Ensemble",
+  "category": "Pluck & Arp",
+  "author": "Factory",
+  "filename": "strina_25_baroque_pluck_ensemble.vgpreset",
+  "params": {
+    "revision": "strina_1974",
+    "contraLevel": 0.18,
+    "celloLevel": 0.48,
+    "violaLevel": 0.72,
+    "violinLevel": 0.82,
+    "trumpetLevel": 0.24,
+    "hornLevel": 0,
+    "choirLevel": 0,
+    "bassLevel": 0,
+    "bassSplit": false,
+    "paraphonic": true,
+    "crescendo": 0.01,
+    "sustain": 0.18,
+    "brilliance": 0.9,
+    "vibRate": 0,
+    "vibDepth": 0,
+    "vibDelay": 0,
+    "ensembleMode": "off",
+    "ensDepth": 0.4,
+    "ensRate": 0.4,
+    "stereoWidth": 0.64,
+    "phaserOn": false,
+    "masterVol": 0.739
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "channelFx": {
+    "reverbEnabled": true,
+    "reverbModel": "vrs_room",
+    "reverbSize": 0.58,
+    "reverbDecay": 0.44,
+    "reverbMix": 0.24
+  },
+  "modRoutes": [
+    {
+      "source": "velocity",
+      "target": "strina.voiceAmp",
+      "min": 0.08,
+      "max": 1,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "strina.brilliance",
+      "min": 0.56,
+      "max": 0.9,
+      "depth": -1
+    },
+    {
+      "source": "modWheel",
+      "target": "strina.vibDepth",
+      "min": 0,
+      "max": 0.28,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "strina.brilliance",
+      "min": 0.4,
+      "max": 1,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "strina.sustain",
+      "min": 0.072,
+      "max": 0.288,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "Sub Snap Hit",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "vuno106_36_sub_snap_hit.vgpreset",
+  "params": {
+    "revision": "vuno106",
+    "range": "16",
+    "sawOn": false,
+    "pulseOn": true,
+    "subLevel": 1,
+    "noiseLevel": 0,
+    "pwmMode": "man",
+    "pwmAmt": 0.6,
+    "lfoRate": 0.4,
+    "lfoDelay": 0,
+    "lfoFilterAmt": 0,
+    "hpfMode": 1,
+    "cutoff": 0.24,
+    "resonance": 0.5,
+    "envAmt": 0.74,
+    "kbdTrack": 0.6,
+    "attack": 0,
+    "decay": 0.26,
+    "sustain": 0,
+    "release": 0.16,
+    "chorusMode": 0,
+    "masterVol": 0.675,
+    "vcaLevel": 1
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "SNAP",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "vuno106.envAmt",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.5,
+      "max": 0.98
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.resonance",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.2,
+      "max": 0.8
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.decay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.08,
+      "max": 0.44
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.cutoff",
+      "depth": 1,
+      "min": 0.24,
+      "max": 0.69
+    }
+  ]
+}

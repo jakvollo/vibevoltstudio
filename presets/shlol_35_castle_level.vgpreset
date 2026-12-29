@@ -1,0 +1,123 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "shlol",
+  "name": "Castle Level",
+  "category": "Arp & Seq",
+  "author": "Factory",
+  "filename": "shlol_35_castle_level.vgpreset",
+  "params": {
+    "revision": "stock_gray",
+    "range": "8",
+    "tune": 0,
+    "portamento": 0,
+    "sawLevel": 0,
+    "pulseLevel": 0.95,
+    "subLevel": 0.4,
+    "subMode": "1oct",
+    "noiseLevel": 0,
+    "pwmSource": "man",
+    "pwmAmt": 0.57,
+    "lfoRate": 0.55,
+    "lfoShape": "tri",
+    "vcoMod": 0,
+    "cutoff": 0.55,
+    "resonance": 0.2,
+    "envAmt": 0.22,
+    "modAmt": 0,
+    "kbdTrack": 0.6,
+    "vcaMode": "env",
+    "attack": 0,
+    "decay": 0.22,
+    "sustain": 0.2,
+    "release": 0.05,
+    "arpMode": "off",
+    "masterVol": 0.675
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "DREAD",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "STING",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "shlolNotes": [
+    48,
+    54,
+    49,
+    55,
+    50,
+    56,
+    51,
+    57,
+    48,
+    54,
+    47,
+    53,
+    46,
+    52,
+    47,
+    53
+  ],
+  "channelFx": {
+    "delayEnabled": true,
+    "delayModel": "memory_van_vvd",
+    "delayMix": 0.2,
+    "delayFeedback": 0.4,
+    "delayPingPong": false,
+    "reverbEnabled": true,
+    "reverbModel": "hall_224",
+    "reverbMix": 0.24,
+    "reverbDecay": 0.7
+  },
+  "modRoutes": [
+    {
+      "source": "macro1",
+      "target": "shlol.cutoff",
+      "depth": -1,
+      "bipolar": true,
+      "min": 0.3,
+      "max": 0.8
+    },
+    {
+      "source": "macro1",
+      "target": "shlol.resonance",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.5
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.envAmt",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0,
+      "max": 0.52
+    },
+    {
+      "source": "macro2",
+      "target": "shlol.decay",
+      "depth": 1,
+      "bipolar": true,
+      "min": 0.06,
+      "max": 0.38
+    },
+    {
+      "source": "modWheel",
+      "target": "shlol.cutoff",
+      "depth": 1,
+      "min": 0.55,
+      "max": 0.9
+    }
+  ]
+}

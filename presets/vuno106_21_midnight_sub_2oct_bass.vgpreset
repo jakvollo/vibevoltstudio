@@ -1,0 +1,98 @@
+{
+  "format": "vibevolt-preset",
+  "version": 1,
+  "instrument": "vuno106",
+  "name": "Midnight Sub-2Oct Bass",
+  "category": "Bass",
+  "author": "Factory",
+  "filename": "vuno106_21_midnight_sub_2oct_bass.vgpreset",
+  "params": {
+    "revision": "vuno60",
+    "range": "16'",
+    "sawOn": true,
+    "pulseOn": true,
+    "pwmAmt": 0.34,
+    "pwmMode": "env",
+    "subLevel": 0.74,
+    "noiseLevel": 0,
+    "hpfMode": 0,
+    "cutoff": 0.28,
+    "resonance": 0.28,
+    "envAmt": 0.58,
+    "kbdTrack": 0.4,
+    "attack": 0,
+    "decay": 0.32,
+    "sustain": 0.35,
+    "release": 0.18,
+    "vcaMode": "env",
+    "vcaLevel": 0.623,
+    "chorusMode": 1,
+    "bbdNoise": 0,
+    "extEnabled": true,
+    "extFltEnvOn": true,
+    "extFltAttack": 0,
+    "extFltDecay": 0.24,
+    "extFltSustain": 0.16,
+    "extFltRelease": 0.16,
+    "extSubShape": "sub2",
+    "extVcfDrive": 0.24,
+    "extBassComp": 0.68,
+    "extChorusMix": 0.35
+  },
+  "macros": [
+    {
+      "id": 1,
+      "name": "TONE",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "name": "LENGTH",
+      "value": 0.5,
+      "visible": true,
+      "enabled": true
+    }
+  ],
+  "modRoutes": [
+    {
+      "source": "modWheel",
+      "target": "vuno106.cutoff",
+      "min": 0.28,
+      "max": 0.64,
+      "depth": 1
+    },
+    {
+      "source": "modWheel",
+      "target": "vuno106.pwmAmt",
+      "min": 0.34,
+      "max": 0.62,
+      "depth": 1
+    },
+    {
+      "source": "macro1",
+      "target": "vuno106.cutoff",
+      "min": 0.112,
+      "max": 0.448,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.decay",
+      "min": 0.128,
+      "max": 0.512,
+      "depth": 1,
+      "bipolar": true
+    },
+    {
+      "source": "macro2",
+      "target": "vuno106.release",
+      "min": 0.072,
+      "max": 0.288,
+      "depth": 1,
+      "bipolar": true
+    }
+  ]
+}
