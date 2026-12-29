@@ -143,7 +143,7 @@ Przełącznik **`MIXER → ALL / 1–9 / 10–17`** poszerza widok kanałów bez
 
 ## Techniczny bełkot
 
-Nic z tego nie jest potrzebne, żeby hałasować. Jeśli mimo to czytasz, jesteś wśród swoich.
+Nic z tego nie jest potrzebne, żeby hałasować. Jeśli mimo to czytasz, jesteś wśród swoich: ja rozumiem z tego część, a reszta na szczęście rozumie mnie.
 
 ### 1. Z czego to jest zrobione
 - **100% natywne C++20 + Blend2D** — pojedyncza binarka `VibeVolt.vst3` (~13 MB) oraz lekki, bezinterfejsowy (Win32) plugin towarzyszący `VibeVoltBridge.vst3` (bez Blend2D, bez WebView2, bez silnika JS i bez zewnętrznych zależności uruchomieniowych).
