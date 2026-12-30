@@ -4,6 +4,39 @@ Copy everything below the line into an AI assistant, then add one or two sentenc
 
 **Installing the pack:** put the `.vvtheme` file in `Documents\VibeVolt\themes\packs\`, open *Settings → THEMES & APPEARANCE* in VibeVolt, press **REFRESH** and pick your theme. Something looks off? Send the assistant a screenshot, ask for changes, replace the file and refresh again.
 
+**Getting a better result**
+
+- **Best setup: an AI coding agent working on your computer, with [Blender](https://www.blender.org) installed.** Blender is free, and the agent can run it without opening a window. Rendered 3D knobs and faders with real light and materials look far better than shapes drawn with code. A chat assistant that runs code also works, but expect a flatter look.
+- **Describe a thing, not a mood.** "Brushed aluminium, black fluted knobs, one orange light, a 1970s lab" beats "make it cool and modern". Attach two or three reference pictures if you have them.
+- **Start with one knob.** Ask to see it large and at real size before the rest is made. Once the knob is right, everything else follows its material and light.
+- **Go in rounds.** Send a screenshot from VibeVolt and name one or two things to fix: "the pointer disappears on the dark cap", "the panel is too busy".
+- **Check more than one instrument**: a synth with knobs, `SH-LOL` for the faders and `8008` for the buttons and steps.
+
+**Words that work**
+
+Pick one or two from each row and paste them into your description. More is not better: one material, one light and one detail make a stronger theme than ten of each.
+
+| | Words | What they do |
+|---|---|---|
+| Metal | `brushed aluminium`, `anodised black`, `machined steel`, `aged brass`, `gunmetal` | streaks, sharp highlights, a heavy and expensive feel |
+| Plastic and others | `bakelite`, `ivory plastic`, `soft-touch rubber`, `smoked glass`, `walnut`, `cast resin` | warmer, softer, more vintage |
+| Finish | `satin`, `matte`, `glossy lacquer`, `powder-coated`, `hammered enamel` | how sharp the reflections are |
+| Knob shape | `fluted`, `knurled`, `domed cap`, `flat top with bevelled edge`, `pointer skirt`, `spun-metal insert` | the outline you see at small size |
+| Light | `soft key light from the upper left`, `rim light`, `ambient occlusion`, `contact shadow`, `studio softbox` | depth; the last three stop controls from looking pasted on |
+| Glow | `LED ring`, `backlit legends`, `phosphor green display`, `amber glow`, `light leaking from the slot` | small bright accents on a dark base |
+| Wear | `worn edges`, `patina`, `micro scratches`, `dust in the corners`, `sun-faded` | age; ask for it "subtle" |
+| Details | `hex bolts`, `engraved labels`, `silkscreened lines`, `rubber gasket`, `ventilation slots`, `panel seams` | makes panels look built, not drawn |
+| Style | `1970s laboratory`, `Cold War control room`, `submarine console`, `deep-space cockpit`, `Art Deco radio`, `brutalist concrete`, `16-bit pixel art`, `paper cut-out`, `blueprint`, `hand-painted` | the one idea that ties it together |
+| Restraint | `low-contrast background`, `one accent colour`, `clear silhouettes`, `readable at 40 pixels` | keeps it usable; always worth adding |
+
+Ready to paste:
+
+> A submarine console. Hammered enamel panels in dark green with hex bolts and subtle worn edges, black fluted knobs with a spun-metal insert, amber glow in the displays. Soft key light from the upper left, contact shadows, low-contrast background, readable at 40 pixels.
+
+> Paper cut-out. Flat layered card in cream, coral and navy, soft contact shadows between the layers, knobs as simple discs with one bold pointer, no metal and no glow. One accent colour, clear silhouettes.
+
+> 16-bit pixel art. Deep-space cockpit, chunky bevelled buttons, segmented LED faders, cyan and magenta accents on near-black. Sharp pixels, no blur, no gradients.
+
 If your assistant can read repositories, also point it at `examples/themes/` (a finished pack and the script that draws it) and `vst3/src/ui/ExternalSkin.cpp`, which is the final word on which keys exist.
 
 ---
@@ -38,6 +71,20 @@ You are creating a theme pack for the VibeVolt synthesizer plug-in. A pack is a 
 | `socket.closed`, `.active` | square, 48 × 48 | patch-bay sockets |
 
 Start with the knob, both fader caps, buttons and a panel. That already makes a theme of its own; add the rest if it helps the idea.
+
+**Tools, best first**
+
+1. **Blender**, if it is installed or you can install it with my permission. Run it in the background with a Python script (`blender -b -P render.py`). Orthographic camera straight above the control, transparent film, one soft key light from the upper left plus a weak fill, bevels on every edge, real roughness and metal values, a little fine surface noise. Use the same scene and light for every control.
+2. **SVG** rendered to PNG, for flat, graphic or pixel-clean looks.
+3. **Python with Pillow and NumPy**, when nothing else is available. Draw at four times the size and scale down, and build shading from several soft layers instead of one gradient.
+
+**How to make it look good**
+
+- A fluted or textured cap should turn under a fixed light: rotate the model, not the picture. Render `knob.body` as a strip of 16 frames (32 is smoother) going evenly from 135° left of the top to 135° right of it, first frame = lowest value. A smooth round cap needs one frame only.
+- Keep shadows out of the cap image and put them in `knob.shadow`. Leave a few transparent pixels around every object so nothing is cut off.
+- `hover` is slightly brighter than `off`; `on` is clearly different in colour as well as brightness.
+- Seamless tiles must stay faint, or text on top becomes hard to read.
+- Before you finish, make one preview picture with every image at the size it has on screen, on the panel colour, and look at it. Fix what is blurry, cut off, unreadable or lit from a different side. Show me that preview together with the pack.
 
 **Settings worth using**
 

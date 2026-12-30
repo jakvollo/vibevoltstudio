@@ -21,7 +21,7 @@ Szukaliśmy w sieci w grudniu 2026. Jeśli znasz taki, zgłoś to w *Issues*, a 
 - **Wilgotność, nie tylko temperatura (`REAL ENV`)** — ustawiasz obie **osobno dla każdego instrumentu** i słyszysz, jak między zimnym studiem a rozgrzaną sceną zmienia się strój, stabilność oscylatorów i odpowiedź filtra.
 - **Gotowe rytmy w każdym efekcie modulacyjnym** — chorus, ensemble, phasery, flanger, tremolo i auto-wah mogą poruszać się w rytmie `3+3+2`, `5 IN 8`, `STEP 8` albo `BOUNCE` zamiast po sinusie. Dwanaście fal, niczego nie trzeba rysować.
 - **`QoL LINKS`: cztery gałki DAW, które obsługują całe studio** — jedna przechodzi przez presety, pozostałe zmieniają syntezator, sloty patternów `A–D` i łańcuch. Raz linkujesz je w DAW z gałkami kontrolera MIDI albo rysujesz automatyzację, a potem działają także przy zamkniętym oknie wtyczki. Przyciski „następny” i „poprzedni” bywają gdzie indziej, takiego kompletu nie widzieliśmy. [Jak to ustawić](docs/MANUAL.pl.md#links).
-- **Motyw z jednego opisu** — wklejasz [gotowy prompt](docs/THEME_PROMPT.md) do dowolnego asystenta AI, opisujesz wygląd, dopracowujesz go po swojemu i wrzucasz do folderu gotową paczkę motywu (`.vvtheme`, z własnymi gałkami, suwakami i panelami). Wybierz asystenta, który umie uruchamiać kod i oddawać pliki.
+- **Motyw z jednego opisu** — wklejasz [gotowy prompt](docs/THEME_PROMPT.md) do dowolnego asystenta AI, opisujesz wygląd, dopracowujesz go po swojemu i wrzucasz do folderu gotową paczkę motywu (`.vvtheme`, z własnymi gałkami, suwakami i panelami). Wybierz asystenta, który umie uruchamiać kod i oddawać pliki; z zainstalowanym Blenderem efekt jest dużo lepszy.
 
 ### 100% przejrzystości. 0% udawania.
 
