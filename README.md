@@ -126,6 +126,12 @@ Drop **`VibeVolt Bridge`** onto any DAW mixer track and pair it with **`BRIDGE 1
 - **`OUT`** — return the full VibeVolt mix (synths + processed `EXT IN`) onto any DAW channel.
 - **`IN+OUT`** — run a complete send/return loop right in place on your source insert.
 
+### Your own plugins inside the chain
+
+![Signal chain: synth, FX, LOOP, FX, out. The loop goes through Bridge LOOP SEND, your own VSTs and Bridge LOOP RET](docs/images/signal-chain.png)
+
+Any effect you own can sit between VibeVolt's own effects, on an instrument, on `MASTER` or on `EXT IN`. One loop per VibeVolt, with its own wet/dry. The trip through the DAW adds one or two audio buffers of delay.
+
 Use **`MIXER → ALL / 1–9 / 10–17`** to widen strips without renumbering outputs, and mute duplicate main output when mixing individual Multi-Out stems. [Output map](docs/VST_MULTI_OUT.md) · [Bridge guide (PL)](docs/BRIDGE.pl.md)
 
 <a id="start"></a>

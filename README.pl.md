@@ -126,6 +126,12 @@ Wrzuć **`VibeVolt Bridge`** na dowolny kanał miksera DAW i sparuj go z **`BRID
 - **`OUT`** — odbiera pełny miks VibeVolta (syntezatory + przetworzone `EXT IN`) na dowolnym kanale DAW.
 - **`IN+OUT`** — pełna pętla send/return dokładnie na kanale źródłowym.
 
+### Twoje własne wtyczki w środku toru
+
+![Tor sygnału: syntezator, efekty, LOOP, efekty, wyjście. Pętla idzie przez Bridge LOOP SEND, Twoje VST i Bridge LOOP RET](docs/images/signal-chain.png)
+
+Między efektami VibeVolta możesz wstawić dowolny swój efekt: na instrumencie, na `MASTER` albo na `EXT IN`. Na wolnym torze miksera w DAW ustaw `Bridge (LOOP SEND)`, swoje wtyczki i `Bridge (LOOP RET)`, wszędzie z tym samym numerem BRIDGE. Potem w **FX RACK** kliknij **+ LOOP** i przeciągnij blok, gdzie chcesz. Jedna pętla na VibeVolta, z własnym wet/dry. Droga przez DAW dodaje opóźnienie jednego lub dwóch buforów audio. [Szczegóły](docs/BRIDGE.pl.md)
+
 Przełącznik **`MIXER → ALL / 1–9 / 10–17`** poszerza widok kanałów bez zmiany numeracji wyjść, a przy pracy na stemach Multi-Out wycisz zdublowaną sumę główną. [Mapa wyjść](docs/VST_MULTI_OUT.md) · [Instrukcja Bridge](docs/BRIDGE.pl.md)
 
 <a id="start"></a>
