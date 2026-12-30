@@ -264,7 +264,7 @@ int main(int argc, char** argv) {
   app.onMouseDown(1135.0, 601.0, 0, {});
   app.onMouseUp(1130.0, 519.0, 0, {});
   if (renderPng(app, W, H, outDir / "view_settings_changelog.png")) ++saved;
-  app.showChangelog("v2.48.0");
+  app.showChangelog("v2.48.1");
   if (renderPng(app, W, H, outDir / "view_settings_changelog_open.png")) ++saved;
   app.setSettingsAppearanceOpen(false);
   app.setOverlay(VibeVolt::Ui::OverlayKind::None);

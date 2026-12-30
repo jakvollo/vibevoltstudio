@@ -1,6 +1,7 @@
 // Colour tag button next to the preset selector: one click toggles the colour used last, right click opens
 // the eight swatches. It edits the same tags as the preset browser.
 #include "UiApp.h"
+#include <nlohmann/json.hpp>
 #include <algorithm>
 #include <cmath>
 
@@ -12,13 +13,39 @@ const char* const kNamesEn[8] = {"red", "orange", "yellow", "green", "cyan", "bl
 const char* const kNamesPl[8] = {"czerwony", "pomarańczowy", "żółty", "zielony", "turkusowy", "niebieski", "fioletowy", "szary"};
 }  // namespace
 
+// userconfig.json holds the only copy of the tags and every open instance writes it, so read it again before
+// each save. Otherwise an instance with an old or empty list would erase the tags made elsewhere.
+void UiApp::loadPresetTags() {
+  UserConfig disk;
+  const auto& path = userConfig_.lastPath();
+  if (path.empty() ? disk.load() : disk.loadFrom(path)) userConfig_.data().presetTagsJson = disk.data().presetTagsJson;
+  try {
+    const auto parsed = nlohmann::json::parse(userConfig_.data().presetTagsJson);
+    std::unordered_map<std::string, std::vector<uint8_t>> overrides;
+    for (auto it = parsed.begin(); it != parsed.end(); ++it) {
+      if (!it.value().is_array()) continue;
+      auto& tags = overrides[it.key()];
+      for (const auto& t : it.value()) {
+        if (t.is_number_integer()) tags.push_back(static_cast<uint8_t>(std::clamp(t.get<int>(), 0, 7)));
+      }
+    }
+    model_.setPresetTagOverrides(overrides);
+  } catch (...) {
+  }
+}
+
+void UiApp::togglePresetTagAndSave(const std::string& inst, int presetIndex, int color) {
+  loadPresetTags();
+  model_.togglePresetTag(inst, presetIndex, color);
+  userConfig_.data().presetTagsJson = model_.presetTagOverridesJson();
+  writeUserConfig();
+  dirty_ = true;
+}
+
 void UiApp::toggleActivePresetTag(int color) {
   const std::string inst = model_.activeInstrumentId();
-  model_.togglePresetTag(inst, model_.activePresetIndex(inst), color);
-  userConfig_.data().presetTagsJson = model_.presetTagOverridesJson();
   userConfig_.data().quickTagColor = color;
-  persistUserConfig();
-  dirty_ = true;
+  togglePresetTagAndSave(inst, model_.activePresetIndex(inst), color);
 }
 
 void UiApp::renderQuickTagButton(BLContext& ctx, const ResolvedTheme& rt, const RectF& r) {

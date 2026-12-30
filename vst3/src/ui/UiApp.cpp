@@ -81,6 +81,7 @@ UiApp::UiApp(IHostBridge* bridge) : model_(bridge), bridge_(bridge) {
     themes_.setUiScale(cfg.uiScale);
     model_.setRndSmart(cfg.rndSmart);
     tooltipsEnabled_ = cfg.tooltipsEnabled;
+    loadPresetTags();
   }
   model_.setHostStopPanic(userConfig_.data().hostStopPanic);
   model_.setMasterTuningHz(userConfig_.data().masterTuningHz);
@@ -113,6 +114,11 @@ void UiApp::setLanguage(Language lang, bool persist) {
 }
 
 void UiApp::persistUserConfig() {
+  loadPresetTags();
+  writeUserConfig();
+}
+
+void UiApp::writeUserConfig() {
   auto& cfg = userConfig_.data();
   cfg.layoutId = themes_.activeLayoutId();
   cfg.packId = themes_.activePackId();
@@ -214,23 +220,7 @@ void UiApp::setOverlay(OverlayKind ov) {
   dropdownOpen_ = false;
   if (ov == OverlayKind::PresetBrowser) {
     model_.refreshUserPresets(model_.activeInstrumentId());
-    // Restore persisted preset color-tag overrides from userconfig.json
-    try {
-      auto parsed = nlohmann::json::parse(userConfig_.data().presetTagsJson);
-      if (parsed.is_object()) {
-        std::unordered_map<std::string, std::vector<uint8_t>> overrides;
-        for (auto it = parsed.begin(); it != parsed.end(); ++it) {
-          if (!it.value().is_array()) continue;
-          std::vector<uint8_t> tags;
-          for (const auto& t : it.value()) {
-            if (t.is_number_integer()) tags.push_back(static_cast<uint8_t>(std::clamp(t.get<int>(), 0, 7)));
-          }
-          overrides[it.key()] = std::move(tags);
-        }
-        model_.setPresetTagOverrides(overrides);
-      }
-    } catch (...) {
-    }
+    loadPresetTags();
   } else if (ov == OverlayKind::Settings) {
     themes_.reloadUserPacks();
   }
@@ -6563,10 +6553,7 @@ void UiApp::renderPresetBrowserOverlay(BLContext& ctx, const ResolvedTheme& rt) 
         registerCustomHit({cx - 5.5, rr.y + 1.0, 11.0, rr.h - 2.0}, tid, "", "",
                           [this, rowInst, i, c](double, double, int btn, Modifiers) {
                             if (btn == 0) {
-                              model_.togglePresetTag(rowInst, i, c);
-                              userConfig_.data().presetTagsJson = model_.presetTagOverridesJson();
-                              persistUserConfig();
-                              dirty_ = true;
+                              togglePresetTagAndSave(rowInst, i, c);
                             }
                           });
       }
@@ -6694,6 +6681,14 @@ void UiApp::renderSettingsOverlay(BLContext& ctx, const ResolvedTheme& rt) {
       const char* l4Pl = nullptr;
     };
     static constexpr ReleaseNote kReleases[] = {
+        {"v2.48.1",
+         "Preset Colours Stay Put",
+         "Kolory presetów zostają na miejscu",
+         "• Fixed: tagging a preset right after start could erase all other colour tags.",
+         "• Poprawka: oznaczenie presetu zaraz po starcie mogło skasować wszystkie inne kolory.",
+         "• Two VibeVolts open at once no longer overwrite each other's tags.",
+         "• Dwa VibeVolty otwarte naraz nie nadpisują już sobie oznaczeń.",
+         nullptr, nullptr},
         {"v2.48.0",
          "Modulate Any Knob, Effects Your Way",
          "Modulacja każdej gałki, efekty po Twojemu",
@@ -7102,7 +7097,7 @@ void UiApp::renderSettingsOverlay(BLContext& ctx, const ResolvedTheme& rt) {
       const RectF card{lx, cy, cardW, ch};
       cy += ch + 5.0;
       if (card.bottom() < listVp.y - 2.0 || card.y > listVp.bottom() + 2.0) continue;
-      const bool isCur = (std::string(rn.ver) == "v2.48.0");
+      const bool isCur = (std::string(rn.ver) == "v2.48.1");
       ctx.set_fill_style(col(isCur ? 0xFF151B28u : 0xFF111520u));
       ctx.fill_round_rect(card.x, card.y, card.w, card.h, 4.0);
       ctx.set_stroke_style(col(isCur ? ThemeEngine::withAlpha(rt.colors.accent, 115)
@@ -7166,7 +7161,7 @@ void UiApp::renderSettingsOverlay(BLContext& ctx, const ResolvedTheme& rt) {
     ctx.set_stroke_style(col(ThemeEngine::withAlpha(rt.colors.border, 85)));
     ctx.set_stroke_width(1.0);
     ctx.stroke_line(lx, fy - 8.0, lx + lw, fy - 8.0);
-    drawText(ctx, themes_.makeMonoFont(7.8f, false), "VibeVolt v2.48.0 · VST3 64-bit · Zero WebView2 / QuickJS",
+    drawText(ctx, themes_.makeMonoFont(7.8f, false), "VibeVolt v2.48.1 · VST3 64-bit · Zero WebView2 / QuickJS",
              pop.cx(), fy + 4.0, lw, ThemeEngine::withAlpha(rt.colors.dim, 165), TextAlign::Center);
     return;
   }
@@ -7683,7 +7678,7 @@ void UiApp::renderSettingsOverlay(BLContext& ctx, const ResolvedTheme& rt) {
   ctx.set_stroke_style(col(ThemeEngine::withAlpha(rt.colors.border, 95)));
   ctx.set_stroke_width(1.0);
   ctx.stroke_line(lx, fy - 4.0, lx + lw, fy - 4.0);
-  drawText(ctx, themes_.makeMonoFont(8.0f, false), "VibeVolt v2.48.0 · C++20 DSP + Blend2D", lx, fy + 9.0, lw - 96.0,
+  drawText(ctx, themes_.makeMonoFont(8.0f, false), "VibeVolt v2.48.1 · C++20 DSP + Blend2D", lx, fy + 9.0, lw - 96.0,
            ThemeEngine::withAlpha(rt.colors.dim, 185), TextAlign::Left);
   const RectF verBtn{lx + lw - 94.0, fy, 94.0, 18.0};
   const bool verHov = (hoveredId_ == "set.ver.hist");
@@ -7691,10 +7686,10 @@ void UiApp::renderSettingsOverlay(BLContext& ctx, const ResolvedTheme& rt) {
   ctx.fill_round_rect(verBtn.x, verBtn.y, verBtn.w, verBtn.h, 3.5);
   ctx.set_stroke_style(col(ThemeEngine::withAlpha(rt.colors.border, verHov ? 180 : 100)));
   ctx.stroke_round_rect(verBtn.x + 0.5, verBtn.y + 0.5, verBtn.w - 1.0, verBtn.h - 1.0, 3.5);
-  drawText(ctx, themes_.makeMonoFont(7.8f, false), tr("v2.48.0 · CHANGES", "v2.48.0 · ZMIANY"), verBtn.cx(), verBtn.cy(), verBtn.w - 6.0,
+  drawText(ctx, themes_.makeMonoFont(7.8f, false), tr("v2.48.1 · CHANGES", "v2.48.1 · ZMIANY"), verBtn.cx(), verBtn.cy(), verBtn.w - 6.0,
            verHov ? rt.colors.text : ThemeEngine::withAlpha(rt.colors.dim, 200), TextAlign::Center);
-  registerCustomHit(verBtn, "set.ver.hist", tr("VibeVolt v45", "Wersja VibeVolt v45"),
-                    tr("Click to view version history (v28–v45)", "Kliknij aby zobaczyć skróconą historię zmian (v28–v45)"),
+  registerCustomHit(verBtn, "set.ver.hist", tr("Version history", "Historia wersji"),
+                    tr("Click to view version history", "Kliknij aby zobaczyć skróconą historię zmian"),
                     [this](double, double, int btn, Modifiers) {
                       if (btn == 0) { settingsChangelogOpen_ = true; changelogScrollY_ = 0.0; dirty_ = true; }
                     });

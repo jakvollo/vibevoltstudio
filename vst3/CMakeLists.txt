@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.24)
-project(VibeVoltVST3 VERSION 2.48.0 LANGUAGES C CXX)
+project(VibeVoltVST3 VERSION 2.48.1 LANGUAGES C CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -339,7 +339,7 @@ endif()
 option(VIBEVOLT_BUILD_MACRO_TESTS "Build native macro ownership regression tests" OFF)
 if(VIBEVOLT_BUILD_MACRO_TESTS)
   enable_testing()
-  add_executable(vibevolt-macro-tests tests/macro_ownership.cpp tests/rhythm_tools.cpp tests/delay_response.cpp tests/ext_mod.cpp tests/mod_destinations.cpp tests/preset_roundtrip.cpp tests/play_group.cpp
+  add_executable(vibevolt-macro-tests tests/macro_ownership.cpp tests/rhythm_tools.cpp tests/delay_response.cpp tests/ext_mod.cpp tests/mod_destinations.cpp tests/preset_roundtrip.cpp tests/play_group.cpp tests/preset_tags.cpp
     src/dsp/NativeDspHost.cpp src/dsp/SynthsPart1.cpp src/dsp/SynthsPart2.cpp
     src/dsp/SynthV303.cpp src/dsp/SynthsPart3.cpp src/dsp/Drums.cpp src/dsp/LmvMatched.cpp src/dsp/MasterFxRack.cpp)
   target_link_libraries(vibevolt-macro-tests PRIVATE vibevolt_ui)
@@ -356,4 +356,5 @@ if(VIBEVOLT_BUILD_MACRO_TESTS)
   add_test(NAME mod-destinations COMMAND vibevolt-macro-tests --moddest)
   add_test(NAME preset-roundtrip COMMAND vibevolt-macro-tests --roundtrip)
   add_test(NAME play-group COMMAND vibevolt-macro-tests --playgroup)
+  add_test(NAME preset-tags COMMAND vibevolt-macro-tests --tags)
 endif()

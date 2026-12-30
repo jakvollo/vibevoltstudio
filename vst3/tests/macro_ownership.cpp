@@ -1002,12 +1002,14 @@ int testDelayResponse();
 int testExtMod();
 int testModDestinations();
 int testPlayGroup();
+int testPresetTags();
 int testPresetRoundTrip();
 int main(int argc, char** argv) try {
   if (argc == 2 && std::string(argv[1]) == "--extin") { testExternalInput(); return 0; }
   if (argc == 2 && std::string(argv[1]) == "--delay") return testDelayResponse();
   if (argc == 2 && std::string(argv[1]) == "--extmod") return testExtMod();
   if (argc == 2 && std::string(argv[1]) == "--moddest") return testModDestinations();
+  if (argc == 2 && std::string(argv[1]) == "--tags") return testPresetTags();
   if (argc == 2 && std::string(argv[1]) == "--playgroup") return testPlayGroup();
   if (argc == 2 && std::string(argv[1]) == "--roundtrip") return testPresetRoundTrip();
   if (argc == 2 && std::string(argv[1]) == "--calibrator") { testCalibrator(); return 0; }

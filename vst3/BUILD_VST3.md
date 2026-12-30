@@ -4,7 +4,7 @@
 
 ## Quick Install (Prebuilt Binary)
 
-1. Download **`VibeVolt-v2.48.0-Windows-x64-VST3-Host.zip`** from [Releases](https://github.com/jakvollo/vibevoltstudio/releases) and extract it.
+1. Download **`VibeVolt-v2.48.1-Windows-x64-VST3-Host.zip`** from [Releases](https://github.com/jakvollo/vibevoltstudio/releases) and extract it.
 2. Copy `VibeVolt.vst3` to `C:\Program Files\Common Files\VST3\VibeVolt.vst3` (or run `install-vst3.bat`).
 3. Rescan plugins in your DAW and load **VibeVolt**.
 

@@ -289,6 +289,7 @@ public:
   // MOD dock: design height the host window should have (base UI + open MOD panel).
   double desiredDesignHeight() const noexcept { return kDesignH + wantedDockH(); }
 
+  void toggleActivePresetTag(int color);
 private:
   double wantedDockH() const noexcept { return macroDrawerOpen_ ? (modMacrosOnly_ ? 104.0 : (modMultiRow_ ? 488.0 : 260.0)) : 0.0; }
   // Extra design units the window really has below the base UI (0 if the host refused to grow).
@@ -388,6 +389,9 @@ private:
   void renderWc259Panel(BLContext& ctx, const ResolvedTheme& rt, const RectF& r);
 
   void persistUserConfig();
+  void writeUserConfig();
+  void loadPresetTags();
+  void togglePresetTagAndSave(const std::string& inst, int presetIndex, int color);
 
   StudioModel model_;
   ThemeEngine themes_;
@@ -545,7 +549,6 @@ private:
                       uint32_t accent, const std::string& valueText, const std::string& tip);
   void renderQuickTagButton(BLContext& ctx, const ResolvedTheme& rt, const RectF& r);
   void renderQuickTagPopup(BLContext& ctx, const ResolvedTheme& rt);
-  void toggleActivePresetTag(int color);
   bool quickTagOpen_ = false;
   std::string padMenuId_;  // HEX-V pad whose right-click panel is open
   RectF padMenuAnchor_{};
