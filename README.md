@@ -23,7 +23,7 @@ We searched the web in December 2026. If you know one that does, open an issue a
 - **`QoL LINKS`: four DAW knobs that run the whole studio** — one walks through the presets, the others switch synths, pattern slots `A–D` and chains. Link them once in your DAW to knobs on your MIDI controller, or draw them as automation; after that they work even with the plugin window closed. Next and previous buttons exist elsewhere; this full set we have not seen. [How to set it up](docs/MANUAL.md#links).
 - **A theme from a sentence** — paste the [ready-made prompt](docs/THEME_PROMPT.md) into any AI assistant, describe the look, tune it to your liking and drop the finished theme pack (`.vvtheme`, with its own knobs, faders and panels) into a folder. Pick an assistant that can run code and hand you files; with Blender installed the result looks far better.
 
-### 100% transparency. 0% pretending.
+### 100% transparency and 0% pretending
 
 AI wrote all of the source code, under the author's direction and verification. The concept, the features, the sonic critique, the UX decisions and the roadmap come from a human: a musician, not a programmer. If I were a programmer good enough to write this, I'd never have come up with it. Oh, and this text was written by AI too, but the thoughts are mine and so was the order to write it.
 
