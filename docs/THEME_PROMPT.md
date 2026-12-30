@@ -27,7 +27,7 @@ Name one of these in your description. It decides how the theme looks more than 
 | `procedural textures` | brushed metal, noise, fabric, concrete, calculated and seamless | panel and background tiles | Python with NumPy, or Blender |
 | `signed distance fields (SDF)` | shapes from maths: smooth bevels, glows and outlines at any size | soft neon, glassy buttons, no Blender around | Python with NumPy |
 | `halftone`, `dithering` or `engraving lines` | shading made of dots or lines | print, comics, old computers | Python with NumPy |
-| `photo textures` | real surfaces | paper, wood, rust | your own photos, or ones whose licence allows it |
+| `photo textures` | real surfaces | paper, wood, rust | any photo you like |
 
 You can mix them, and the best themes often do: `3D render` for knobs and faders, `procedural textures` for panels, `vector graphics` for small icons and lines. Keep the light direction the same in all of them.
 
@@ -51,7 +51,7 @@ You are creating a theme pack for the VibeVolt synthesizer plug-in. A pack is a 
 
 - Every key is optional. Whatever you leave out comes from the built-in theme named in `extends`: `volt` (dark, calm), `cockpit`, `novabit` (sci-fi) or `vector`.
 - `skin.json` must be valid JSON without comments. Colours are `#RRGGBB` or `#RRGGBBAA`.
-- Images are PNG with transparency, drawn at two to three times the size on screen. Use only images you draw yourself.
+- Images are PNG with transparency, drawn at two to three times the size on screen.
 - An image is a path (`"sprites/knob.png"`) or an object: `{ "image": "sprites/x.png", "slice": [left, top, right, bottom], "frames": 16, "strip": "horizontal" }`. `slice` keeps corners from stretching, in source pixels. `frames` is the number of equal frames in a strip.
 
 **What to draw**
@@ -96,7 +96,7 @@ Start with the knob, both fader caps, buttons and a panel. That already makes a 
 - `panel.header.style`: `bar`, `line`, `pill`, `recessed`, `tab`, `none`; `accentBar`: `left`, `top`, `dot`, `full`.
 - `button.ledBar`: `top`, `bottom`, `left`, `dot`, `none`.
 - `knob.variants`: a list of knob objects with `keywords` such as `["FILTER", "LFO"]`, so chosen sections get another knob. Set `knob.assign` to `perSection`.
-- `fonts.sans`, `.sansBold`, `.mono`: TTF or OTF files in the pack, only with a licence that allows it.
+- `fonts.sans`, `.sansBold`, `.mono`: TTF or OTF files in the pack.
 - `pixelNearest`: `true` for pixel art.
 
 **Design rules**
@@ -104,7 +104,6 @@ Start with the knob, both fader caps, buttons and a panel. That already makes a 
 - Values must be readable first: the pointer and the value ring stand out from the knob cap at a glance, also at 40 pixels on screen.
 - `text` needs strong contrast against `panel` and `sectionBg`; `dim` must still be legible.
 - One light direction for every image. One leading idea; decoration never competes with the controls.
-- No brand names, logos or copies of existing products.
 
 **Example `skin.json`**
 
