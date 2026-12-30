@@ -21,7 +21,7 @@ We searched the web in December 2026. If you know one that does, open an issue a
 - **Humidity, not just temperature (`REAL ENV`)** — set both **per instrument** and hear pitch drift, oscillator stability and filter response shift between a cold studio and a hot stage.
 - **Named rhythms inside every modulation effect** — chorus, ensemble, phasers, flanger, tremolo and auto-wah can move on `3+3+2`, `5 IN 8`, `STEP 8` or `BOUNCE` instead of a sine. Twelve waves, no drawing needed.
 - **`QoL LINKS`: four DAW knobs that run the whole studio** — one walks through the presets, the others switch synths, pattern slots `A–D` and chains. Turn them on your controller or draw them as automation, even with the plugin window closed. Next and previous buttons exist elsewhere; this full set we have not seen. [How to set it up](docs/MANUAL.md#links).
-- **A theme from a sentence** — paste the [ready-made prompt](docs/THEME_PROMPT.md) into any AI assistant, describe the look, and drop the resulting `theme.json` into a folder.
+- **A theme from a sentence** — paste the [ready-made prompt](docs/THEME_PROMPT.md) into any AI assistant, describe the look, tune it to your liking and drop the resulting `theme.json` into a folder.
 
 ### 100% transparency. 0% pretending.
 
