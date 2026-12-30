@@ -14,6 +14,10 @@ Zagraj soczysty bas na `3003`, dołóż melodię `SH-LOL`, odpal perkusję `HEX-
 
 ## Dlaczego VibeVolt jest inny niż reszta
 
+### 100% przejrzystości. 0% udawania.
+
+Cały kod źródłowy napisało AI, pod kierunkiem i weryfikacją autora. Pomysł, funkcje, oceny brzmienia, decyzje UX i plan rozwoju pochodzą od człowieka: muzyka, nie programisty. Gdybym był programistą zdolnym napisać taki kod, nigdy nie wpadłbym na te pomysły. A, i ten tekst też napisało AI, ale myśli są moje i powstał na moje zlecenie.
+
 ### Nie znaleźliśmy drugiego syntezatora, który to robi
 
 Szukaliśmy w sieci w grudniu 2026. Jeśli znasz taki, zgłoś to w *Issues*, a poprawimy listę.
@@ -23,11 +27,13 @@ Szukaliśmy w sieci w grudniu 2026. Jeśli znasz taki, zgłoś to w *Issues*, a 
 - **`QoL LINKS`: cztery gałki DAW, które obsługują całe studio** — jedna przechodzi przez presety, pozostałe zmieniają syntezator, sloty patternów `A–D` i łańcuch. Raz linkujesz je w DAW z gałkami kontrolera MIDI albo rysujesz automatyzację, a potem działają także przy zamkniętym oknie wtyczki. Przyciski „następny” i „poprzedni” bywają gdzie indziej, takiego kompletu nie widzieliśmy. [Jak to ustawić](docs/MANUAL.pl.md#links).
 - **Motyw z jednego opisu** — wklejasz [gotowy prompt](docs/THEME_PROMPT.md) do dowolnego asystenta AI, opisujesz wygląd, dopracowujesz go po swojemu i wrzucasz do folderu gotową paczkę motywu (`.vvtheme`, z własnymi gałkami, suwakami i panelami). Wybierz asystenta, który umie uruchamiać kod i oddawać pliki; z zainstalowanym Blenderem efekt jest dużo lepszy.
 
-### 100% przejrzystości. 0% udawania.
-
-Cały kod źródłowy napisało AI, pod kierunkiem i weryfikacją autora. Pomysł, funkcje, oceny brzmienia, decyzje UX i plan rozwoju pochodzą od człowieka: muzyka, nie programisty. Gdybym był programistą zdolnym napisać taki kod, nigdy nie wpadłbym na te pomysły. A, i ten tekst też napisało AI, ale myśli są moje i powstał na moje zlecenie.
-
 ### Gdzie indziej rzadkie, tutaj razem
+
+<a id="loop"></a>
+
+**Twoje własne wtyczki w środku toru** — między efektami VibeVolta możesz wstawić dowolny swój efekt: na instrumencie, na `MASTER` albo na `EXT IN`. Na wolnym torze miksera w DAW ustaw `Bridge (LOOP SEND)`, swoje wtyczki i `Bridge (LOOP RET)`, wszędzie z tym samym numerem BRIDGE. Potem w **FX RACK** kliknij **+ LOOP** i przeciągnij blok, gdzie chcesz. Jedna pętla na VibeVolta, z własnym wet/dry. Droga przez DAW dodaje opóźnienie jednego lub dwóch buforów audio. [Szczegóły](docs/BRIDGE.pl.md)
+
+![Tor sygnału: syntezator, efekty, LOOP, efekty, wyjście. Pętla idzie przez Bridge LOOP SEND, Twoje VST i Bridge LOOP RET](docs/images/signal-chain.png)
 
 - **Pętla audio na zewnątrz z `VibeVolt Bridge`** — wrzuć malutki plugin towarzyszący na dowolny kanał miksera DAW (gitara, wokal, sprzętowy synth), wpuść sygnał do osobnego, zapisywanego racka **`EXT IN` FX**, zmiksuj z syntezatorami, steruj modulacją przez **`EXT FLW`** i wypuść pełną sumę z powrotem dokładnie w tym samym miejscu łańcucha.
 - **Twoja gitara wewnątrz oscylatorów (`EXT MOD`)** — gitara, głos albo perkusja moduluje oscylatory syntezatora (AM, ring, FM thru-zero) próbka po próbce. Z kartą `TON` syntezator sam trzyma swoje brzmienie albo szarpie je od nowa przy każdym Twoim uderzeniu w strunę.
@@ -35,7 +41,6 @@ Cały kod źródłowy napisało AI, pod kierunkiem i weryfikacją autora. Pomys�
 - **Makra, które sobie nie przeszkadzają** — 128 slotów, każdy należy do swojego instrumentu, więc dwa syntezatory mogą mieć własne makro `"CHARACTER"`. LFO może poruszać makrem, a makro całą resztą.
 - **Dowolna gałka, dowolne źródło, własna krzywa** — mod wheel, velocity, aftertouch kanałowy, makra, LFO i obwiednie sięgają każdej gałki w każdym instrumencie po krzywej `LIN`, `LOG` albo `EXP`. Obwiednie potrafią też podążać za głośnością albo reagować na uderzenia, w syntezatorach i w dźwięku z zewnątrz.
 - **Kompresory nazwane po tym, co robią** — wyrównaj, uderz, pompuj, zgnieć albo ściana, której nic nie przekroczy. Każdy z jedną główną gałką.
-- **Motywy, które zmieniają cały instrument, nie tylko kolor** — [zobacz poniżej](#themes).
 
 ### A wokół tego całe studio
 
@@ -126,11 +131,7 @@ Wrzuć **`VibeVolt Bridge`** na dowolny kanał miksera DAW i sparuj go z **`BRID
 - **`OUT`** — odbiera pełny miks VibeVolta (syntezatory + przetworzone `EXT IN`) na dowolnym kanale DAW.
 - **`IN+OUT`** — pełna pętla send/return dokładnie na kanale źródłowym.
 
-### Twoje własne wtyczki w środku toru
-
-![Tor sygnału: syntezator, efekty, LOOP, efekty, wyjście. Pętla idzie przez Bridge LOOP SEND, Twoje VST i Bridge LOOP RET](docs/images/signal-chain.png)
-
-Między efektami VibeVolta możesz wstawić dowolny swój efekt: na instrumencie, na `MASTER` albo na `EXT IN`. Na wolnym torze miksera w DAW ustaw `Bridge (LOOP SEND)`, swoje wtyczki i `Bridge (LOOP RET)`, wszędzie z tym samym numerem BRIDGE. Potem w **FX RACK** kliknij **+ LOOP** i przeciągnij blok, gdzie chcesz. Jedna pętla na VibeVolta, z własnym wet/dry. Droga przez DAW dodaje opóźnienie jednego lub dwóch buforów audio. [Szczegóły](docs/BRIDGE.pl.md)
+Zobacz też: [Twoje własne wtyczki w środku toru](#loop).
 
 Przełącznik **`MIXER → ALL / 1–9 / 10–17`** poszerza widok kanałów bez zmiany numeracji wyjść, a przy pracy na stemach Multi-Out wycisz zdublowaną sumę główną. [Mapa wyjść](docs/VST_MULTI_OUT.md) · [Instrukcja Bridge](docs/BRIDGE.pl.md)
 

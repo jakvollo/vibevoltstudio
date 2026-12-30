@@ -14,6 +14,10 @@ Play a screaming `3003` bassline, layer a `SH-LOL` melody, drop in `HEX-V` drums
 
 ## Why VibeVolt stands apart
 
+### 100% transparency and 0% pretending
+
+AI wrote all of the source code, under the author's direction and verification. The concept, the features, the sonic critique, the UX decisions and the roadmap come from a human: a musician, not a programmer. If I were a programmer good enough to write this, I'd never have come up with it. Oh, and this text was written by AI too, but the thoughts are mine and so was the order to write it.
+
 ### We found no other synth that does this
 
 We searched the web in December 2026. If you know one that does, open an issue and we will correct the list.
@@ -23,11 +27,13 @@ We searched the web in December 2026. If you know one that does, open an issue a
 - **`QoL LINKS`: four DAW knobs that run the whole studio** — one walks through the presets, the others switch synths, pattern slots `A–D` and chains. Link them once in your DAW to knobs on your MIDI controller, or draw them as automation; after that they work even with the plugin window closed. Next and previous buttons exist elsewhere; this full set we have not seen. [How to set it up](docs/MANUAL.md#links).
 - **A theme from a sentence** — paste the [ready-made prompt](docs/THEME_PROMPT.md) into any AI assistant, describe the look, tune it to your liking and drop the finished theme pack (`.vvtheme`, with its own knobs, faders and panels) into a folder. Pick an assistant that can run code and hand you files; with Blender installed the result looks far better.
 
-### 100% transparency and 0% pretending
-
-AI wrote all of the source code, under the author's direction and verification. The concept, the features, the sonic critique, the UX decisions and the roadmap come from a human: a musician, not a programmer. If I were a programmer good enough to write this, I'd never have come up with it. Oh, and this text was written by AI too, but the thoughts are mine and so was the order to write it.
-
 ### Rare elsewhere, together here
+
+<a id="loop"></a>
+
+**Your own plugins inside the chain** — any effect you own can sit between VibeVolt's own effects, on an instrument, on `MASTER` or on `EXT IN`. One loop per VibeVolt, with its own wet/dry. The trip through the DAW adds one or two audio buffers of delay.
+
+![Signal chain: synth, FX, LOOP, FX, out. The loop goes through Bridge LOOP SEND, your own VSTs and Bridge LOOP RET](docs/images/signal-chain.png)
 
 - **External audio loop with `VibeVolt Bridge`** — drop the tiny companion FX plugin onto any DAW mixer track (guitar, vocals, hardware synth), route it into VibeVolt's own saved **`EXT IN` FX rack**, blend it with your synths, drive modulators with **`EXT FLW`**, and return the full mix directly in-place.
 - **Your guitar inside the oscillators (`EXT MOD`)** — a guitar, voice or drum track can AM, ring or thru-zero FM the synth's own oscillators, sample by sample. With the `TONE` card the synth holds its patch by itself, or plucks it again each time you pick a note.
@@ -35,7 +41,6 @@ AI wrote all of the source code, under the author's direction and verification. 
 - **Macros that never collide** — 128 slots, each owned by its instrument, so two synths can both have a `"CHARACTER"` macro. An LFO can move a macro, and the macro moves everything else.
 - **Any knob, any source, its own curve** — the mod wheel, velocity, channel aftertouch, macros, LFOs and envelopes reach every knob on every instrument along a `LIN`, `LOG` or `EXP` curve. Envelopes can also follow or react to hits in the synths or in external sound.
 - **Compressors named by what they do** — even out, punch, pump, crush, or a wall that nothing passes. One main knob each.
-- **Themes that redesign the instrument, not just its colours** — [see below](#themes).
 
 ### And a full studio around it
 
@@ -126,11 +131,7 @@ Drop **`VibeVolt Bridge`** onto any DAW mixer track and pair it with **`BRIDGE 1
 - **`OUT`** — return the full VibeVolt mix (synths + processed `EXT IN`) onto any DAW channel.
 - **`IN+OUT`** — run a complete send/return loop right in place on your source insert.
 
-### Your own plugins inside the chain
-
-![Signal chain: synth, FX, LOOP, FX, out. The loop goes through Bridge LOOP SEND, your own VSTs and Bridge LOOP RET](docs/images/signal-chain.png)
-
-Any effect you own can sit between VibeVolt's own effects, on an instrument, on `MASTER` or on `EXT IN`. One loop per VibeVolt, with its own wet/dry. The trip through the DAW adds one or two audio buffers of delay.
+See also: [your own plugins inside the chain](#loop).
 
 Use **`MIXER → ALL / 1–9 / 10–17`** to widen strips without renumbering outputs, and mute duplicate main output when mixing individual Multi-Out stems. [Output map](docs/VST_MULTI_OUT.md) · [Bridge guide (PL)](docs/BRIDGE.pl.md)
 
