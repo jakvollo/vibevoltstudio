@@ -21,7 +21,7 @@ AI wrote all of the source code, under the author's direction and verification. 
 ### What's still missing
 
 - **`West 259` folds its wave too gently.** The real circuit gets much sharper as you turn `TIMBRE`. The fix will come as a new revision, so your projects won't change.
-- **A few synths still need corrections.** Most of the synths are built from circuit diagrams and the bulk of that work is done. We are polishing the rest one by one.
+- **The rest is polish.** The synths are finished and ready to play. We are comparing them with the originals and touching up the small details.
 - **Known bug:** with `CHN` on, clicking another `A–D` slot jumps back to the previous one. For now, turn `CHN` off to switch slots.
 
 ### We found no other synth that does this
