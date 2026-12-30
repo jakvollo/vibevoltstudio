@@ -18,6 +18,12 @@ Zagraj soczysty bas na `3003`, dołóż melodię `SH-LOL`, odpal perkusję `HEX-
 
 Cały kod źródłowy napisało AI, pod kierunkiem i weryfikacją autora. Pomysł, funkcje, oceny brzmienia, decyzje UX i plan rozwoju pochodzą od człowieka: muzyka, nie programisty. Gdybym był programistą zdolnym napisać taki kod, nigdy nie wpadłbym na te pomysły. A, i ten tekst też napisało AI, ale myśli są moje i powstał na moje zlecenie.
 
+### Czego jeszcze brakuje
+
+- **`West 259` składa falę za łagodnie.** Prawdziwy układ przy `TIMBRE` brzmi dużo ostrzej. Poprawka wejdzie jako nowa rewizja, więc Twoje projekty się nie zmienią.
+- **Automaty perkusyjne są dostrojone do sprzętu, syntezatory jeszcze nie.** Sprawdzamy je teraz po kolei. Co się nie zgadza, trafi na tę listę.
+- **Znany błąd:** przy włączonym `CHN` kliknięcie innego slotu `A–D` wraca do poprzedniego. Na razie wyłącz `CHN`, żeby zmienić slot.
+
 ### Nie znaleźliśmy drugiego syntezatora, który to robi
 
 Szukaliśmy w sieci w grudniu 2026. Jeśli znasz taki, zgłoś to w *Issues*, a poprawimy listę.

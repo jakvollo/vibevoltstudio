@@ -18,6 +18,12 @@ Play a screaming `3003` bassline, layer a `SH-LOL` melody, drop in `HEX-V` drums
 
 AI wrote all of the source code, under the author's direction and verification. The concept, the features, the sonic critique, the UX decisions and the roadmap come from a human: a musician, not a programmer. If I were a programmer good enough to write this, I'd never have come up with it. Oh, and this text was written by AI too, but the thoughts are mine and so was the order to write it.
 
+### What's still missing
+
+- **`West 259` folds its wave too gently.** The real circuit gets much sharper as you turn `TIMBRE`. The fix will come as a new revision, so your projects won't change.
+- **The drum machines are tuned to hardware, the synths not yet.** We are checking them one by one. Whatever doesn't match goes on this list.
+- **Known bug:** with `CHN` on, clicking another `A–D` slot jumps back to the previous one. For now, turn `CHN` off to switch slots.
+
 ### We found no other synth that does this
 
 We searched the web in December 2026. If you know one that does, open an issue and we will correct the list.
