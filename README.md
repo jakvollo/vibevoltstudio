@@ -20,8 +20,8 @@ We searched the web in December 2026. If you know one that does, open an issue a
 
 - **Humidity, not just temperature (`REAL ENV`)** — set both **per instrument** and hear pitch drift, oscillator stability and filter response shift between a cold studio and a hot stage.
 - **Named rhythms inside every modulation effect** — chorus, ensemble, phasers, flanger, tremolo and auto-wah can move on `3+3+2`, `5 IN 8`, `STEP 8` or `BOUNCE` instead of a sine. Twelve waves, no drawing needed.
-- **`QoL LINKS`: four DAW knobs that run the whole studio** — one walks through the presets, the others switch synths, pattern slots `A–D` and chains. Turn them on your controller or draw them as automation, even with the plugin window closed. Next and previous buttons exist elsewhere; this full set we have not seen. [How to set it up](docs/MANUAL.md#links).
-- **A theme from a sentence** — paste the [ready-made prompt](docs/THEME_PROMPT.md) into any AI assistant, describe the look, tune it to your liking and drop the resulting `theme.json` into a folder.
+- **`QoL LINKS`: four DAW knobs that run the whole studio** — one walks through the presets, the others switch synths, pattern slots `A–D` and chains. Link them once in your DAW to knobs on your MIDI controller, or draw them as automation; after that they work even with the plugin window closed. Next and previous buttons exist elsewhere; this full set we have not seen. [How to set it up](docs/MANUAL.md#links).
+- **A theme from a sentence** — paste the [ready-made prompt](docs/THEME_PROMPT.md) into any AI assistant, describe the look, tune it to your liking and drop the finished theme pack (`.vvtheme`, with its own knobs, faders and panels) into a folder. Pick an assistant that can run code and hand you files.
 
 ### 100% transparency. 0% pretending.
 
@@ -60,7 +60,7 @@ AI wrote all of the source code, under the author's direction and verification. 
 
 Several instruments also have their own light and dark panel variants.
 
-**Want your own theme?** Paste the [ready-made prompt](docs/THEME_PROMPT.md) into any AI assistant, describe the look, and you get a `theme.json` to drop into your themes folder. No coding. Taste not included.
+**Want your own theme?** Paste the [ready-made prompt](docs/THEME_PROMPT.md) into any AI assistant, describe the look, and you get a theme pack (`.vvtheme`) with its own graphics to drop into your themes folder. No coding. Taste not included.
 
 <a id="songs"></a>
 

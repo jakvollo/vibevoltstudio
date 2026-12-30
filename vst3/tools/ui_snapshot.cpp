@@ -48,6 +48,15 @@ int main(int argc, char** argv) {
   constexpr int W = 1200;
   constexpr int H = 718;
 
+  if (const char* skin = std::getenv("VIBEVOLT_SKIN")) {  // one external pack (.vvtheme, .zip or folder), three instruments
+    if (!app.themes().loadExternalSkinFromPath(skin)) { std::printf("FAIL: %s does not load\n", skin); return 1; }
+    for (const std::string inst : {"mvs20", "d808", "shlol"}) {
+      app.model().setActiveInstrument(inst);
+      renderPng(app, W, H, outDir / ("skin_" + inst + ".png"));
+    }
+    return 0;
+  }
+
   if (std::getenv("VIBEVOLT_MODDRAWER")) {  // only the MOD drawer, with the EXT MOD tile, in every theme
     app.model().setActiveInstrument("vuno106");
     app.model().setInstrumentParam("vuno106", "extRm", VibeVolt::Dsp::ParamVal::fromNumber(0.6));
