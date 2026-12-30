@@ -12,30 +12,32 @@ Copy everything below the line into an AI assistant, then add one or two sentenc
 - **Go in rounds.** Send a screenshot from VibeVolt and name one or two things to fix: "the pointer disappears on the dark cap", "the panel is too busy".
 - **Check more than one instrument**: a synth with knobs, `SH-LOL` for the faders and `8008` for the buttons and steps.
 
-**Words that work**
+**Ways to make the graphics**
 
-Pick one or two from each row and paste them into your description. More is not better: one material, one light and one detail make a stronger theme than ten of each.
+Name one of these in your description. It decides how the theme looks more than any colour does.
 
-| | Words | What they do |
-|---|---|---|
-| Metal | `brushed aluminium`, `anodised black`, `machined steel`, `aged brass`, `gunmetal` | streaks, sharp highlights, a heavy and expensive feel |
-| Plastic and others | `bakelite`, `ivory plastic`, `soft-touch rubber`, `smoked glass`, `walnut`, `cast resin` | warmer, softer, more vintage |
-| Finish | `satin`, `matte`, `glossy lacquer`, `powder-coated`, `hammered enamel` | how sharp the reflections are |
-| Knob shape | `fluted`, `knurled`, `domed cap`, `flat top with bevelled edge`, `pointer skirt`, `spun-metal insert` | the outline you see at small size |
-| Light | `soft key light from the upper left`, `rim light`, `ambient occlusion`, `contact shadow`, `studio softbox` | depth; the last three stop controls from looking pasted on |
-| Glow | `LED ring`, `backlit legends`, `phosphor green display`, `amber glow`, `light leaking from the slot` | small bright accents on a dark base |
-| Wear | `worn edges`, `patina`, `micro scratches`, `dust in the corners`, `sun-faded` | age; ask for it "subtle" |
-| Details | `hex bolts`, `engraved labels`, `silkscreened lines`, `rubber gasket`, `ventilation slots`, `panel seams` | makes panels look built, not drawn |
-| Style | `1970s laboratory`, `Cold War control room`, `submarine console`, `deep-space cockpit`, `Art Deco radio`, `brutalist concrete`, `16-bit pixel art`, `paper cut-out`, `blueprint`, `hand-painted` | the one idea that ties it together |
-| Restraint | `low-contrast background`, `one accent colour`, `clear silhouettes`, `readable at 40 pixels` | keeps it usable; always worth adding |
+| Say this | What you get | Good for | Needs |
+|---|---|---|---|
+| `3D render` | real light, shadows and materials: metal, plastic, glass, wood | realistic hardware | Blender |
+| `3D render, toon shading` | solid shapes with flat colours and drawn outlines | cartoon, comic | Blender |
+| `pre-rendered 3D sprites, reduced palette` | the look of 1990s game menus | retro games | Blender, then Python |
+| `vector graphics (SVG)` | perfectly clean edges, flat colours, simple gradients | modern, minimal, blueprint, neon lines | an SVG renderer |
+| `layered raster painting` | soft shading, glows, grain and dirt built from layers | worn panels, painted looks | Python with Pillow and NumPy |
+| `pixel art` | every pixel placed on purpose, few colours, no blur | 8-bit and 16-bit looks; ask for `pixelNearest: true` | Python with Pillow |
+| `procedural textures` | brushed metal, noise, fabric, concrete, calculated and seamless | panel and background tiles | Python with NumPy, or Blender |
+| `signed distance fields (SDF)` | shapes from maths: smooth bevels, glows and outlines at any size | soft neon, glassy buttons, no Blender around | Python with NumPy |
+| `halftone`, `dithering` or `engraving lines` | shading made of dots or lines | print, comics, old computers | Python with NumPy |
+| `photo textures` | real surfaces | paper, wood, rust | your own photos, or ones whose licence allows it |
+
+You can mix them, and the best themes often do: `3D render` for knobs and faders, `procedural textures` for panels, `vector graphics` for small icons and lines. Keep the light direction the same in all of them.
 
 Ready to paste:
 
-> A submarine console. Hammered enamel panels in dark green with hex bolts and subtle worn edges, black fluted knobs with a spun-metal insert, amber glow in the displays. Soft key light from the upper left, contact shadows, low-contrast background, readable at 40 pixels.
+> 3D render in Blender: black fluted knobs with a brushed metal top, hammered green panels, one soft light from the upper left. Procedural noise for the background.
 
-> Paper cut-out. Flat layered card in cream, coral and navy, soft contact shadows between the layers, knobs as simple discs with one bold pointer, no metal and no glow. One accent colour, clear silhouettes.
+> Vector graphics only: flat navy panels, thin cream outlines like a blueprint, knobs as simple circles with one bold pointer. No textures, no shadows.
 
-> 16-bit pixel art. Deep-space cockpit, chunky bevelled buttons, segmented LED faders, cyan and magenta accents on near-black. Sharp pixels, no blur, no gradients.
+> Pixel art, 16 colours, `pixelNearest: true`: chunky bevelled buttons, segmented faders, a dark space cockpit. No blur and no smooth gradients.
 
 If your assistant can read repositories, also point it at `examples/themes/` (a finished pack and the script that draws it) and `vst3/src/ui/ExternalSkin.cpp`, which is the final word on which keys exist.
 
