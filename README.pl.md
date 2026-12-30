@@ -21,7 +21,7 @@ Cały kod źródłowy napisało AI, pod kierunkiem i weryfikacją autora. Pomys�
 ### Czego jeszcze brakuje
 
 - **`West 259` składa falę za łagodnie.** Prawdziwy układ przy `TIMBRE` brzmi dużo ostrzej. Poprawka wejdzie jako nowa rewizja, więc Twoje projekty się nie zmienią.
-- **Automaty perkusyjne są dostrojone do sprzętu, syntezatory jeszcze nie.** Sprawdzamy je teraz po kolei. Co się nie zgadza, trafi na tę listę.
+- **Kilka syntezatorów wymaga jeszcze poprawek.** Większość jest zbudowana na podstawie schematów i w znacznej części gotowa. Resztę dopracowujemy po kolei.
 - **Znany błąd:** przy włączonym `CHN` kliknięcie innego slotu `A–D` wraca do poprzedniego. Na razie wyłącz `CHN`, żeby zmienić slot.
 
 ### Nie znaleźliśmy drugiego syntezatora, który to robi
