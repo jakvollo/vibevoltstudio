@@ -1,7 +1,5 @@
 # VibeVolt
 
-> **Language / Język:** **English** · [Polski (`README.pl.md`)](README.pl.md)
-
 **17 instruments · 700+ presets · VibeVolt Bridge FX · Native C++20 + Blend2D · Zero web runtime**
 
 Play a screaming `3003` bassline, layer a `SH-LOL` melody, drop in `HEX-V` drums, **and run your guitar or vocal straight through VibeVolt's FX rack** — all inside one ultra-fast native studio. Send every instrument to its own DAW track, or loop external audio straight back onto your mixer insert with `VibeVolt Bridge`.

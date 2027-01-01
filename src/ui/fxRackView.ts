@@ -288,7 +288,7 @@ export function createFxRackView(): FxRackController {
         options: [
           { label: '1073 Vape', value: 'tape_1073' },
           { label: 'TAR', value: 'tar_dist' },
-          { label: 'I-Banana VS-808', value: 'ivanez_808' },
+          { label: 'Volt Squealer VS-808', value: 'ivanez_808' },
           { label: 'Large Muffin', value: 'big_muv' },
           { label: 'GROSS DS-V', value: 'gross_dsv' },
           { label: 'Clown Ventaur', value: 'alone_ventaur' },

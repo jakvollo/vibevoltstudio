@@ -804,7 +804,7 @@ void UiApp::renderFxRackView(BLContext& ctx, const ResolvedTheme& rt, const Rect
     drawFxModelSelector({cr.x + 10.0, cr.y + 27.0, cr.w - 70.0, 24.0}, "driveModel",
                         {{"tape_1073", "1073 Vape", "1073 Inductor + V-Reel Flux"},
                          {"tar_dist", "TAR", "LM308 + 1N914 Si + Ruetz"},
-                         {"ivanez_808", "I-Banana VS-808", "720Hz Mid Split + 1S1588"},
+                         {"ivanez_808", "Volt Squealer VS-808", "720Hz Mid Split + 1S1588"},
                          {"big_muv", "Large Muffin", "4-Stage 2N5088 + Tilt Stack"},
                          {"gross_dsv", "GROSS DS-V", "TA7136 + Si/LED Asym Hard Clip"},
                          {"alone_ventaur", "Clown Ventaur", "Dual-Gang Clean + 1N34A Ge"},
